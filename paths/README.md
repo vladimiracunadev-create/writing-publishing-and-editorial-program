@@ -1,47 +1,74 @@
 # 🧭 Rutas por especialización
 
-Cada ruta ordena un subconjunto de las [partes](../partes/README.md) del programa para una especialización: objetivo, perfiles, recorrido por etapas, proyectos con evidencia y criterio de cierre. Todas parten de los fundamentos (partes 01–06) salvo que ya los domines.
+Una **ruta** es un itinerario: dice qué partes del programa estudiar, y en qué orden, para lograr un objetivo.
 
-> Las rutas son itinerarios orientativos; para elegir según un puesto concreto, ve al [catálogo de roles](../roles/README.md).
+1. Busca en la primera columna lo que quieres hacer.
+2. Abre la ruta: tiene etapas, proyectos y la forma de saber que terminaste.
+3. Si todavía no dominas lectura y escritura básicas, empieza por las [partes 01 a 06](../partes/README.md).
 
-| Ruta | Partes que recorre | Horas aprox. |
-|---|---|--:|
-| [Lector crítico y mediador de lectura](./01-lector-critico.md) | [01](../partes/01-fundamentos-de-lectura-y-escucha.md) · [05](../partes/05-lectura-critica-y-comprension.md) · [13](../partes/13-autores-obras-y-escuelas.md) · [14](../partes/14-literatura-mundial-y-tradiciones.md) · [44](../partes/44-critica-y-teoria-literaria.md) | ~238 |
-| [Escritor/a de ficción](./02-escritor-ficcion.md) | [02](../partes/02-fundamentos-de-escritura.md) · [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [06](../partes/06-oficio-de-escribir.md) · [07](../partes/07-narrativa-storytelling-y-personajes.md) · [08](../partes/08-generos-y-tipos-de-libros.md) · [17](../partes/17-escritura-avanzada-y-voz-propia.md) · [13](../partes/13-autores-obras-y-escuelas.md) | ~392 |
-| [Escritor/a de no ficción y ensayista](./03-escritor-no-ficcion.md) | [02](../partes/02-fundamentos-de-escritura.md) · [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [34](../partes/34-investigacion-y-documentacion.md) · [06](../partes/06-oficio-de-escribir.md) · [17](../partes/17-escritura-avanzada-y-voz-propia.md) | ~248 |
-| [Corrector/a de estilo y ortotipográfico](./04-correccion.md) | [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [04](../partes/04-semantica-pragmatica-y-registro.md) · [19](../partes/19-correccion-y-edicion-profesional.md) · [20](../partes/20-construccion-integral-de-un-libro.md) · [25](../partes/25-software-y-produccion-editorial.md) | ~268 |
-| [Editor/a profesional](./05-edicion-editorial.md) | [19](../partes/19-correccion-y-edicion-profesional.md) · [20](../partes/20-construccion-integral-de-un-libro.md) · [21](../partes/21-editorial-tradicional-y-cargos.md) · [38](../partes/38-la-editorial-como-empresa.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) | ~310 |
-| [Autor/a independiente (autopublicación)](./06-autor-independiente.md) | [22](../partes/22-autor-profesional-y-negocio.md) · [23](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [24](../partes/24-autopublicacion-y-plataformas-online.md) · [25](../partes/25-software-y-produccion-editorial.md) · [26](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [40](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [41](../partes/41-marketing-del-libro-y-comunidad.md) | ~420 |
-| [Gerente editorial y publisher](./07-gerencia-editorial.md) | [21](../partes/21-editorial-tradicional-y-cargos.md) · [38](../partes/38-la-editorial-como-empresa.md) · [39](../partes/39-direccion-y-gerencia-editorial.md) · [40](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [41](../partes/41-marketing-del-libro-y-comunidad.md) · [43](../partes/43-datos-analitica-y-economia-editorial.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) | ~312 |
-| [Diseño editorial y maquetación](./08-diseno-maquetacion.md) | [26](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [25](../partes/25-software-y-produccion-editorial.md) · [20](../partes/20-construccion-integral-de-un-libro.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) | ~196 |
-| [Producción editorial integral](./09-produccion-editorial.md) | [20](../partes/20-construccion-integral-de-un-libro.md) · [25](../partes/25-software-y-produccion-editorial.md) · [26](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) · [39](../partes/39-direccion-y-gerencia-editorial.md) | ~240 |
-| [IA aplicada a la edición](./10-ia-editorial.md) | [33](../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [49](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [34](../partes/34-investigacion-y-documentacion.md) | ~160 |
-| [Audiolibro, podcast y ficción sonora](./11-audiolibro-podcast.md) | [36](../partes/36-audiolibro-y-oralidad.md) · [18](../partes/18-oratoria-y-entrevista.md) · [47](../partes/47-escena-pantalla-y-produccion-de-obras.md) · [46](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) | ~220 |
-| [Derechos y propiedad intelectual editorial](./12-derechos-propiedad-intelectual.md) | [37](../partes/37-propiedad-intelectual-y-derechos.md) · [32](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [45](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [22](../partes/22-autor-profesional-y-negocio.md) | ~164 |
-| [Traducción literaria y localización](./13-traduccion-literaria.md) | [32](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [04](../partes/04-semantica-pragmatica-y-registro.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [19](../partes/19-correccion-y-edicion-profesional.md) | ~248 |
-| [Publicación y comunicación científica](./14-publicacion-cientifica.md) | [29](../partes/29-publicacion-cientifica-y-editorial-academica.md) · [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [34](../partes/34-investigacion-y-documentacion.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [33](../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [43](../partes/43-datos-analitica-y-economia-editorial.md) | ~304 |
-| [Bibliotecología, catalogación y descubrimiento](./15-bibliotecologia.md) | [31](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [34](../partes/34-investigacion-y-documentacion.md) · [30](../partes/30-revistas-y-publicaciones-seriadas.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) | ~200 |
-| [Metadatos e infraestructura editorial](./16-metadatos.md) | [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [31](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [24](../partes/24-autopublicacion-y-plataformas-online.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) | ~230 |
-| [Digital Publishing Engineer](./17-digital-publishing.md) | [25](../partes/25-software-y-produccion-editorial.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [24](../partes/24-autopublicacion-y-plataformas-online.md) · [33](../partes/33-ia-aplicada-al-ecosistema-editorial.md) | ~248 |
-| [Producción física e impresión](./18-produccion-fisica.md) | [20](../partes/20-construccion-integral-de-un-libro.md) · [26](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [40](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [38](../partes/38-la-editorial-como-empresa.md) · [25](../partes/25-software-y-produccion-editorial.md) | ~232 |
-| [Revistas, magazines y publicaciones seriadas](./19-seriadas.md) | [30](../partes/30-revistas-y-publicaciones-seriadas.md) · [29](../partes/29-publicacion-cientifica-y-editorial-academica.md) · [19](../partes/19-correccion-y-edicion-profesional.md) · [21](../partes/21-editorial-tradicional-y-cargos.md) · [38](../partes/38-la-editorial-como-empresa.md) | ~264 |
-| [Gestión de revista y editorial científica](./20-editorial-cientifica.md) | [29](../partes/29-publicacion-cientifica-y-editorial-academica.md) · [30](../partes/30-revistas-y-publicaciones-seriadas.md) · [19](../partes/19-correccion-y-edicion-profesional.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [43](../partes/43-datos-analitica-y-economia-editorial.md) | ~284 |
-| [Accesibilidad editorial profesional](./21-accesibilidad.md) | [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) · [26](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [49](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [25](../partes/25-software-y-produccion-editorial.md) · [36](../partes/36-audiolibro-y-oralidad.md) | ~214 |
-| [Internacionalización y localización](./22-localizacion.md) | [32](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [14](../partes/14-literatura-mundial-y-tradiciones.md) · [28](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [27](../partes/27-digital-publishing-epub-y-accesibilidad.md) | ~236 |
-| [Periodismo, noticias y fact-checking](./23-periodismo.md) | [11](../partes/11-periodismo.md) · [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [34](../partes/34-investigacion-y-documentacion.md) · [18](../partes/18-oratoria-y-entrevista.md) · [49](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) | ~220 |
-| [Artículos, columnas, crítica y no ficción](./24-articulos.md) | [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [34](../partes/34-investigacion-y-documentacion.md) · [05](../partes/05-lectura-critica-y-comprension.md) · [19](../partes/19-correccion-y-edicion-profesional.md) · [29](../partes/29-publicacion-cientifica-y-editorial-academica.md) · [44](../partes/44-critica-y-teoria-literaria.md) | ~280 |
-| [Marketing del libro y autor](./25-marketing-libro.md) | [41](../partes/41-marketing-del-libro-y-comunidad.md) · [40](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [43](../partes/43-datos-analitica-y-economia-editorial.md) · [22](../partes/22-autor-profesional-y-negocio.md) · [35](../partes/35-psicologia-del-lector.md) | ~196 |
-| [Humor, comedia, sátira y parodia](./26-humor-comedia.md) | [10](../partes/10-humor-y-comedia.md) · [04](../partes/04-semantica-pragmatica-y-registro.md) · [07](../partes/07-narrativa-storytelling-y-personajes.md) · [06](../partes/06-oficio-de-escribir.md) · [49](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) | ~208 |
-| [Poesía, oralidad y antipoesía](./27-poesia-antipoesia.md) | [09](../partes/09-poesia-y-antipoesia.md) · [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [13](../partes/13-autores-obras-y-escuelas.md) · [14](../partes/14-literatura-mundial-y-tradiciones.md) · [17](../partes/17-escritura-avanzada-y-voz-propia.md) | ~266 |
-| [Historia del lenguaje, escritura y español](./28-historia-lenguaje.md) | [16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) · [15](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) · [03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · [42](../partes/42-historia-del-libro-y-de-la-edicion.md) · [14](../partes/14-literatura-mundial-y-tradiciones.md) | ~224 |
-| [Oratoria, discurso, entrevista y escritura para el oído](./29-oratoria-entrevista.md) | [18](../partes/18-oratoria-y-entrevista.md) · [04](../partes/04-semantica-pragmatica-y-registro.md) · [05](../partes/05-lectura-critica-y-comprension.md) · [11](../partes/11-periodismo.md) · [36](../partes/36-audiolibro-y-oralidad.md) | ~192 |
-| [Escritor/a profesional y participación en certámenes literarios](./30-escritor-certamenes.md) | [02](../partes/02-fundamentos-de-escritura.md) · [06](../partes/06-oficio-de-escribir.md) · [07](../partes/07-narrativa-storytelling-y-personajes.md) · [08](../partes/08-generos-y-tipos-de-libros.md) · [09](../partes/09-poesia-y-antipoesia.md) · [12](../partes/12-articulos-ensayo-y-no-ficcion.md) · [17](../partes/17-escritura-avanzada-y-voz-propia.md) · [19](../partes/19-correccion-y-edicion-profesional.md) · [20](../partes/20-construccion-integral-de-un-libro.md) · [22](../partes/22-autor-profesional-y-negocio.md) · [23](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [49](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [41](../partes/41-marketing-del-libro-y-comunidad.md) · [51](../partes/51-carrera-innovacion-y-proyecto-final.md) | ~710 |
-| [Adaptación audiovisual, escénica y transmedia](./ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) | [06](../partes/06-oficio-de-escribir.md) · [07](../partes/07-narrativa-storytelling-y-personajes.md) · [08](../partes/08-generos-y-tipos-de-libros.md) · [45](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [46](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [47](../partes/47-escena-pantalla-y-produccion-de-obras.md) · [37](../partes/37-propiedad-intelectual-y-derechos.md) · [36](../partes/36-audiolibro-y-oralidad.md) · [51](../partes/51-carrera-innovacion-y-proyecto-final.md) | ~460 |
+Las horas suman todas las clases de las partes de cada ruta (2 h por clase); puedes avanzar a tu ritmo.
 
-## Versiones de las rutas
+## 📖 Leer y entender la lengua
 
-- **V4 (14–22):** Publicación científica · Bibliotecología · Metadatos · Digital Publishing · Producción física · Seriadas · Editorial científica · Accesibilidad · Internacionalización.
-- **V5 (23–29):** Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista.
-- **Destacada:** libro → cine → serie → teatro → cómic → audio → videojuego → transmedia, con camino inverso de novelización.
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Juzgar un libro con argumentos y recomendar lecturas | [Lector crítico y mediador de lectura](./01-lector-critico.md) | 5 | 238 |
+| Entender de dónde vienen la lengua, la escritura y el libro | [Historia del lenguaje, escritura y español](./28-historia-lenguaje.md) | 5 | 224 |
+
+## ✍️ Escribir
+
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Escribir novela, cuento o relato | [Escritor/a de ficción](./02-escritor-ficcion.md) | 7 | 392 |
+| Escribir ensayo o libros de no ficción | [Escritor/a de no ficción y ensayista](./03-escritor-no-ficcion.md) | 6 | 248 |
+| Escribir y leer poesía | [Poesía, oralidad y antipoesía](./27-poesia-antipoesia.md) | 5 | 266 |
+| Escribir humor, sátira o parodia | [Humor, comedia, sátira y parodia](./26-humor-comedia.md) | 5 | 208 |
+| Informar y verificar hechos | [Periodismo, noticias y fact-checking](./23-periodismo.md) | 6 | 220 |
+| Publicar artículos, columnas o críticas | [Artículos, columnas, crítica y no ficción](./24-articulos.md) | 6 | 280 |
+| Hablar en público, entrevistar y escribir para el oído | [Oratoria, discurso, entrevista y escritura para el oído](./29-oratoria-entrevista.md) | 5 | 192 |
+
+## 🚀 Publicar y difundir tu obra
+
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Presentarte a premios, concursos y becas | [Escritor/a profesional y participación en certámenes literarios](./30-escritor-certamenes.md) | 15 | 710 |
+| Autopublicar tu libro | [Autor/a independiente (autopublicación)](./06-autor-independiente.md) | 9 | 420 |
+| Dar a conocer un libro y llegar a sus lectores | [Marketing del libro y autor](./25-marketing-libro.md) | 5 | 196 |
+| Proteger tu obra y negociar contratos | [Derechos y propiedad intelectual editorial](./12-derechos-propiedad-intelectual.md) | 4 | 164 |
+
+## 🏢 Trabajar en la edición de libros
+
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Editar libros dentro o fuera de una editorial | [Editor/a profesional](./05-edicion-editorial.md) | 6 | 310 |
+| Corregir estilo y ortotipografía | [Corrector/a de estilo y ortotipográfico](./04-correccion.md) | 5 | 268 |
+| Traducir literatura | [Traducción literaria y localización](./13-traduccion-literaria.md) | 5 | 248 |
+| Llevar un libro a otros idiomas y países | [Internacionalización y localización](./22-localizacion.md) | 5 | 236 |
+| Diseñar y maquetar libros | [Diseño editorial y maquetación](./08-diseno-maquetacion.md) | 4 | 196 |
+| Coordinar la producción de un libro | [Producción editorial integral](./09-produccion-editorial.md) | 5 | 240 |
+| Imprimir libros: papel, preprensa y tiradas | [Producción física e impresión](./18-produccion-fisica.md) | 5 | 232 |
+| Dirigir una editorial o un sello | [Gerente editorial y publisher](./07-gerencia-editorial.md) | 7 | 312 |
+| Usar inteligencia artificial de forma verificable y ética | [IA aplicada a la edición](./10-ia-editorial.md) | 4 | 160 |
+
+## 🔬 Publicaciones digitales, académicas y bibliotecas
+
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Construir libros electrónicos de calidad | [Digital Publishing Engineer](./17-digital-publishing.md) | 5 | 248 |
+| Hacer libros que cualquier persona pueda leer | [Accesibilidad editorial profesional](./21-accesibilidad.md) | 5 | 214 |
+| Lograr que un libro se encuentre en catálogos y tiendas | [Metadatos e infraestructura editorial](./16-metadatos.md) | 5 | 230 |
+| Catalogar y preservar colecciones | [Bibliotecología, catalogación y descubrimiento](./15-bibliotecologia.md) | 5 | 200 |
+| Fundar o producir revistas y boletines | [Revistas, magazines y publicaciones seriadas](./19-seriadas.md) | 5 | 264 |
+| Publicar y comunicar investigación | [Publicación y comunicación científica](./14-publicacion-cientifica.md) | 7 | 304 |
+| Dirigir una revista o editorial científica | [Gestión de revista y editorial científica](./20-editorial-cientifica.md) | 6 | 284 |
+
+## 🎬 Audio, escena y pantalla
+
+| Elígela si quieres… | Ruta | Partes | Horas aprox. |
+|---|---|--:|--:|
+| Producir audiolibros, podcast o ficción sonora | [Audiolibro, podcast y ficción sonora](./11-audiolibro-podcast.md) | 5 | 220 |
+| Adaptar un libro a cine, serie, teatro, cómic o videojuego | [Adaptación audiovisual, escénica y transmedia](./ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA.md) | 9 | 460 |
+
+Para elegir según un puesto de trabajo concreto, consulta el [catálogo de roles](../roles/README.md).
 
 [🏠 Programa](../README.md)

@@ -341,21 +341,84 @@ for name, ps in PATHS.items():
         txt = re.sub(r"\n## (Partes del programa que recorre|Recorrido recomendado)\n(?:- .*\n?)+", "\n", txt).rstrip("\n") + "\n\n" + block + "\n"
     f.write_text(txt, encoding="utf-8")
 
-# --- paths/README.md
-pr = ["# 🧭 Rutas por especialización\n",
-      "Cada ruta ordena un subconjunto de las [partes](../partes/README.md) del programa para una especialización: objetivo, perfiles, recorrido por etapas, proyectos con evidencia y criterio de cierre. Todas parten de los fundamentos (partes 01–06) salvo que ya los domines.\n",
-      "> Las rutas son itinerarios orientativos; para elegir según un puesto concreto, ve al [catálogo de roles](../roles/README.md).\n",
-      "| Ruta | Partes que recorre | Horas aprox. |", "|---|---|--:|"]
-for name, ps in PATHS.items():
-    h1 = (ROOT / "paths" / f"{name}.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").replace("Ruta — ", "").strip()
-    hrs_r = int(sum(pname[x]["count"] for x in ps) * HPC)
-    pr.append(f"| [{h1}](./{name}.md) | " + " · ".join(f"[{x:02d}](../partes/{pname[x]['file']})" for x in ps) + f" | ~{hrs_r} |")
-pr += ["", "## Versiones de las rutas", "",
-       "- **V4 (14–22):** Publicación científica · Bibliotecología · Metadatos · Digital Publishing · Producción física · Seriadas · Editorial científica · Accesibilidad · Internacionalización.",
-       "- **V5 (23–29):** Periodismo · Artículos/no ficción · Marketing del libro · Humor/comedia · Poesía/antipoesía · Historia del lenguaje/escritura · Oratoria/entrevista.",
-       "- **Destacada:** libro → cine → serie → teatro → cómic → audio → videojuego → transmedia, con camino inverso de novelización.",
-       "",
+# --- paths/README.md y sección de rutas del README: agrupadas por objetivo
+GRUPOS = [
+    ("📖 Leer y entender la lengua", [
+        ("01-lector-critico", "juzgar un libro con argumentos y recomendar lecturas"),
+        ("28-historia-lenguaje", "entender de dónde vienen la lengua, la escritura y el libro")]),
+    ("✍️ Escribir", [
+        ("02-escritor-ficcion", "escribir novela, cuento o relato"),
+        ("03-escritor-no-ficcion", "escribir ensayo o libros de no ficción"),
+        ("27-poesia-antipoesia", "escribir y leer poesía"),
+        ("26-humor-comedia", "escribir humor, sátira o parodia"),
+        ("23-periodismo", "informar y verificar hechos"),
+        ("24-articulos", "publicar artículos, columnas o críticas"),
+        ("29-oratoria-entrevista", "hablar en público, entrevistar y escribir para el oído")]),
+    ("🚀 Publicar y difundir tu obra", [
+        ("30-escritor-certamenes", "presentarte a premios, concursos y becas"),
+        ("06-autor-independiente", "autopublicar tu libro"),
+        ("25-marketing-libro", "dar a conocer un libro y llegar a sus lectores"),
+        ("12-derechos-propiedad-intelectual", "proteger tu obra y negociar contratos")]),
+    ("🏢 Trabajar en la edición de libros", [
+        ("05-edicion-editorial", "editar libros dentro o fuera de una editorial"),
+        ("04-correccion", "corregir estilo y ortotipografía"),
+        ("13-traduccion-literaria", "traducir literatura"),
+        ("22-localizacion", "llevar un libro a otros idiomas y países"),
+        ("08-diseno-maquetacion", "diseñar y maquetar libros"),
+        ("09-produccion-editorial", "coordinar la producción de un libro"),
+        ("18-produccion-fisica", "imprimir libros: papel, preprensa y tiradas"),
+        ("07-gerencia-editorial", "dirigir una editorial o un sello"),
+        ("10-ia-editorial", "usar inteligencia artificial de forma verificable y ética")]),
+    ("🔬 Publicaciones digitales, académicas y bibliotecas", [
+        ("17-digital-publishing", "construir libros electrónicos de calidad"),
+        ("21-accesibilidad", "hacer libros que cualquier persona pueda leer"),
+        ("16-metadatos", "lograr que un libro se encuentre en catálogos y tiendas"),
+        ("15-bibliotecologia", "catalogar y preservar colecciones"),
+        ("19-seriadas", "fundar o producir revistas y boletines"),
+        ("14-publicacion-cientifica", "publicar y comunicar investigación"),
+        ("20-editorial-cientifica", "dirigir una revista o editorial científica")]),
+    ("🎬 Audio, escena y pantalla", [
+        ("11-audiolibro-podcast", "producir audiolibros, podcast o ficción sonora"),
+        ("ADAPTACION-AUDIOVISUAL-ESCENICA-TRANSMEDIA", "adaptar un libro a cine, serie, teatro, cómic o videojuego")]),
+]
+_en_grupos = [n for _, g in GRUPOS for n, _ in g]
+assert sorted(_en_grupos) == sorted(PATHS), "GRUPOS y data/paths.json no coinciden"
+
+
+def tablas_rutas(prefijo, nivel):
+    out = []
+    for grupo, rutas in GRUPOS:
+        out += [f"{nivel} {grupo}", "", "| Elígela si quieres… | Ruta | Partes | Horas aprox. |", "|---|---|--:|--:|"]
+        for name, meta in rutas:
+            h1 = (ROOT / "paths" / f"{name}.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").replace("Ruta — ", "").strip()
+            horas = int(sum(pname[x]["count"] for x in PATHS[name]) * HPC)
+            out.append(f"| {meta[0].upper()}{meta[1:]} | [{h1}]({prefijo}{name}.md) | {len(PATHS[name])} | {horas} |")
+        out.append("")
+    return out
+
+
+COMO_ELEGIR = [
+    "Una **ruta** es un itinerario: dice qué partes del programa estudiar, y en qué orden, para lograr un objetivo.",
+    "",
+    "1. Busca en la primera columna lo que quieres hacer.",
+    "2. Abre la ruta: tiene etapas, proyectos y la forma de saber que terminaste.",
+    "3. Si todavía no dominas lectura y escritura básicas, empieza por las [partes 01 a 06]({partes}).",
+    "",
+    "Las horas suman todas las clases de las partes de cada ruta (2 h por clase); puedes avanzar a tu ritmo.",
+    "",
+]
+pr = ["# 🧭 Rutas por especialización", ""] + [x.replace("{partes}", "../partes/README.md") for x in COMO_ELEGIR]
+pr += tablas_rutas("./", "##")
+pr += ["Para elegir según un puesto de trabajo concreto, consulta el [catálogo de roles](../roles/README.md).", "",
        "[🏠 Programa](../README.md)", ""]
 (ROOT / "paths/README.md").write_text("\n".join(pr), encoding="utf-8")
+
+readme = ROOT / "README.md"
+seccion = [x.replace("{partes}", "partes/README.md") for x in COMO_ELEGIR] + tablas_rutas("paths/", "###")
+seccion += ["[Ver las partes que recorre cada ruta →](paths/README.md)"]
+txt = readme.read_text(encoding="utf-8")
+txt, n = re.subn(r"(<!-- rutas:inicio -->\n).*?(<!-- rutas:fin -->)", lambda m: m[1] + "\n".join(seccion) + "\n" + m[2], txt, flags=re.S)
+assert n == 1, "faltan las marcas de rutas en README.md"
+readme.write_text(txt, encoding="utf-8")
 
 print(f"{len(parts)} partes, {total} clases, tamaños {min(sizes)}–{max(sizes)} ({len(set(sizes))} distintos)")
