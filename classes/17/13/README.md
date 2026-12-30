@@ -399,6 +399,8 @@ Esta clase continúa Disciplina de proyecto largo, porque un grupo puede sostene
 
 La siguiente clase, Concursos, convocatorias y becas, pasa de la compañía al envío: cómo leer bases, organizar un calendario y distinguir lo que un certamen ofrece de lo que te pide a cambio. Lleva a ella las condiciones que aprendiste a mirar aquí.
 
+Las becas, residencias y fondos se investigan a fondo en la clase 23.18.
+
 ---
 
 <div align="center">

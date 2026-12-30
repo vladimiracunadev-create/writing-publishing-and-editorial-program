@@ -423,6 +423,8 @@ Esta clase prolonga Talleres, residencias y comunidades de escritores, de donde 
 
 La siguiente clase, Cómo leer y usar una devolución editorial, atiende lo que ocurre cuando alguien responde con comentarios: cómo convertirlos en decisiones sin obedecer a ciegas ni descartarlos por orgullo.
 
+El bloque 23 amplía esta clase: búsqueda y verificación de convocatorias (23.19), análisis de bases (23.20) y estrategia anual (23.25).
+
 ---
 
 <div align="center">

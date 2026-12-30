@@ -493,6 +493,8 @@ Esta clase se conecta con Anticipos y flujo de caja, con Fiscalidad del autor y 
 
 El siguiente paso es Fiscalidad del autor. Ya sabes qué entra y por qué concepto; ahora verás cómo se registra y declara, y qué preguntas llevar a un asesor.
 
+Dotaciones, anticipos y condiciones de los premios se estudian en la clase 23.24.
+
 ---
 
 <div align="center">

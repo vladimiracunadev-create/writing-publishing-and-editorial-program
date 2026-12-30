@@ -367,6 +367,8 @@ Se conecta con las clases sobre canon, canonicidad y sus debates, con la traducc
 
 El siguiente paso es «Atlas de tradiciones, textos y movimientos». Reunirás lo aprendido en un mapa consultable, y la pregunta de esta clase te acompañará: por qué está cada obra ahí y qué quedó fuera.
 
+Para pasar de analizar premios a participar en ellos, sigue en el bloque 23, «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor».
+
 ---
 
 <div align="center">

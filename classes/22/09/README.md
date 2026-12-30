@@ -391,6 +391,8 @@ Esta clase toma el mapa de Ingresos del autor: regalías, becas, talleres, charl
 
 La siguiente clase, Anticipos y flujo de caja, usa tu libro para mirar hacia delante: cuándo entrará cada cantidad, qué parte está reservada y cómo sostener doce meses con pagos irregulares. Llega con la columna de fechas de cobro completa; es la materia prima de la previsión.
 
+Para premios cobrados desde otro país, consulta la clase 23.24, que trata retenciones y jurisdicción con fecha de consulta.
+
 ---
 
 <div align="center">

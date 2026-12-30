@@ -5,7 +5,7 @@
 
 **Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-23%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-fichas%20(plantilla)-e67e22?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-23%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-26-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-52-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,36 +64,36 @@ flowchart LR
 
 | # | Clase | Evidencia que deja | Estado |
 |--:|---|---|---|
-| 1 | [23.01 · Ecosistema mundial de premios y certámenes literarios](../classes/23/01/README.md) | Mapa de actores de tres certámenes con quién convoca, quién paga y qué obtiene. | 📝 ficha (por desarrollar) |
-| 2 | [23.02 · Clasificación de premios, reconocimientos, becas y subvenciones](../classes/23/02/README.md) | Tabla de clasificación de ocho llamadas con obligaciones y beneficios de cada una. | 📝 ficha (por desarrollar) |
-| 3 | [23.03 · Premios literarios de España](../classes/23/03/README.md) | Fichas fechadas de cinco convocatorias españolas con fuente consultada y estado. | 📝 ficha (por desarrollar) |
+| 1 | [23.01 · Ecosistema mundial de premios y certámenes literarios](../classes/23/01/README.md) | Mapa de actores de tres certámenes con quién convoca, quién paga y qué obtiene. | ✅ desarrollada |
+| 2 | [23.02 · Clasificación de premios, reconocimientos, becas y subvenciones](../classes/23/02/README.md) | Tabla de clasificación de ocho llamadas con obligaciones y beneficios de cada una. | ✅ desarrollada |
+| 3 | [23.03 · Premios literarios de España](../classes/23/03/README.md) | Fichas fechadas de cinco convocatorias españolas con fuente consultada y estado. | ✅ desarrollada |
 | 4 | [23.04 · Premios literarios de Chile](../classes/23/04/README.md) | Fichas de tres convocatorias chilenas con elegibilidad, obligaciones y fecha de consulta. | ✅ desarrollada |
-| 5 | [23.05 · Premios literarios de Argentina, Uruguay y Paraguay](../classes/23/05/README.md) | Comparación de tres bases rioplatenses con costo de envío y requisitos de residencia. | 📝 ficha (por desarrollar) |
-| 6 | [23.06 · Premios literarios de México y Centroamérica](../classes/23/06/README.md) | Lista de cinco certámenes con requisito de residencia verificado o marcado como dudoso. | 📝 ficha (por desarrollar) |
-| 7 | [23.07 · Premios literarios de Colombia, Venezuela, Ecuador, Perú y Bolivia](../classes/23/07/README.md) | Registro de búsqueda con fuente primaria, fecha y datos faltantes por cada país andino. | 📝 ficha (por desarrollar) |
-| 8 | [23.08 · Premios literarios del Caribe hispanohablante](../classes/23/08/README.md) | Fichas de tres convocatorias caribeñas con estado marcado como verificado o no verificado. | 📝 ficha (por desarrollar) |
-| 9 | [23.09 · Premios internacionales y participación transfronteriza](../classes/23/09/README.md) | Lista de comprobación transfronteriza aplicada a una convocatoria con sus riesgos. | 📝 ficha (por desarrollar) |
-| 10 | [23.10 · Certámenes de novela y narrativa extensa](../classes/23/10/README.md) | Comparación de tres premios de novela con extensión, exclusividad y derechos cedidos. | 📝 ficha (por desarrollar) |
-| 11 | [23.11 · Concursos de cuento, relato breve y microrrelato](../classes/23/11/README.md) | Matriz de relatos con dónde está cada uno, hasta cuándo y qué permiten las bases. | 📝 ficha (por desarrollar) |
-| 12 | [23.12 · Certámenes de poesía y antipoesía](../classes/23/12/README.md) | Plan de un poemario para postular, con registro de poemas ya difundidos. | 📝 ficha (por desarrollar) |
-| 13 | [23.13 · Premios de ensayo, filosofía, pensamiento y no ficción](../classes/23/13/README.md) | Propuesta de ensayo con tesis, índice, muestra y permisos necesarios. | 📝 ficha (por desarrollar) |
-| 14 | [23.14 · Premios de investigación y divulgación científica y tecnológica](../classes/23/14/README.md) | Ficha de elegibilidad de un trabajo de divulgación con autoría y fuentes. | 📝 ficha (por desarrollar) |
-| 15 | [23.15 · Premios de periodismo, crónica y reportaje](../classes/23/15/README.md) | Expediente de una pieza periodística con prueba de publicación y créditos del equipo. | 📝 ficha (por desarrollar) |
-| 16 | [23.16 · Literatura infantil, juvenil, cómic y novela gráfica](../classes/23/16/README.md) | Acuerdo de colaboración y muestra gráfica preparada para una convocatoria. | 📝 ficha (por desarrollar) |
-| 17 | [23.17 · Premios de dramaturgia, guion y adaptaciones](../classes/23/17/README.md) | Ficha de un guion o texto teatral con derechos verificados y cesión prevista. | 📝 ficha (por desarrollar) |
-| 18 | [23.18 · Becas de creación, residencias y fondos culturales](../classes/23/18/README.md) | Proyecto de beca de dos páginas con cronograma, presupuesto y obligaciones. | 📝 ficha (por desarrollar) |
+| 5 | [23.05 · Premios literarios de Argentina, Uruguay y Paraguay](../classes/23/05/README.md) | Comparación de tres bases rioplatenses con costo de envío y requisitos de residencia. | ✅ desarrollada |
+| 6 | [23.06 · Premios literarios de México y Centroamérica](../classes/23/06/README.md) | Lista de cinco certámenes con requisito de residencia verificado o marcado como dudoso. | ✅ desarrollada |
+| 7 | [23.07 · Premios literarios de Colombia, Venezuela, Ecuador, Perú y Bolivia](../classes/23/07/README.md) | Registro de búsqueda con fuente primaria, fecha y datos faltantes por cada país andino. | ✅ desarrollada |
+| 8 | [23.08 · Premios literarios del Caribe hispanohablante](../classes/23/08/README.md) | Fichas de tres convocatorias caribeñas con estado marcado como verificado o no verificado. | ✅ desarrollada |
+| 9 | [23.09 · Premios internacionales y participación transfronteriza](../classes/23/09/README.md) | Lista de comprobación transfronteriza aplicada a una convocatoria con sus riesgos. | ✅ desarrollada |
+| 10 | [23.10 · Certámenes de novela y narrativa extensa](../classes/23/10/README.md) | Comparación de tres premios de novela con extensión, exclusividad y derechos cedidos. | ✅ desarrollada |
+| 11 | [23.11 · Concursos de cuento, relato breve y microrrelato](../classes/23/11/README.md) | Matriz de relatos con dónde está cada uno, hasta cuándo y qué permiten las bases. | ✅ desarrollada |
+| 12 | [23.12 · Certámenes de poesía y antipoesía](../classes/23/12/README.md) | Plan de un poemario para postular, con registro de poemas ya difundidos. | ✅ desarrollada |
+| 13 | [23.13 · Premios de ensayo, filosofía, pensamiento y no ficción](../classes/23/13/README.md) | Propuesta de ensayo con tesis, índice, muestra y permisos necesarios. | ✅ desarrollada |
+| 14 | [23.14 · Premios de investigación y divulgación científica y tecnológica](../classes/23/14/README.md) | Ficha de elegibilidad de un trabajo de divulgación con autoría y fuentes. | ✅ desarrollada |
+| 15 | [23.15 · Premios de periodismo, crónica y reportaje](../classes/23/15/README.md) | Expediente de una pieza periodística con prueba de publicación y créditos del equipo. | ✅ desarrollada |
+| 16 | [23.16 · Literatura infantil, juvenil, cómic y novela gráfica](../classes/23/16/README.md) | Acuerdo de colaboración y muestra gráfica preparada para una convocatoria. | ✅ desarrollada |
+| 17 | [23.17 · Premios de dramaturgia, guion y adaptaciones](../classes/23/17/README.md) | Ficha de un guion o texto teatral con derechos verificados y cesión prevista. | ✅ desarrollada |
+| 18 | [23.18 · Becas de creación, residencias y fondos culturales](../classes/23/18/README.md) | Proyecto de beca de dos páginas con cronograma, presupuesto y obligaciones. | ✅ desarrollada |
 | 19 | [23.19 · Investigación de convocatorias y verificación de fuentes oficiales](../classes/23/19/README.md) | Protocolo de verificación aplicado a una convocatoria con fuente, fecha y estado. | ✅ desarrollada |
 | 20 | [23.20 · Análisis comparado de bases, elegibilidad y restricciones](../classes/23/20/README.md) | Matriz comparada de tres bases con dudas formuladas por escrito. | ✅ desarrollada |
 | 21 | [23.21 · Jurados, criterios de evaluación y selección de manuscritos](../classes/23/21/README.md) | Lectura de criterios de una convocatoria y autoevaluación con rúbrica propia. | ✅ desarrollada |
 | 22 | [23.22 · Preparación profesional del expediente de postulación](../classes/23/22/README.md) | Carpeta de expediente con lista de control y copia congelada de la versión enviada. | ✅ desarrollada |
-| 23 | [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md) | Registro de autoría y versiones con declaración de uso de herramientas. | 📝 ficha (por desarrollar) |
-| 24 | [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md) | Ficha económica de un premio con importe, cesión, costos y preguntas fiscales. | 📝 ficha (por desarrollar) |
-| 25 | [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md) | Calendario anual con registro de envíos, respuestas y plan ante ganar o no ganar. | 📝 ficha (por desarrollar) |
-| 26 | [23.26 · Proyecto integrador: portafolio profesional y plan internacional de postulaciones](../classes/23/26/README.md) | Portafolio completo con plan anual de postulaciones y verificación fechada. | 📝 ficha (por desarrollar) |
+| 23 | [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md) | Registro de autoría y versiones con declaración de uso de herramientas. | ✅ desarrollada |
+| 24 | [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md) | Ficha económica de un premio con importe, cesión, costos y preguntas fiscales. | ✅ desarrollada |
+| 25 | [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md) | Calendario anual con registro de envíos, respuestas y plan ante ganar o no ganar. | ✅ desarrollada |
+| 26 | [23.26 · Proyecto integrador: portafolio profesional y plan internacional de postulaciones](../classes/23/26/README.md) | Portafolio completo con plan anual de postulaciones y verificación fechada. | ✅ desarrollada |
 
 ## 📖 Clase por clase
 
-Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque son hoy **fichas de estudio** con plantilla común; su contenido propio está en el [ROADMAP](../ROADMAP.md).
+Cada descripción responde a la pregunta de la clase, su idea central, un ejemplo, lo que suele costar y con qué se conecta. Las clases de este bloque están **desarrolladas** (revisión experta pendiente).
 
 ### 01. Ecosistema mundial de premios y certámenes literarios
 

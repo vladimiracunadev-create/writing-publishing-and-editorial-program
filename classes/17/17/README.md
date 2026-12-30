@@ -436,6 +436,8 @@ Esta clase reúne Obsesiones temáticas y proyecto de obra, que te ayuda a decir
 
 La siguiente clase es Proyecto: manuscrito de 30 páginas con carpeta de revisión. Allí estas tres piezas pasan a formar parte de la entrega final del bloque.
 
+El expediente completo para premios, con carta, sinopsis y declaraciones, se arma en la clase 23.22.
+
 ---
 
 <div align="center">
