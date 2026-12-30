@@ -142,6 +142,12 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 - Prometer un libro sin tiempo ni recursos de investigación realistas.
 - Ignorar derechos de reproducción de imágenes, gráficos y fragmentos extensos.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Identifica premios de ensayo, divulgación y becas de investigación, y documenta permisos y fuentes antes de postular.
+- **Evidencia:** Proyecto de ensayo con presupuesto y dos convocatorias analizadas.
+- **Se estudia en:** [23.13 · Premios de ensayo, filosofía, pensamiento y no ficción](../classes/23/13/README.md) · [23.14 · Premios de investigación y divulgación científica y tecnológica](../classes/23/14/README.md) · [23.18 · Becas de creación, residencias y fondos culturales](../classes/23/18/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes una propuesta de libro completa con tesis, público, estructura y comparables.

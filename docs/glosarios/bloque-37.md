@@ -114,7 +114,7 @@
 | **obra huérfana** | orphan work | Obra sin titular localizable | [37.03](../../classes/37/03/README.md) · [37.04](../../classes/37/04/README.md) · [37.13](../../classes/37/13/README.md) |
 | **Obra por encargo** | commissioned work | Creada a pedido; su titularidad depende de ley y contrato. | [37.03](../../classes/37/03/README.md) |
 | **Opción** | option | Preferencia sobre una obra o derecho futuro | [37.06](../../classes/37/06/README.md) · [37.09](../../classes/37/09/README.md) |
-| **Originalidad** | originality | Que la creación procede del autor y alcanza el mínimo que exige la ley. | [37.01](../../classes/37/01/README.md) |
+| **originalidad** | originality | Creación propia, no copia de expresión ajena | [37.01](../../classes/37/01/README.md) |
 | **Paráfrasis** | paraphrase | Reformulación fiel de una idea ajena con palabras propias | [37.14](../../classes/37/14/README.md) |
 | **parodia** | parody | Imitación de un estilo o género con intención de juego o burla. | [37.05](../../classes/37/05/README.md) |
 | **Participación** | participation | Parte de los ingresos o resultados. | [37.09](../../classes/37/09/README.md) |

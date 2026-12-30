@@ -137,6 +137,12 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 - Uso de IA sin verificación: referencias inexistentes y errores plausibles ([33.09](../classes/33/09/README.md)).
 - Consejos de salud sin respaldo ni advertencias adecuadas.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Busca premios y fondos de divulgación y declara conflictos de interés y el respaldo de cada afirmación.
+- **Evidencia:** Solicitud simulada a un premio de divulgación.
+- **Se estudia en:** [23.14 · Premios de investigación y divulgación científica y tecnológica](../classes/23/14/README.md) · [23.18 · Becas de creación, residencias y fondos culturales](../classes/23/18/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes un artículo o capítulo de divulgación revisado por un/a especialista del campo.

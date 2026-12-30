@@ -156,7 +156,7 @@
 | **fomento lector** | reading promotion | Acciones que favorecen la lectura sin imponerla | [31.20](../../classes/31/20/README.md) |
 | **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [21.04](../../classes/21/04/README.md) · [21.13](../../classes/21/13/README.md) · [21.18](../../classes/21/18/README.md) · [21.19](../../classes/21/19/README.md) · +10 |
 | **Fondo común** | global fund | Cantidad que se reparte entre autores según la lectura. | [24.10](../../classes/24/10/README.md) · [24.15](../../classes/24/15/README.md) |
-| **Fondo concursable** | competitive grant | Apoyo asignado por convocatoria y evaluación. | [38.12](../../classes/38/12/README.md) · [47.16](../../classes/47/16/README.md) |
+| **Fondo concursable** | competitive grant fund | Dinero público repartido entre proyectos que compiten según bases | [23.04](../../classes/23/04/README.md) · [38.12](../../classes/38/12/README.md) · [47.16](../../classes/47/16/README.md) |
 | **Fondo de reserva** | Cash buffer | Dinero apartado para desfases e imprevistos | [22.10](../../classes/22/10/README.md) · [22.20](../../classes/22/20/README.md) |
 | **Fondo editorial** | backlist | Títulos anteriores que siguen disponibles | [21.20](../../classes/21/20/README.md) · [39.19](../../classes/39/19/README.md) · [40.02](../../classes/40/02/README.md) · [41.19](../../classes/41/19/README.md) · +1 |
 | **fondo histórico** | historical holdings | Conjunto antiguo de catálogo, archivo y objetos | [31.19](../../classes/31/19/README.md) |
@@ -221,7 +221,7 @@
 | **Fuente independiente** | Independent source | Fuente que no deriva de otra ya usada | [12.15](../../classes/12/15/README.md) |
 | **Fuente maestra** | master record | Registro interno del que salen los envíos | [21.17](../../classes/21/17/README.md) |
 | **Fuente normativa** | prescriptive source | Obra que recomienda o fija criterios | [19.18](../../classes/19/18/README.md) |
-| **fuente primaria** | primary source | Material original respecto de la pregunta que se investiga. | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · [06.02](../../classes/06/02/README.md) · [08.20](../../classes/08/20/README.md) · +12 |
+| **fuente primaria** | primary source | Material original respecto de la pregunta que se investiga. | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · [06.02](../../classes/06/02/README.md) · [08.20](../../classes/08/20/README.md) · +13 |
 | **Fuente principal** | chief source of information | Parte del recurso que se prefiere para tomar datos. | [31.05](../../classes/31/05/README.md) |
 | **Fuente propia** | first-party source | Registro producido por tu organización o por ti. | [43.01](../../classes/43/01/README.md) |
 | **fuente secundaria** | secondary source | Trabajo que interpreta o relata a partir de primarias. | [05.09](../../classes/05/09/README.md) · [06.02](../../classes/06/02/README.md) · [08.24](../../classes/08/24/README.md) · [11.03](../../classes/11/03/README.md) · +4 |

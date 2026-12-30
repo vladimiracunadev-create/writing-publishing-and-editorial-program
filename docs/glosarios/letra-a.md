@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**392 términos** de las clases.
+**393 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -65,6 +65,7 @@
 | **Acuerdo de servicio** | service agreement | Condiciones aceptadas sobre un trabajo y su pago | [19.33](../../classes/19/33/README.md) |
 | **Acuerdo entre evaluadores** | inter-rater agreement | Grado de coincidencia entre quienes puntúan | [33.23](../../classes/33/23/README.md) · [50.02](../../classes/50/02/README.md) |
 | **Acumulación** | cumulative pattern | Estructura que suma un elemento en cada paso | [08.15](../../classes/08/15/README.md) |
+| **acuse** | acknowledgement | Prueba de que el envío fue recibido o remitido | [23.22](../../classes/23/22/README.md) |
 | **Acuse de recibo** | acknowledgment | Confirmación de que la revista recibió el envío. | [29.07](../../classes/29/07/README.md) · [30.04](../../classes/30/04/README.md) |
 | **Adab** | adab | Cultura letrada que combina instrucción y entretenimiento | [14.09](../../classes/14/09/README.md) |
 | **Adaptación** | adaptation | Ajuste de grafía o pronunciación al español | [03.21](../../classes/03/21/README.md) · [13.23](../../classes/13/23/README.md) · [14.06](../../classes/14/06/README.md) · [14.26](../../classes/14/26/README.md) · +4 |
@@ -104,7 +105,7 @@
 | **Agente literario** | literary agent | Intermediario que representa a autores y negocia derechos | [13.08](../../classes/13/08/README.md) · [13.23](../../classes/13/23/README.md) · [21.10](../../classes/21/10/README.md) · [22.05](../../classes/22/05/README.md) · +2 |
 | **Agnosticismo metodológico** | methodological agnosticism | Regla de investigación que no afirma ni niega la dimensión sobrenatural de lo estudiado | [15.01](../../classes/15/01/README.md) |
 | **Agotamiento** | exhaustion | Pérdida del control sobre la reventa de un ejemplar ya vendido. | [37.02](../../classes/37/02/README.md) |
-| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [21.01](../../classes/21/01/README.md) · [24.12](../../classes/24/12/README.md) · [24.13](../../classes/24/13/README.md) · [24.14](../../classes/24/14/README.md) · +6 |
+| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [21.01](../../classes/21/01/README.md) · [23.19](../../classes/23/19/README.md) · [24.12](../../classes/24/12/README.md) · [24.13](../../classes/24/13/README.md) · +7 |
 | **Agrupación** | clustering | Reunión de unidades según un criterio de parecido. | [33.06](../../classes/33/06/README.md) · [35.02](../../classes/35/02/README.md) |
 | **Agrupamiento** | chunking | Reunir varios detalles bajo una idea que los organiza. | [01.02](../../classes/01/02/README.md) |
 | **Aguda** | oxytone | Palabra con la tónica en la última sílaba. | [03.02](../../classes/03/02/README.md) |
@@ -308,7 +309,7 @@
 | **Asimetría** | asymmetry | Desigualdad de poder, información o interés | [07.15](../../classes/07/15/README.md) |
 | **ASIN** | Amazon Standard Identification Number | Código interno del catálogo de Amazon. | [24.06](../../classes/24/06/README.md) |
 | **Asíndeton** | asyndeton | Omisión de conjunciones | [03.17](../../classes/03/17/README.md) · [04.05](../../classes/04/05/README.md) |
-| **Asistencia** | AI-assisted work | Intervención de una herramienta sobre contenido producido por una persona que decide cada cambio. | [33.02](../../classes/33/02/README.md) · [49.08](../../classes/49/08/README.md) |
+| **asistencia** | assistance | Apoyo de una herramienta sobre un texto propio | [23.23](../../classes/23/23/README.md) · [33.02](../../classes/33/02/README.md) · [49.08](../../classes/49/08/README.md) |
 | **Asociación** | Association | Relación observada entre variables, que no implica causa | [12.07](../../classes/12/07/README.md) · [33.09](../../classes/33/09/README.md) |
 | **Asociación profesional** | professional association | Organización de personas de un oficio con fines comunes. | [51.05](../../classes/51/05/README.md) |
 | **Asonancia** | assonance | Coincidencia de vocales al final del verso | [14.10](../../classes/14/10/README.md) |
@@ -378,7 +379,7 @@
 | **Autor implícito** | implied author | Imagen de quien organiza la obra que el lector reconstruye | [07.21](../../classes/07/21/README.md) · [44.04](../../classes/44/04/README.md) |
 | **Autor y año** | author-date | Sistema que cita entre paréntesis y lista al final | [19.21](../../classes/19/21/README.md) |
 | **Autor-fecha** | author-date | Sistema que señala con apellido y año | [29.14](../../classes/29/14/README.md) |
-| **Autoría** | authorship | Condición de quien crea un texto y responde por él | [02.15](../../classes/02/15/README.md) · [49.02](../../classes/49/02/README.md) |
+| **Autoría** | authorship | Condición de quien crea un texto y responde por él | [02.15](../../classes/02/15/README.md) · [23.23](../../classes/23/23/README.md) · [49.02](../../classes/49/02/README.md) |
 | **Autoría colectiva** | collective authorship | Firma que reconoce una creación comunitaria. | [49.12](../../classes/49/12/README.md) |
 | **Autoría de cortesía** | honorary authorship | Firma de quien no cumple los criterios. | [49.02](../../classes/49/02/README.md) |
 | **Autoría fantasma** | ghost authorship | Contribución sin firma | [29.19](../../classes/29/19/README.md) · [49.02](../../classes/49/02/README.md) |

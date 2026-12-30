@@ -3,7 +3,7 @@
 > **Para quién:** autores y autoras que quieren publicar por cuenta propia con estándares profesionales: de la preparación del manuscrito a la distribución y el marketing.  
 > **Qué logra:** producir un libro impreso y digital de calidad, elegir plataformas con criterio, fijar precio y regalías con números reales, cuidar los metadatos y vender sin vulnerar políticas ni la ética.  
 > **Nivel de entrada:** manuscrito terminado o casi; manejo básico de procesador de texto.  
-> **Duración orientativa** (2 h por clase, 10 h/semana): las 8 partes suman 184 clases ≈ 368 h ≈ 37 semanas; el itinerario núcleo de esta ruta (48 clases enlazadas abajo) ≈ 96 h ≈ 10 semanas.  
+> **Duración orientativa** (2 h por clase, 10 h/semana): las 9 partes suman 210 clases ≈ 420 h ≈ 42 semanas; el itinerario núcleo de esta ruta (48 clases enlazadas abajo) ≈ 96 h ≈ 10 semanas.  
 > **Credenciales de referencia:** no existe certificación para autopublicar; la evidencia es un título publicado con archivos validados, metadatos completos y plan de lanzamiento. El programa ofrece certificación interna.
 
 ## Temas clave
@@ -13,6 +13,7 @@ manuscrito, producción, plataformas, metadatos, precio, distribución, marketin
 <!-- partes:inicio -->
 ## Partes del programa que recorre
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 22.01–22.20
+- [Parte 23 · Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · clases 23.01–23.26
 - [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) · clases 24.01–24.25
 - [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
 - [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · clases 26.01–26.24
@@ -44,6 +45,8 @@ Publicar como editor/a de tu propio libro, asumiendo las funciones que una edito
 ## 🗺️ Recorrido por etapas
 
 Seis etapas: negocio del autor, plataformas, producción, calidad, metadatos y comercialización. Las plataformas cambian políticas con frecuencia: contrasta siempre con la documentación oficial vigente.
+
+> Antes de autopublicar, recorre el [Bloque 23](../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md): muchos concursos exigen obra inédita.
 
 ### Etapa 1 — El autor como profesional
 **Partes:** [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) — 8 clases del itinerario (≈ 16 h).
@@ -160,7 +163,7 @@ Registra cada entrega con la [plantilla de evidencia de clase](../templates/evid
 
 - [16-metadatos](./16-metadatos.md) — para especializarte en descubribilidad
 - [08-diseno-maquetacion](./08-diseno-maquetacion.md) — si te atrae el diseño del libro
-- [26-marketing-libro](./25-marketing-libro.md) — para profundizar en el marketing del libro
+- [25-marketing-libro](./25-marketing-libro.md) — para profundizar en el marketing del libro
 - [12-derechos-propiedad-intelectual](./12-derechos-propiedad-intelectual.md) — para contratos y licencias
 
 ---

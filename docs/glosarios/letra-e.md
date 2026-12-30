@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**371 términos** de las clases.
+**373 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -21,7 +21,7 @@
 | **Ecosistema cerrado** | walled garden | Tienda cuyos libros no se abren fuera de sus programas | [27.19](../../classes/27/19/README.md) |
 | **Ecualizador** | equalizer | Herramienta que modifica zonas de frecuencia. | [36.08](../../classes/36/08/README.md) |
 | **Edad orientativa** | suggested age range | Indicación aproximada de adecuación | [41.21](../../classes/41/21/README.md) |
-| **Edición** | edition | Conjunto de ejemplares de una publicación con un texto y presentación definidos. | [01.12](../../classes/01/12/README.md) · [03.25](../../classes/03/25/README.md) · [13.31](../../classes/13/31/README.md) · [15.01](../../classes/15/01/README.md) · +4 |
+| **Edición** | edition | Conjunto de ejemplares de una publicación con un texto y presentación definidos. | [01.12](../../classes/01/12/README.md) · [03.25](../../classes/03/25/README.md) · [13.31](../../classes/13/31/README.md) · [15.01](../../classes/15/01/README.md) · +5 |
 | **Edición actualizada** | Updated edition | Nueva versión con datos revisados | [08.28](../../classes/08/28/README.md) |
 | **Edición bilingüe** | bilingual edition | edición que presenta un texto en dos lenguas | [09.13](../../classes/09/13/README.md) · [09.16](../../classes/09/16/README.md) · [13.26](../../classes/13/26/README.md) · [14.23](../../classes/14/23/README.md) |
 | **Edición comentada** | annotated edition | Texto acompañado de introducción, notas o comentario | [08.33](../../classes/08/33/README.md) |
@@ -82,7 +82,7 @@
 | **Elástica** | elastic | Valor absoluto mayor que uno. | [43.12](../../classes/43/12/README.md) |
 | **Elasticidad** | price elasticity | Sensibilidad de la demanda al precio. | [40.12](../../classes/40/12/README.md) |
 | **Elasticidad de precio** | price elasticity | Variación porcentual de cantidad entre la de precio. | [43.12](../../classes/43/12/README.md) |
-| **Elegibilidad** | Eligibility | Condiciones que una obra o persona debe cumplir para competir | [14.30](../../classes/14/30/README.md) · [38.12](../../classes/38/12/README.md) |
+| **Elegibilidad** | Eligibility | Condiciones que una obra o persona debe cumplir para competir | [14.30](../../classes/14/30/README.md) · [23.20](../../classes/23/20/README.md) · [38.12](../../classes/38/12/README.md) |
 | **Elemento** | element | Unidad de marcado con su etiqueta, atributos y contenido | [25.22](../../classes/25/22/README.md) · [28.09](../../classes/28/09/README.md) · [29.11](../../classes/29/11/README.md) |
 | **Elemento del titular** | registrant element | Parte asignada a quien recibió el bloque. | [28.02](../../classes/28/02/README.md) |
 | **Elemento fijo** | fixed element | Rasgo común que no se decide por volumen | [21.25](../../classes/21/25/README.md) |
@@ -249,7 +249,7 @@
 | **Esquema o escaleta** | outline | Lista ordenada de escenas o bloques con lo que cambia en cada uno | [06.03](../../classes/06/03/README.md) |
 | **Estabilidad** | stability | Grado en que un resultado se mantiene al repetir con cambios pequeños. | [33.06](../../classes/33/06/README.md) |
 | **Estacionalidad** | seasonality | Variación que se repite según la época del año | [39.13](../../classes/39/13/README.md) · [41.19](../../classes/41/19/README.md) · [43.03](../../classes/43/03/README.md) |
-| **Estado** | state | Memoria del relato: marcas, números y objetos | [07.30](../../classes/07/30/README.md) · [25.25](../../classes/25/25/README.md) · [45.08](../../classes/45/08/README.md) · [46.19](../../classes/46/19/README.md) · +1 |
+| **Estado** | state | Memoria del relato: marcas, números y objetos | [07.30](../../classes/07/30/README.md) · [23.19](../../classes/23/19/README.md) · [25.25](../../classes/25/25/README.md) · [45.08](../../classes/45/08/README.md) · +2 |
 | **Estado de la cuestión** | literature review | Exposición de lo que se ha investigado sobre el problema | [08.32](../../classes/08/32/README.md) · [12.04](../../classes/12/04/README.md) |
 | **Estado del arte** | state of the art | Panorama de un campo | [34.17](../../classes/34/17/README.md) |
 | **Estado editorial** | publishing status | Situación del producto para quien lo publica. | [28.13](../../classes/28/13/README.md) |
@@ -318,6 +318,7 @@
 | **European Accessibility Act** | European Accessibility Act | Nombre común de la Directiva (UE) 2019/882 | [27.16](../../classes/27/16/README.md) |
 | **Evaluación** | evaluation | Señales de por qué importa lo narrado. | [18.10](../../classes/18/10/README.md) |
 | **Evaluación anónima** | blind review | Lectura en la que se oculta la identidad de una o ambas partes. | [30.05](../../classes/30/05/README.md) |
+| **Evaluación ciega** | blind review | Evaluación sin conocer la identidad del postulante | [23.04](../../classes/23/04/README.md) |
 | **Evaluación cualitativa** | qualitative assessment | Juicio basado en la lectura del trabajo | [29.18](../../classes/29/18/README.md) |
 | **Evaluación de fuentes** | source evaluation | Juicio razonado sobre cuánto apoyo puede dar una fuente | [34.06](../../classes/34/06/README.md) |
 | **Evaluación formativa** | formative assessment | Valoración orientada a decidir qué aprender a continuación | [06.26](../../classes/06/26/README.md) · [08.30](../../classes/08/30/README.md) · [48.01](../../classes/48/01/README.md) |
@@ -342,6 +343,7 @@
 | **Exclusión** | Exclusion | Elemento que el precio no cubre | [26.20](../../classes/26/20/README.md) · [47.19](../../classes/47/19/README.md) |
 | **Exclusiva** | exclusive | Material ofrecido a un solo medio | [21.15](../../classes/21/15/README.md) |
 | **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [21.12](../../classes/21/12/README.md) · [22.05](../../classes/22/05/README.md) · [22.07](../../classes/22/07/README.md) · [24.10](../../classes/24/10/README.md) · +15 |
+| **excluyente** | disqualifying | Condición cuyo incumplimiento impide participar | [23.20](../../classes/23/20/README.md) |
 | **Exégesis** | exegesis | Explicación metódica del sentido de un texto | [08.33](../../classes/08/33/README.md) |
 | **Exégesis coránica** | tafsir | Literatura de comentario al Corán. | [15.10](../../classes/15/10/README.md) |
 | **Exención** | waiver | Dispensa total o parcial de un cargo. | [29.04](../../classes/29/04/README.md) |
@@ -355,7 +357,7 @@
 | **Expansión de texto** | text expansion | Alargamiento del texto al pasar de una lengua a otra. | [32.08](../../classes/32/08/README.md) |
 | **Expectativa** | expectation | lo que el texto hace anticipar | [10.01](../../classes/10/01/README.md) · [39.08](../../classes/39/08/README.md) |
 | **expectativa falsa** | false expectation | Creencia que el texto induce y que no se cumplirá. | [04.16](../../classes/04/16/README.md) |
-| **Expediente** | project file | Conjunto ordenado de versiones y documentos del proceso | [02.16](../../classes/02/16/README.md) · [21.18](../../classes/21/18/README.md) · [31.15](../../classes/31/15/README.md) · [33.26](../../classes/33/26/README.md) · +4 |
+| **Expediente** | project file | Conjunto ordenado de versiones y documentos del proceso | [02.16](../../classes/02/16/README.md) · [21.18](../../classes/21/18/README.md) · [23.22](../../classes/23/22/README.md) · [31.15](../../classes/31/15/README.md) · +5 |
 | **Experimento mental** | thought experiment | Caso imaginado y declarado como tal para poner a prueba una idea | [08.22](../../classes/08/22/README.md) |
 | **Exploración** | skimming | Lectura selectiva para obtener una idea general. | [01.03](../../classes/01/03/README.md) · [35.13](../../classes/35/13/README.md) |
 | **Explosión combinatoria** | combinatorial explosion | Crecimiento muy rápido de caminos al sumar decisiones | [07.30](../../classes/07/30/README.md) |

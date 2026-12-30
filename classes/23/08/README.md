@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+El Caribe hispanohablante incluye convocatorias de Cuba, República Dominicana y Puerto Rico, además de premios con alcance latinoamericano. La clase atiende a dificultades concretas: envío postal, formatos exigidos, pago de premios desde otro país y disponibilidad irregular de las bases en línea. No presupone que un premio siga activo por haber existido; enseña a declararlo no verificado cuando no aparece un documento vigente.
+
+**Evidencia sugerida:** Fichas de tres convocatorias caribeñas con estado marcado como verificado o no verificado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios literarios del Caribe hispanohablante**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

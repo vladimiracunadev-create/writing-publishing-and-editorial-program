@@ -186,6 +186,8 @@ for p in parts:
 # --- glosarios
 import glosarios  # noqa: E402
 glosarios.generar(parts)
+import premios  # noqa: E402
+premios.generar(parts)
 
 # --- README: tabla de partes y cifras
 rows = ["| Bloque | Tema | Qué se aprende | Clases | Guía |", "|--:|---|---|--:|---|"]

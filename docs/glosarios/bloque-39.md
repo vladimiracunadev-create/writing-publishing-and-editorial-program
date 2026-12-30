@@ -33,7 +33,7 @@
 | **canal** | channel | Medio por el que circula el texto, como el papel, el correo o la pantalla. | [39.15](../../classes/39/15/README.md) |
 | **Canal de denuncia** | whistleblowing channel | Vía para avisar de posibles faltas | [39.21](../../classes/39/21/README.md) |
 | **Capacidad** | capacity | Trabajo que el equipo y el presupuesto pueden sostener | [39.11](../../classes/39/11/README.md) · [39.22](../../classes/39/22/README.md) |
-| **Carga** | workload | Esfuerzo que se pide | [39.11](../../classes/39/11/README.md) |
+| **carga** | burden | Conjunto de cesiones, obligaciones y costos que se asumen | [39.11](../../classes/39/11/README.md) |
 | **Cartera** | portfolio | Conjunto de compromisos gestionados como un todo | [39.03](../../classes/39/03/README.md) |
 | **Causa raíz** | root cause | Condición del proceso que produce un fallo repetido. | [39.17](../../classes/39/17/README.md) |
 | **Centro de costo** | cost centre | Unidad a la que se atribuyen gastos | [39.05](../../classes/39/05/README.md) |
@@ -150,7 +150,7 @@
 | **Regalía escalonada** | escalating royalty | Porcentaje que cambia por tramos | [39.09](../../classes/39/09/README.md) |
 | **Registro de crisis** | incident log | Secuencia fechada de hechos y decisiones | [39.16](../../classes/39/16/README.md) |
 | **Registro maestro** | master record | Ficha autoritativa de cada entidad | [39.18](../../classes/39/18/README.md) |
-| **Rendición de cuentas** | financial reporting | Demostración del uso de los recursos. | [39.01](../../classes/39/01/README.md) |
+| **Rendición de cuentas** | financial report | Documentos que justifican cómo se usaron los recursos | [39.01](../../classes/39/01/README.md) |
 | **Renuncia** | trade-off | Opción que se abandona para concentrar recursos | [39.02](../../classes/39/02/README.md) |
 | **Represalia** | retaliation | Castigo por avisar | [39.21](../../classes/39/21/README.md) |
 | **Reserva** | idea file | Archivo de ideas no desarrolladas con la razón de su aplazamiento | [39.05](../../classes/39/05/README.md) |

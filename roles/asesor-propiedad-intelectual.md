@@ -123,6 +123,12 @@ Empleadores típicos: estudios jurídicos, departamentos legales de editoriales,
 - Dar garantías de resultado sobre disputas o registros.
 - Ignorar la evolución normativa en IA, plataformas y datos de entrenamiento.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Examina cesiones, exclusividad, adaptaciones y política sobre inteligencia artificial de las bases de un certamen.
+- **Evidencia:** Informe de riesgos contractuales de unas bases.
+- **Se estudia en:** [23.20 · Análisis comparado de bases, elegibilidad y restricciones](../classes/23/20/README.md) · [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md) · [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Redactaste un contrato de edición modelo y justificaste cada cláusula crítica.

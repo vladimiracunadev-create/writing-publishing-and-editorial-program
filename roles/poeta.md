@@ -138,6 +138,12 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 - Exposición de terceros en poemas confesionales (privacidad y difamación).
 - Descuidar la salud y la sostenibilidad del oficio.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Ordena poemarios para certámenes, comprueba qué poemas ya se publicaron y distingue el premio a libro inédito del premio a obra publicada.
+- **Evidencia:** Poemario con registro de publicaciones previas y matriz de elegibilidad.
+- **Se estudia en:** [23.12 · Certámenes de poesía y antipoesía](../classes/23/12/README.md) · [23.20 · Análisis comparado de bases, elegibilidad y restricciones](../classes/23/20/README.md) · [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes un manuscrito de poemario con orden y criterio, no solo una colección.

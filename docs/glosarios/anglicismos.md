@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**224 términos** que el oficio usa sin traducir.
+**225 términos** que el oficio usa sin traducir.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -54,6 +54,7 @@
 | **Deixis** | Deixis | Señalamiento que depende de quién habla, dónde y cuándo. | [04.12](../../classes/04/12/README.md) |
 | **Delta E** | Delta E | Medida de la diferencia entre dos colores | [26.18](../../classes/26/18/README.md) |
 | **Descriptor** | descriptor | Descripción observable de un nivel | [33.23](../../classes/33/23/README.md) · [50.01](../../classes/50/01/README.md) · [50.02](../../classes/50/02/README.md) |
+| **detector** | detector | Programa que estima si un texto fue generado | [23.23](../../classes/23/23/README.md) · [33.22](../../classes/33/22/README.md) |
 | **Deus ex machina** | deus ex machina | Solución ajena a la lógica establecida en la historia | [07.24](../../classes/07/24/README.md) · [07.32](../../classes/07/32/README.md) |
 | **Dharma** | dharma | Deber, rectitud u orden según el contexto | [14.06](../../classes/14/06/README.md) |
 | **Diáspora** | diaspora | Comunidad dispersa que mantiene vínculos con un origen y entre sí. | [14.20](../../classes/14/20/README.md) |

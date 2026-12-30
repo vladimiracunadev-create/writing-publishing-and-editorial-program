@@ -142,6 +142,12 @@ Existen modelos variados: publicación en exclusiva con una tienda, distribució
 - No registrar ISBN propios ni conservar archivos fuente y copias de seguridad ([25.28](../classes/25/28/README.md)).
 - Descuidar impuestos y retenciones.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Decide, antes de publicar, si una obra debe reservarse para concursos que exigen ineditud o si ya solo puede optar a premios para obra publicada.
+- **Evidencia:** Decisión razonada entre concursar y autopublicar.
+- **Se estudia en:** [23.02 · Clasificación de premios, reconocimientos, becas y subvenciones](../classes/23/02/README.md) · [23.20 · Análisis comparado de bases, elegibilidad y restricciones](../classes/23/20/README.md) · [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes archivos finales de interior, cubierta y EPUB validados.

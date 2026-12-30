@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+España combina premios editoriales, galardones institucionales, certámenes locales y convocatorias de entidades. La clase enseña a situar cada uno según su convocante y su modalidad, a reconocer que un premio editorial suele ligarse a una cesión de derechos y a distinguir los galardones que se conceden a obra publicada de los que admiten manuscritos. No se memoriza una lista: se practica la lectura de bases y la comprobación de la edición vigente.
+
+**Evidencia sugerida:** Fichas fechadas de cinco convocatorias españolas con fuente consultada y estado.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios literarios de España**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

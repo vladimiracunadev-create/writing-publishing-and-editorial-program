@@ -75,7 +75,7 @@
 | **Norma panhispánica** | pan-Hispanic standard | referencia compartida por las academias que reconoce variación legítima | [03.25](../../classes/03/25/README.md) |
 | **Norma pluricéntrica** | pluricentric norm | Varias referencias cultas para una misma lengua. | [16.04](../../classes/16/04/README.md) |
 | **Norma técnica** | technical standard | Documento que describe cómo lograr un resultado y puede ser referido por una ley | [27.16](../../classes/27/16/README.md) |
-| **Normalización** | normalization | unificación de formas sin cambiar el contenido | [03.28](../../classes/03/28/README.md) · [04.15](../../classes/04/15/README.md) · [29.14](../../classes/29/14/README.md) · [29.18](../../classes/29/18/README.md) · +1 |
+| **Normalización** | normalization | unificación de formas sin cambiar el contenido | [03.28](../../classes/03/28/README.md) · [04.15](../../classes/04/15/README.md) · [23.20](../../classes/23/20/README.md) · [29.14](../../classes/29/14/README.md) · +2 |
 | **Normalizar** | Normalize | Llevar ofertas distintas a una base común de comparación | [38.14](../../classes/38/14/README.md) |
 | **Nota** | note | Observación sobre un texto para mejorarlo. | [46.09](../../classes/46/09/README.md) · [46.21](../../classes/46/21/README.md) · [47.03](../../classes/47/03/README.md) |
 | **Nota abreviada** | Short note | Forma reducida de una fuente ya dada completa | [12.12](../../classes/12/12/README.md) |

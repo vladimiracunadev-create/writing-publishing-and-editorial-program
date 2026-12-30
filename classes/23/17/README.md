@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Dramaturgia, guion y adaptaciones añaden estreno, producción y derechos de terceros. La clase distingue premios a texto inédito de convocatorias que exigen montaje o desarrollo, advierte sobre adaptar obras protegidas sin autorización y enseña a preguntar qué se cede a productores o teatros. Se conecta con el bloque de guion, dramaturgia y escritura audiovisual y con escena y producción. Un ejemplo compara un concurso de lectura dramatizada con uno que se reserva el estreno.
+
+**Evidencia sugerida:** Ficha de un guion o texto teatral con derechos verificados y cesión prevista.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios de dramaturgia, guion y adaptaciones**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

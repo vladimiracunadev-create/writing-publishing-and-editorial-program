@@ -36,7 +36,7 @@
 | **Base y superestructura** | base and superstructure | Imagen de la relación entre economía e instituciones e ideas. | [44.08](../../classes/44/08/README.md) |
 | **Bases** | rules or guidelines | condiciones escritas de una convocatoria | [09.19](../../classes/09/19/README.md) · [14.30](../../classes/14/30/README.md) · [17.14](../../classes/17/14/README.md) · [38.12](../../classes/38/12/README.md) · +4 |
 | **Bases de envío** | submission guidelines | Requisitos que publica cada editorial | [22.04](../../classes/22/04/README.md) |
-| **Beca de creación** | writing grant | Apoyo concedido para desarrollar un proyecto | [22.08](../../classes/22/08/README.md) |
+| **Beca de creación** | writing grant | Apoyo concedido para desarrollar un proyecto | [22.08](../../classes/22/08/README.md) · [23.04](../../classes/23/04/README.md) |
 | **Bhagavad Gita** | Bhagavad Gita | Diálogo entre Arjuna y Krishna dentro del Mahabharata | [14.06](../../classes/14/06/README.md) |
 | **Biblia** | series bible | Documento de referencia de un universo o serie | [45.20](../../classes/45/20/README.md) · [46.08](../../classes/46/08/README.md) |
 | **Biblia de formato** | Format bible | Documento con el saber hacer y las reglas | [47.24](../../classes/47/24/README.md) |

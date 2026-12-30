@@ -138,6 +138,12 @@ La decisión final de compra suele pertenecer al comité editorial o a la gerenc
 - Subestimar el costo real de producción y devoluciones al fijar el anticipo.
 - Usar ideas de manuscritos rechazados en proyectos propios; es una falta ética y puede ser ilícito.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Conoce los premios como vía de descubrimiento y de compromiso editorial: anticipo, contrato y plazos de publicación.
+- **Evidencia:** Análisis de las condiciones editoriales de un premio.
+- **Se estudia en:** [23.01 · Ecosistema mundial de premios y certámenes literarios](../classes/23/01/README.md) · [23.21 · Jurados, criterios de evaluación y selección de manuscritos](../classes/23/21/README.md) · [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Has redactado al menos cinco informes de lectura con recomendación razonada.

@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Los premios de investigación y divulgación científica o tecnológica piden rigor verificable, y a veces distinguen entre artículo, libro, proyecto o trayectoria. La clase explica cómo acreditar resultados sin exagerarlos, qué hacer con la coautoría y los datos, y por qué una publicación previa puede ser requisito en un caso y descalificación en otro. Se conecta con publicación científica y editorial académica.
+
+**Evidencia sugerida:** Ficha de elegibilidad de un trabajo de divulgación con autoría y fuentes.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios de investigación y divulgación científica y tecnológica**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

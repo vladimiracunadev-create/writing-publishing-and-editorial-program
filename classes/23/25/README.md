@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Un año de postulaciones necesita calendario, registro de estados, reglas de incompatibilidad, revisión de resultados y descanso. La clase propone cómo tratar rechazos sin convertirlos en diagnóstico de tu valor, cómo decidir cuándo reenviar o revisar una obra y qué hacer si ganas: leer el contrato, comunicar retiradas, cuidar plazos y no suspender el oficio por la noticia, con un ejemplo de año completo.
+
+**Evidencia sugerida:** Calendario anual con registro de envíos, respuestas y plan ante ganar o no ganar.
+
 ## Propósito
 Construir una competencia utilizable sobre **Estrategia anual, seguimiento, rechazos y gestión posterior al premio**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

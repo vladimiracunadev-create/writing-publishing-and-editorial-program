@@ -128,6 +128,12 @@ La decisión editorial corresponde al editor, comité o evaluadores designados; 
 - Plagio al «parafrasear» demasiado el texto evaluado en el informe.
 - Discriminación por origen, género u orientación del autor.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Puede integrar comités de preselección: aplica criterios explícitos, respeta el anonimato y declara conflictos de interés.
+- **Evidencia:** Rúbrica de selección y dictamen de un original ficticio.
+- **Se estudia en:** [23.21 · Jurados, criterios de evaluación y selección de manuscritos](../classes/23/21/README.md) · [23.23 · Autoría, inteligencia artificial, originalidad e ineditud](../classes/23/23/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Has escrito al menos cinco informes de lectura con recomendación.

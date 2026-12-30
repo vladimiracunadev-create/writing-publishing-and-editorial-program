@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+No todo lo que se anuncia como reconocimiento es un premio. La clase distingue premio a obra inédita, premio a obra publicada, galardón por trayectoria, beca de creación, residencia, fondo público y subvención privada, según qué entregas, qué recibes y qué debes después. Un ejemplo: una beca que exige informes y un premio que exige ceder derechos parecen iguales en un titular. Se apoya en Concursos, convocatorias y becas, del bloque de escritura avanzada.
+
+**Evidencia sugerida:** Tabla de clasificación de ocho llamadas con obligaciones y beneficios de cada una.
+
 ## Propósito
 Construir una competencia utilizable sobre **Clasificación de premios, reconocimientos, becas y subvenciones**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

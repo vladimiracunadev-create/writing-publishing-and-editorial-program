@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**399 términos** de las clases.
+**400 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -205,7 +205,7 @@
 | **Remuestreo** | resampling | Cambio del número de píxeles de una imagen | [20.17](../../classes/20/17/README.md) · [25.17](../../classes/25/17/README.md) · [26.10](../../classes/26/10/README.md) |
 | **Remuneración por préstamo** | public lending right | Pago a titulares por el préstamo de sus obras | [37.12](../../classes/37/12/README.md) |
 | **Rendición** | reporting | Informes y justificación que exige un apoyo recibido | [17.14](../../classes/17/14/README.md) · [47.16](../../classes/47/16/README.md) |
-| **Rendición de cuentas** | financial reporting | Demostración del uso de los recursos. | [38.12](../../classes/38/12/README.md) · [39.01](../../classes/39/01/README.md) |
+| **Rendición de cuentas** | financial report | Documentos que justifican cómo se usaron los recursos | [23.04](../../classes/23/04/README.md) · [38.12](../../classes/38/12/README.md) · [39.01](../../classes/39/01/README.md) |
 | **Rendimiento** | Yield | Cantidad o tamaño que se obtiene | [08.27](../../classes/08/27/README.md) · [48.09](../../classes/48/09/README.md) |
 | **Renga** | linked verse | Poema japonés compuesto por turnos entre varias personas | [09.08](../../classes/09/08/README.md) |
 | **Renovación** | renewal | Ampliación del plazo. | [31.10](../../classes/31/10/README.md) |
@@ -267,6 +267,7 @@
 | **Reserva por devoluciones** | Reserve against returns | Regalías retenidas ante posibles devoluciones | [22.10](../../classes/22/10/README.md) · [37.06](../../classes/37/06/README.md) · [38.08](../../classes/38/08/README.md) · [39.08](../../classes/39/08/README.md) · +1 |
 | **Resguardo** | Safe margin | Distancia mínima de los contenidos al corte o pliegue | [26.17](../../classes/26/17/README.md) |
 | **Residencia** | writing residency | Estancia que ofrece tiempo y condiciones para trabajar en un proyecto | [17.13](../../classes/17/13/README.md) |
+| **Residencia definitiva** | permanent residency | Estatus migratorio distinto de una visa temporal | [23.04](../../classes/23/04/README.md) |
 | **Residencia fiscal** | Tax residence | Vínculo que determina qué país puede gravar, en general, tus ingresos | [22.09](../../classes/22/09/README.md) · [24.22](../../classes/24/22/README.md) |
 | **Residuo de atención** | attention residue | Atención que queda en la tarea anterior | [35.13](../../classes/35/13/README.md) |
 | **Resistencia** | resistance | Objeción o conducta que se opone o esquiva el cambio | [39.15](../../classes/39/15/README.md) |

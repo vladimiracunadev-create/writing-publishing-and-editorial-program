@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Poesía y antipoesía tienen extensiones medidas en versos, poemas o páginas, y jurados con tradiciones distintas. La clase enseña a armar un poemario coherente en lugar de una suma de textos, a distinguir qué poemas ya circularon en redes o lecturas y a reconocer convocatorias que cobran por publicar a casi todos los participantes. Se conecta con el bloque de poesía y antipoesía para los criterios de forma.
+
+**Evidencia sugerida:** Plan de un poemario para postular, con registro de poemas ya difundidos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Certámenes de poesía y antipoesía**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

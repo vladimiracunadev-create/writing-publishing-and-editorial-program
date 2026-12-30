@@ -188,7 +188,7 @@
 | **Metadato descriptivo** | descriptive metadata | Dato que dice qué es y de qué trata algo. | [28.01](../../classes/28/01/README.md) |
 | **Metadato engañoso** | misleading metadata | Dato que promete lo que el producto no ofrece. | [28.10](../../classes/28/10/README.md) |
 | **Metadato técnico** | technical metadata | Dato sobre la forma física o digital del objeto. | [28.01](../../classes/28/01/README.md) |
-| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · [14.20](../../classes/14/20/README.md) · [14.31](../../classes/14/31/README.md) · +25 |
+| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · [14.20](../../classes/14/20/README.md) · [14.31](../../classes/14/31/README.md) · +26 |
 | **Metadatos de accesibilidad** | accessibility metadata | Datos que describen qué apoyos ofrece una publicación | [35.07](../../classes/35/07/README.md) · [48.15](../../classes/48/15/README.md) |
 | **Metadatos de archivo** | file metadata | Datos ocultos sobre autor, fechas o cambios de un documento. | [51.03](../../classes/51/03/README.md) |
 | **Metadescripción** | meta description | Resumen en el código que puede mostrarse en los resultados. | [11.16](../../classes/11/16/README.md) · [28.11](../../classes/28/11/README.md) · [41.13](../../classes/41/13/README.md) |
@@ -300,7 +300,7 @@
 | **movimiento** | move | Acción comunicativa que cumple un tramo del texto, como presentar o pedir. | [04.13](../../classes/04/13/README.md) |
 | **Movimiento literario** | Literary movement | Prácticas e ideas compartidas reconocidas bajo un nombre | [13.32](../../classes/13/32/README.md) |
 | **Muaré** | Moiré | Patrón de interferencia entre tramas | [26.10](../../classes/26/10/README.md) |
-| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [02.14](../../classes/02/14/README.md) · [05.11](../../classes/05/11/README.md) · [05.22](../../classes/05/22/README.md) · [12.07](../../classes/12/07/README.md) · +16 |
+| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [02.14](../../classes/02/14/README.md) · [05.11](../../classes/05/11/README.md) · [05.22](../../classes/05/22/README.md) · [12.07](../../classes/12/07/README.md) · +17 |
 | **Muestra aleatoria** | random sample | Subconjunto elegido de modo que cada elemento tenga la misma posibilidad. | [28.15](../../classes/28/15/README.md) · [43.04](../../classes/43/04/README.md) |
 | **Muestra anotada** | annotated sample | Trabajo acompañado de encargo, rol, decisiones y límites. | [51.03](../../classes/51/03/README.md) |
 | **Muestra cero** | baseline sample | Trabajo inicial que sirve de comparación. | [51.06](../../classes/51/06/README.md) |

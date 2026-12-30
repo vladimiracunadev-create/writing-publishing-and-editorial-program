@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+México y Centroamérica ofrecen premios nacionales, estatales, universitarios y de fundaciones, además de ferias y juegos florales con reglas locales. La clase enseña a revisar quién puede participar según nacionalidad o residencia, qué significa obra inédita en cada texto y cómo se acredita la identidad bajo seudónimo. El ejemplo de trabajo es una autora que vive fuera del país convocante y debe comprobar si las bases la admiten.
+
+**Evidencia sugerida:** Lista de cinco certámenes con requisito de residencia verificado o marcado como dudoso.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios literarios de México y Centroamérica**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

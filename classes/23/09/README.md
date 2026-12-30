@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Participar desde otro país agrega capas: idioma de la obra, residencia, documentos de identidad, husos horarios, envío postal y aduanas, transferencias, moneda, retenciones y jurisdicción en caso de conflicto. La clase compara una llamada abierta a cualquier nacionalidad con otra que exige residencia, y muestra por qué internacional no significa abierto a todos. Se cierra con una lista de preguntas para resolver antes de escribir la carta de envío.
+
+**Evidencia sugerida:** Lista de comprobación transfronteriza aplicada a una convocatoria con sus riesgos.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios internacionales y participación transfronteriza**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

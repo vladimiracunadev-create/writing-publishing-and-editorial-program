@@ -4,7 +4,7 @@
 
 ![Los glosarios del programa](../assets/glosarios.svg)
 
-El mundo del libro habla varios lenguajes: el de la escritura, el del taller, el de la imprenta, el de los contratos y el inglés del sector. Las clases definen **5001 términos**. Elige según lo que buscas.
+El mundo del libro habla varios lenguajes: el de la escritura, el del taller, el de la imprenta, el de los contratos y el inglés del sector. Las clases definen **5017 términos**. Elige según lo que buscas.
 
 ## Empezar
 
@@ -27,8 +27,8 @@ El mundo del libro habla varios lenguajes: el de la escritura, el del taller, el
 
 | Glosario | Para quién | Entradas |
 |---|---|---|
-| [🌐 Inglés – español](glosarios/ingles.md) | Quien lee en inglés | 4772 |
-| [🌍 Voces en inglés](glosarios/anglicismos.md) | Jerga internacional | 224 |
+| [🌐 Inglés – español](glosarios/ingles.md) | Quien lee en inglés | 4787 |
+| [🌍 Voces en inglés](glosarios/anglicismos.md) | Jerga internacional | 225 |
 | [🔤 Siglas y abreviaturas](glosarios/siglas.md) | Consulta rápida | 83 |
 
 ## 🔎 Diccionario por letra
@@ -63,6 +63,7 @@ El mismo término puede cambiar de sentido según el área.
 | [20 · Construcción integral de un libro](glosarios/bloque-20.md) | 186 |
 | [21 · Editorial tradicional y cargos](glosarios/bloque-21.md) | 224 |
 | [22 · Autor profesional y negocio](glosarios/bloque-22.md) | 157 |
+| [23 · Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](glosarios/bloque-23.md) | 47 |
 | [24 · Autopublicación y plataformas online](glosarios/bloque-24.md) | 165 |
 | [25 · Software y producción editorial](glosarios/bloque-25.md) | 233 |
 | [26 · Tipografía, diseño y producción física](glosarios/bloque-26.md) | 237 |

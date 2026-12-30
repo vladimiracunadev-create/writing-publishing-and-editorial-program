@@ -62,7 +62,7 @@
 | **Onomatopeya** | sound effect | Representación gráfica de un sonido | [08.17](../../classes/08/17/README.md) · [10.09](../../classes/10/09/README.md) · [45.07](../../classes/45/07/README.md) · [46.18](../../classes/46/18/README.md) |
 | **OPAC** | OPAC | Catálogo público en línea de una biblioteca. | [31.08](../../classes/31/08/README.md) |
 | **Opacidad** | opacity | Resistencia a la transparencia | [20.10](../../classes/20/10/README.md) · [26.03](../../classes/26/03/README.md) · [26.11](../../classes/26/11/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · [21.22](../../classes/21/22/README.md) · [22.06](../../classes/22/06/README.md) · +11 |
+| **Opción** | option | Preferencia sobre una obra o derecho futuro | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · [21.22](../../classes/21/22/README.md) · [22.06](../../classes/22/06/README.md) · +12 |
 | **Opción de compra principal** | featured offer | Oferta destacada entre varios vendedores del mismo producto. | [40.11](../../classes/40/11/README.md) |
 | **Ópera espacial** | Space opera | Aventura de escala interestelar | [08.09](../../classes/08/09/README.md) |
 | **Operador** | search operator | Símbolo o palabra que ajusta cómo se interpreta la consulta | [34.04](../../classes/34/04/README.md) |
@@ -97,7 +97,7 @@
 | **Origen del dato** | primary source of a claim | Quien pudo saberlo primero y el lugar donde lo dijo. | [33.09](../../classes/33/09/README.md) |
 | **Original** | Manuscript | Texto entregado por el autor antes de publicarse | [12.15](../../classes/12/15/README.md) · [19.10](../../classes/19/10/README.md) · [36.18](../../classes/36/18/README.md) |
 | **Original no solicitado** | unsolicited manuscript | Obra enviada sin que la editorial la haya pedido | [21.21](../../classes/21/21/README.md) · [22.04](../../classes/22/04/README.md) |
-| **Originalidad** | originality | Que la creación procede del autor y alcanza el mínimo que exige la ley. | [37.01](../../classes/37/01/README.md) |
+| **originalidad** | originality | Creación propia, no copia de expresión ajena | [23.23](../../classes/23/23/README.md) · [37.01](../../classes/37/01/README.md) |
 | **Ortografía** | orthography | Conjunto de convenciones para escribir las palabras y puntuar en una lengua | [16.13](../../classes/16/13/README.md) |
 | **Ortotipografía** | orthotypography | Reglas de escritura y composición de signos y estilos de letra. | [19.06](../../classes/19/06/README.md) |
 | **O.S.** | off screen | Voz o sonido que se oye desde fuera del encuadre | [45.03](../../classes/45/03/README.md) |

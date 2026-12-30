@@ -129,6 +129,12 @@ Empleadores típicos: agencias literarias, editoriales (en áreas de derechos), 
 - Prometer resultados garantizados o ritmos de publicación irreales.
 - Confundir su rol con el de abogado: dar dictámenes jurídicos sin competencia.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Revisa qué derechos compromete un premio antes de que su representado concurse y coordina la incompatibilidad con ofertas en curso.
+- **Evidencia:** Matriz de derechos y riesgos de una convocatoria.
+- **Se estudia en:** [23.20 · Análisis comparado de bases, elegibilidad y restricciones](../classes/23/20/README.md) · [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md) · [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Elaboraste una propuesta de libro y carta de presentación de nivel profesional.

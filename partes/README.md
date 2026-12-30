@@ -28,7 +28,7 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 20 | [Construcción integral de un libro](20-construccion-integral-de-un-libro.md) | 23 | ~46 | 📘 guía completa |
 | 21 | [Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) | 28 | ~56 | 📘 guía completa |
 | 22 | [Autor profesional y negocio](22-autor-profesional-y-negocio.md) | 20 | ~40 | 📘 guía completa |
-| 23 | [Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | 26 | ~52 | 📝 resumen |
+| 23 | [Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | 26 | ~52 | 📘 guía completa |
 | 24 | [Autopublicación y plataformas online](24-autopublicacion-y-plataformas-online.md) | 25 | ~50 | 📘 guía completa |
 | 25 | [Software y producción editorial](25-software-y-produccion-editorial.md) | 29 | ~58 | 📘 guía completa |
 | 26 | [Tipografía, diseño y producción física](26-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |

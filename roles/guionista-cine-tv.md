@@ -137,6 +137,12 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 - Prácticas dañinas en sala o en el set ([47.27](../classes/47/27/README.md)).
 - Representaciones estereotipadas o sin documentación sensible ([49.04](../classes/49/04/README.md)).
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Distingue concursos de guion, fondos y laboratorios, y controla qué derechos quedan comprometidos al presentar un libreto.
+- **Evidencia:** Registro de versiones y análisis de bases de un concurso de guion.
+- **Se estudia en:** [23.17 · Premios de dramaturgia, guion y adaptaciones](../classes/23/17/README.md) · [23.24 · Dotaciones, anticipos, regalías, contratos y fiscalidad internacional](../classes/23/24/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes al menos un guion terminado en formato estándar y revisado en varias versiones.

@@ -24,7 +24,7 @@
 | **Jueju** | quatrain | Poema de cuatro versos con reglas formales | [14.07](../../classes/14/07/README.md) |
 | **Juglar** | jongleur | Intérprete que difundía poemas y espectáculo | [14.10](../../classes/14/10/README.md) |
 | **Juicio de valor** | value judgement | Aprobación o condena según un criterio. | [11.08](../../classes/11/08/README.md) · [12.06](../../classes/12/06/README.md) |
-| **Jurado** | Jury, panel | Personas encargadas de seleccionar y decidir | [14.30](../../classes/14/30/README.md) |
+| **Jurado** | Jury, panel | Personas encargadas de seleccionar y decidir | [14.30](../../classes/14/30/README.md) · [23.21](../../classes/23/21/README.md) |
 | **Jurisprudencia** | case law | Decisiones de tribunales que orientan la aplicación de la norma. | [11.19](../../classes/11/19/README.md) · [48.07](../../classes/48/07/README.md) |
 | **Justicia ambiental** | environmental justice | Atención al reparto desigual de daños y beneficios ambientales. | [44.11](../../classes/44/11/README.md) |
 | **Justificación** | Justification | Alineación por ambos lados | [26.05](../../classes/26/05/README.md) |

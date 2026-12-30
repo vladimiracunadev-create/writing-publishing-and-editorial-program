@@ -143,6 +143,12 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 - Uso de IA sin verificación ni transparencia ([33.09](../classes/33/09/README.md) y [49.08](../classes/49/08/README.md)).
 - No rectificar errores o hacerlo sin visibilidad.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Postula piezas publicadas a premios de periodismo y crónica, con permisos del medio y respeto a las personas retratadas.
+- **Evidencia:** Candidatura de una pieza con autorizaciones.
+- **Se estudia en:** [23.15 · Premios de periodismo, crónica y reportaje](../classes/23/15/README.md) · [23.19 · Investigación de convocatorias y verificación de fuentes oficiales](../classes/23/19/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Tienes piezas publicadas en al menos tres géneros (noticia, entrevista y crónica o reportaje).

@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**238 términos** de las clases.
+**239 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -116,6 +116,7 @@
 | **Texto ecléctico** | eclectic text | Texto establecido eligiendo lecturas de varios testigos. | [15.09](../../classes/15/09/README.md) |
 | **Texto expositivo** | expository text | Texto que organiza información para que se comprenda un asunto | [05.05](../../classes/05/05/README.md) |
 | **Texto fluido** | reflowable layout | Contenido que se reorganiza según la pantalla y los ajustes | [19.29](../../classes/19/29/README.md) |
+| **texto generado** | generated text | Contenido producido por un sistema automático | [23.23](../../classes/23/23/README.md) |
 | **Texto híbrido** | Hybrid text | Obra que combina géneros, como ficción, ensayo y archivo | [13.25](../../classes/13/25/README.md) |
 | **Texto masorético** | Masoretic Text | Texto hebreo transmitido con vocales, acentos y anotaciones | [14.05](../../classes/14/05/README.md) |
 | **Texto plano** | plain text | Archivo que solo contiene caracteres, sin formato oculto | [25.07](../../classes/25/07/README.md) |
@@ -229,7 +230,7 @@
 | **Tratamiento** | form of address | forma de dirigirse al lector, como tú, vos o usted | [02.07](../../classes/02/07/README.md) · [06.03](../../classes/06/03/README.md) · [13.14](../../classes/13/14/README.md) · [37.19](../../classes/37/19/README.md) · +5 |
 | **Trato nacional** | national treatment | Dar a autores extranjeros la misma protección que a los propios. | [37.01](../../classes/37/01/README.md) · [42.21](../../classes/42/21/README.md) |
 | **Travelling** | dolly, tracking | Desplazamiento de la cámara | [45.15](../../classes/45/15/README.md) · [47.09](../../classes/47/09/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · [15.12](../../classes/15/12/README.md) · [18.18](../../classes/18/18/README.md) · +15 |
+| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · [15.12](../../classes/15/12/README.md) · [18.18](../../classes/18/18/README.md) · +16 |
 | **Tríada** | triad | Sistema de tres personajes que se afectan | [07.15](../../classes/07/15/README.md) |
 | **Triaje** | triage | Priorización según gravedad y certeza. | [50.08](../../classes/50/08/README.md) |
 | **Triangulación** | triangulation | Apoyo de una afirmación en fuentes independientes. | [33.04](../../classes/33/04/README.md) · [35.16](../../classes/35/16/README.md) · [43.01](../../classes/43/01/README.md) |

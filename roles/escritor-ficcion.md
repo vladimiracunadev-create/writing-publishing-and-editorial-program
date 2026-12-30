@@ -143,6 +143,12 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 - Pagar a servicios que prometen "publicación garantizada" sin evaluar su modelo.
 - Descuidar la salud y la sostenibilidad del trabajo creativo ([22.19](../classes/22/19/README.md)).
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Elige certámenes de novela y cuento compatibles con el estado de cada obra, y protege su ineditud cuando las bases la exigen.
+- **Evidencia:** Calendario anual y expediente de una candidatura.
+- **Se estudia en:** [23.10 · Certámenes de novela y narrativa extensa](../classes/23/10/README.md) · [23.11 · Concursos de cuento, relato breve y microrrelato](../classes/23/11/README.md) · [23.22 · Preparación profesional del expediente de postulación](../classes/23/22/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - Terminaste al menos un manuscrito completo y lo revisaste en más de una pasada.

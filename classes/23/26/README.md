@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+El proyecto reúne todo el bloque en un portafolio profesional: diagnóstico del perfil, géneros, inventario de obras, selección de certámenes compatibles, verificación de bases, clasificación por elegibilidad, recompensa, costos y riesgos, calendario, incompatibilidades, expedientes, análisis contractual, registro de autoría y versiones, seguimiento, estrategia ante rechazos y plan tras ganar. No exige enviar nada; exige que cada decisión sea comprobable, con fuente, fecha y motivo escritos.
+
+**Evidencia sugerida:** Portafolio completo con plan anual de postulaciones y verificación fechada.
+
 ## Propósito
 Construir una competencia utilizable sobre **Proyecto integrador: portafolio profesional y plan internacional de postulaciones**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

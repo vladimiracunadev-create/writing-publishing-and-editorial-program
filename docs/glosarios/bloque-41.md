@@ -47,7 +47,7 @@
 | **Contenido de marca** | branded content | Pieza influida por un intercambio de valor con una empresa | [41.10](../../classes/41/10/README.md) |
 | **Contracubierta** | back cover | Cara exterior posterior de la cubierta | [41.04](../../classes/41/04/README.md) |
 | **Conversión** | conversion | Transformación de un documento a otro formato. | [41.14](../../classes/41/14/README.md) |
-| **Convocante** | organiser | Entidad responsable del premio | [41.18](../../classes/41/18/README.md) |
+| **Convocante** | organizer | Entidad que publica las bases y decide las reglas | [41.18](../../classes/41/18/README.md) |
 | **Correlación** | correlation | Tendencia de dos variables a variar juntas. | [41.25](../../classes/41/25/README.md) |
 | **Coste fijo** | fixed cost | Gasto que no varía con el número de ejemplares | [41.23](../../classes/41/23/README.md) |
 | **Coste por clic** | cost per click | Gasto dividido entre clics | [41.14](../../classes/41/14/README.md) |

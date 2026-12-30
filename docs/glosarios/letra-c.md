@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**686 términos** de las clases.
+**691 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -113,7 +113,7 @@
 | **Caracterización indirecta** | indirect characterization | Rasgo que el lector deduce de datos observables | [07.13](../../classes/07/13/README.md) |
 | **Cardinal** | cardinal number | Número que indica cantidad. | [03.06](../../classes/03/06/README.md) |
 | **Cardioide** | cardioid | Patrón que capta sobre todo por delante. | [18.07](../../classes/18/07/README.md) |
-| **Carga** | workload | Esfuerzo que se pide | [39.11](../../classes/39/11/README.md) |
+| **carga** | burden | Conjunto de cesiones, obligaciones y costos que se asumen | [23.20](../../classes/23/20/README.md) · [39.11](../../classes/39/11/README.md) |
 | **Carga cognitiva** | cognitive load | Demanda que una tarea impone a la memoria de trabajo | [08.30](../../classes/08/30/README.md) · [35.02](../../classes/35/02/README.md) |
 | **Carga consolidada** | less than container load | Carga que comparte contenedor con otras. | [40.09](../../classes/40/09/README.md) |
 | **carga de la prueba** | burden of proof | Obligación de justificar, que recae en quien afirma. | [05.08](../../classes/05/08/README.md) |
@@ -167,6 +167,7 @@
 | **Categoría** | category | Ubicación temática dentro de una tienda o estándar. | [24.08](../../classes/24/08/README.md) · [28.10](../../classes/28/10/README.md) |
 | **Categoría de público** | Audience category | Clasificación según el lector esperado | [08.14](../../classes/08/14/README.md) |
 | **Catequesis** | catechesis | Enseñanza de una fe a quienes se inician o profundizan en ella | [08.33](../../classes/08/33/README.md) |
+| **Caución o garantía** | bond | Instrumento que respalda el dinero entregado | [23.04](../../classes/23/04/README.md) |
 | **Causa raíz** | root cause | Condición del proceso que produce un fallo repetido. | [28.15](../../classes/28/15/README.md) · [31.24](../../classes/31/24/README.md) · [38.19](../../classes/38/19/README.md) · [39.17](../../classes/39/17/README.md) · +1 |
 | **Causalidad** | causality | Vínculo por el que un hecho provoca o complica otro | [06.03](../../classes/06/03/README.md) · [16.16](../../classes/16/16/README.md) · [43.10](../../classes/43/10/README.md) |
 | **Causalidad narrativa** | narrative causality | Relación por la que un hecho provoca o complica otro dentro del relato | [07.01](../../classes/07/01/README.md) |
@@ -186,6 +187,7 @@
 | **Certificación interna** | internal certification | Reconocimiento del propio programa, sin valor oficial. | [50.12](../../classes/50/12/README.md) |
 | **Cesión** | assignment | transferencia de derechos en ciertos términos | [09.19](../../classes/09/19/README.md) · [20.15](../../classes/20/15/README.md) · [21.09](../../classes/21/09/README.md) · [21.22](../../classes/21/22/README.md) · +11 |
 | **Cesión de derechos** | assignment of rights | Transmisión de facultades de explotación en los términos pactados y permitidos por la ley | [05.19](../../classes/05/19/README.md) · [08.36](../../classes/08/36/README.md) · [17.14](../../classes/17/14/README.md) · [18.17](../../classes/18/17/README.md) · +4 |
+| **cesión exclusiva** | exclusive assignment | Autorización que impide al autor explotar la obra por otras vías | [23.20](../../classes/23/20/README.md) |
 | **Cesión o licencia** | assignment or licence | Transferencia o permiso de uso de derechos. | [49.10](../../classes/49/10/README.md) |
 | **Cesura** | caesura | Pausa fija en el interior de un verso compuesto. | [09.02](../../classes/09/02/README.md) · [09.03](../../classes/09/03/README.md) |
 | **Chino clásico** | classical Chinese | Lengua escrita culta usada durante siglos | [14.07](../../classes/14/07/README.md) |
@@ -298,7 +300,7 @@
 | **Comillas angulares** | guillemets | Comillas « » | [03.08](../../classes/03/08/README.md) · [19.06](../../classes/19/06/README.md) · [19.20](../../classes/19/20/README.md) |
 | **Comisión** | commission | Porcentaje de los ingresos que retiene la agencia | [21.10](../../classes/21/10/README.md) · [22.05](../../classes/22/05/README.md) · [24.12](../../classes/24/12/README.md) · [47.23](../../classes/47/23/README.md) |
 | **Comité científico** | scientific committee | Grupo que fija criterios y evalúa contribuciones. | [29.25](../../classes/29/25/README.md) |
-| **Comité de lectura** | reading committee | Grupo que contrasta informes y decide o aconseja | [21.05](../../classes/21/05/README.md) · [21.21](../../classes/21/21/README.md) |
+| **Comité de lectura** | reading committee | Grupo que contrasta informes y decide o aconseja | [21.05](../../classes/21/05/README.md) · [21.21](../../classes/21/21/README.md) · [23.21](../../classes/23/21/README.md) |
 | **Comité editorial** | editorial board | Grupo que discute y decide publicaciones, donde existe | [05.20](../../classes/05/20/README.md) · [29.05](../../classes/29/05/README.md) · [29.24](../../classes/29/24/README.md) · [38.17](../../classes/38/17/README.md) · +1 |
 | **Comparable** | comparable title | Libro parecido usado como referencia | [21.28](../../classes/21/28/README.md) · [32.18](../../classes/32/18/README.md) · [38.03](../../classes/38/03/README.md) · [41.02](../../classes/41/02/README.md) · +2 |
 | **Comparables** | comparable titles | Libros usados para situar el público o lugar de un original | [05.20](../../classes/05/20/README.md) · [12.14](../../classes/12/14/README.md) · [17.17](../../classes/17/17/README.md) · [21.05](../../classes/21/05/README.md) · +1 |
@@ -398,7 +400,7 @@
 | **Confirmación doble** | double opt-in | Alta validada con un enlace enviado al correo. | [30.09](../../classes/30/09/README.md) |
 | **Conflicto** | conflict | Oposición entre lo que alguien quiere o cuida y algo que lo impide | [07.01](../../classes/07/01/README.md) · [25.10](../../classes/25/10/README.md) · [25.26](../../classes/25/26/README.md) |
 | **Conflicto central** | central conflict | Oposición de la que dependen las demás tensiones de la historia | [07.25](../../classes/07/25/README.md) |
-| **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [05.09](../../classes/05/09/README.md) · [08.26](../../classes/08/26/README.md) · [11.01](../../classes/11/01/README.md) · [11.09](../../classes/11/09/README.md) · +18 |
+| **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [05.09](../../classes/05/09/README.md) · [08.26](../../classes/08/26/README.md) · [11.01](../../classes/11/01/README.md) · [11.09](../../classes/11/09/README.md) · +19 |
 | **Conflicto de intereses** | competing interest | Circunstancia que puede influir o parecer influir en el juicio. | [29.03](../../classes/29/03/README.md) |
 | **Conflicto estructural** | structural conflict | El que afecta de forma permanente a un puesto. | [49.06](../../classes/49/06/README.md) |
 | **Conflicto externo** | external conflict | Oposición del entorno, las normas u otras personas | [07.06](../../classes/07/06/README.md) |
@@ -513,6 +515,7 @@
 | **convención de género** | genre convention | Uso repetido que los lectores asocian a un tipo de libro. | [05.12](../../classes/05/12/README.md) |
 | **Convenio** | Grant agreement | Acuerdo que formaliza la ayuda y sus condiciones | [47.16](../../classes/47/16/README.md) |
 | **Convenio de doble tributación** | Tax treaty | Acuerdo entre países para repartir la potestad de gravar y evitar la doble carga | [24.22](../../classes/24/22/README.md) |
+| **Convenio de ejecución** | grant agreement | Acuerdo que fija recursos, plazos, informes y sanciones | [23.04](../../classes/23/04/README.md) |
 | **Convenio fiscal** | Tax treaty | Acuerdo entre Estados para repartir la potestad de gravar | [22.09](../../classes/22/09/README.md) |
 | **Convenio marco** | framework agreement | Acuerdo previo desde el que se hacen pedidos posteriores. | [40.07](../../classes/40/07/README.md) |
 | **Conventillo** | tenement | Vivienda colectiva popular en piezas alrededor de un patio. | [13.20](../../classes/13/20/README.md) |
@@ -521,7 +524,7 @@
 | **Conversión** | conversion | Transformación de un documento a otro formato. | [24.12](../../classes/24/12/README.md) · [25.21](../../classes/25/21/README.md) · [27.08](../../classes/27/08/README.md) · [32.08](../../classes/32/08/README.md) · +3 |
 | **Conversión de unidades** | unit conversion | Paso de una magnitud a otra unidad, con redondeo declarado. | [32.03](../../classes/32/03/README.md) |
 | **convertir a trazados** | convert to outlines | Transformar letras en formas | [25.18](../../classes/25/18/README.md) |
-| **Convocante** | organiser | Entidad responsable del premio | [41.18](../../classes/41/18/README.md) |
+| **Convocante** | organizer | Entidad que publica las bases y decide las reglas | [23.04](../../classes/23/04/README.md) · [41.18](../../classes/41/18/README.md) |
 | **Convocatoria** | call for submissions | Llamada pública a presentar obras, propuestas o proyectos | [17.14](../../classes/17/14/README.md) · [21.21](../../classes/21/21/README.md) · [29.25](../../classes/29/25/README.md) · [30.04](../../classes/30/04/README.md) · +2 |
 | **Cooperativa** | Cooperative | Organización propiedad de sus miembros con reglas propias | [38.20](../../classes/38/20/README.md) · [42.16](../../classes/42/16/README.md) |
 | **Coordinación** | coordination | Unión de cláusulas al mismo nivel mediante nexos | [03.15](../../classes/03/15/README.md) · [06.24](../../classes/06/24/README.md) |
@@ -529,12 +532,14 @@
 | **Coordinador** | orchestrator | Componente que reparte tareas entre etapas | [33.15](../../classes/33/15/README.md) |
 | **Coordinante** | coordinating | Que une elementos del mismo nivel | [03.12](../../classes/03/12/README.md) |
 | **Copete** | standfirst | Texto breve que resume y conduce al cuerpo; su nombre varía. | [11.13](../../classes/11/13/README.md) |
+| **copia congelada** | frozen copy | Versión enviada, que no se modifica | [23.22](../../classes/23/22/README.md) |
 | **Copia de estudio** | copywork | reproducción exacta de un fragmento con fines de aprendizaje | [02.11](../../classes/02/11/README.md) |
 | **Copia de lectura** | reading copy | Versión con aspecto modificado solo para revisar | [19.13](../../classes/19/13/README.md) |
 | **Copia de respaldo** | backup | Copia independiente para recuperar. | [51.19](../../classes/51/19/README.md) |
 | **Copia de seguridad** | backup | duplicado guardado en otro lugar para recuperar tras una pérdida | [02.10](../../classes/02/10/README.md) · [21.18](../../classes/21/18/README.md) · [25.28](../../classes/25/28/README.md) · [29.10](../../classes/29/10/README.md) · +1 |
 | **Copia desconectada** | offline copy | Copia no accesible desde el equipo de trabajo | [25.28](../../classes/25/28/README.md) |
 | **Copia externa** | off-site copy | Copia guardada en otro lugar físico | [25.28](../../classes/25/28/README.md) |
+| **copia fechada** | dated copy | Archivo guardado con la fecha en que se consultó | [23.19](../../classes/23/19/README.md) |
 | **Copia privada** | private copying | Copia para uso personal de una obra accedida legalmente | [37.12](../../classes/37/12/README.md) |
 | **Copia sustancial** | substantial copying | Reproducción de una parte relevante de la expresión | [37.14](../../classes/37/14/README.md) |
 | **Copista** | scribe, copyist | Persona que copia textos a mano | [16.12](../../classes/16/12/README.md) |
@@ -589,7 +594,7 @@
 | **Costo de adquisición** | acquisition cost | Lo que cuesta, en dinero o tiempo, conseguir un cliente. | [40.06](../../classes/40/06/README.md) |
 | **Costo de impresión** | printing cost | Costo de fabricar cada ejemplar bajo demanda. | [24.09](../../classes/24/09/README.md) |
 | **Costo de llegada** | landed cost | Todo lo que cuesta poner la mercancía disponible en destino. | [40.09](../../classes/40/09/README.md) |
-| **Costo de oportunidad** | Opportunity cost | Lo que se deja de ganar al elegir otra cosa | [38.20](../../classes/38/20/README.md) |
+| **costo de oportunidad** | opportunity cost | Lo que dejas de hacer mientras la obra está comprometida | [23.20](../../classes/23/20/README.md) · [38.20](../../classes/38/20/README.md) |
 | **Costo de una vez** | Fixed cost | Gasto que no depende del número de ejemplares | [38.21](../../classes/38/21/README.md) |
 | **Costo directo** | direct cost | Gasto que existe por un proyecto concreto. | [38.09](../../classes/38/09/README.md) |
 | **Costo escalonado** | Step cost | Gasto estable hasta un límite a partir del cual salta | [47.15](../../classes/47/15/README.md) |
@@ -624,7 +629,7 @@
 | **Criollismo** | criollismo | Corriente hispanoamericana centrada en paisajes, tipos y costumbres locales. | [13.20](../../classes/13/20/README.md) |
 | **Criptomnesia** | cryptomnesia | Recordar algo sin recordar que se recibió | [34.09](../../classes/34/09/README.md) |
 | **Crisis** | crisis | Situación en que desaparecen las salidas cómodas | [07.02](../../classes/07/02/README.md) · [21.15](../../classes/21/15/README.md) · [38.19](../../classes/38/19/README.md) · [39.16](../../classes/39/16/README.md) · +1 |
-| **Criterio** | criterion | Vara explícita con la que se evalúa. | [01.04](../../classes/01/04/README.md) · [05.14](../../classes/05/14/README.md) · [11.21](../../classes/11/21/README.md) · [13.02](../../classes/13/02/README.md) · +5 |
+| **Criterio** | criterion | Vara explícita con la que se evalúa. | [01.04](../../classes/01/04/README.md) · [05.14](../../classes/05/14/README.md) · [11.21](../../classes/11/21/README.md) · [13.02](../../classes/13/02/README.md) · +6 |
 | **Criterio de aceptación** | acceptance criterion | Condición verificable para dar por cumplida la entrega. | [10.14](../../classes/10/14/README.md) · [25.27](../../classes/25/27/README.md) · [27.21](../../classes/27/21/README.md) · [39.17](../../classes/39/17/README.md) · +1 |
 | **Criterio de admisión** | admission criterion | Requisito para ingresar | [29.17](../../classes/29/17/README.md) |
 | **Criterio de auditoría** | audit criterion | Referencia contra la que se compara | [33.19](../../classes/33/19/README.md) · [50.11](../../classes/50/11/README.md) |

@@ -128,6 +128,12 @@ Empleadores típicos: editoriales de todo tamaño, plataformas de lectura y audi
 - Ignorar sensibilidad cultural en campañas y representar mal a comunidades.
 - Medir solo alcance (vanidad) y no resultados que afecten las ventas o la comunidad.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Usa un reconocimiento con exactitud: nombra el premio y la categoría reales y no presenta una nominación como victoria.
+- **Evidencia:** Plan de difusión de una obra premiada.
+- **Se estudia en:** [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Diseñaste un plan de marketing de lanzamiento completo para un título real o simulado.

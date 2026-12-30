@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+¿Qué hay detrás de la palabra premio? La clase dibuja el ecosistema: quién convoca (editoriales, administraciones, fundaciones, universidades, revistas, asociaciones), quién paga, quién juzga, quién publica y quién gana visibilidad. Un ejemplo: un mismo manuscrito frente a un galardón editorial, un premio municipal y una convocatoria de revista produce tres intercambios distintos. Cuesta admitir que detrás de cada llamada hay intereses, y que conocerlos ayuda a decidir sin cinismo.
+
+**Evidencia sugerida:** Mapa de actores de tres certámenes con quién convoca, quién paga y qué obtiene.
+
 ## Propósito
 Construir una competencia utilizable sobre **Ecosistema mundial de premios y certámenes literarios**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

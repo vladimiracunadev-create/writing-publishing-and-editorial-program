@@ -131,6 +131,12 @@ Empleadores típicos: grupos editoriales, editoriales independientes medianas, u
 - Uso opaco de IA en procesos editoriales sin política interna ni consentimiento de autores.
 - Concentrar conocimiento en una sola persona sin documentar procesos ni sucesión.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Decide qué obras del catálogo presentar a premios que exigen candidatura de la editorial y cómo gestionar un reconocimiento.
+- **Evidencia:** Calendario de candidaturas del sello.
+- **Se estudia en:** [23.01 · Ecosistema mundial de premios y certámenes literarios](../classes/23/01/README.md) · [23.09 · Premios internacionales y participación transfronteriza](../classes/23/09/README.md) · [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Puedes presentar un plan editorial a doce meses con presupuesto, calendario y criterios de selección.

@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Una cifra anunciada no es dinero en la mano. La clase distingue premio puro, anticipo de regalías y pago por cesión, explica exclusividad, plazo y opción, y ordena las preguntas sobre retenciones, moneda, convenios para evitar doble imposición y documentos de cobro. La respuesta fiscal depende del país y de la situación; se enseña a preguntar, no a calcular una deuda con certeza. Se apoya en Fiscalidad del autor.
+
+**Evidencia sugerida:** Ficha económica de un premio con importe, cesión, costos y preguntas fiscales.
+
 ## Propósito
 Construir una competencia utilizable sobre **Dotaciones, anticipos, regalías, contratos y fiscalidad internacional**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

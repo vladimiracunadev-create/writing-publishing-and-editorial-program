@@ -130,6 +130,12 @@ El rol importa porque el ruido del mercado es alto y la atención limitada. Una 
 - Descuidar la preparación del autor y exponerlo a preguntas sin límites acordados.
 - No rectificar a tiempo cuando un dato es erróneo.
 
+## 🏆 Premios y convocatorias
+
+- **Competencia:** Planifica el anuncio de finalistas y ganadores respetando los embargos y obligaciones de las bases.
+- **Evidencia:** Plan de comunicación tras un premio.
+- **Se estudia en:** [23.25 · Estrategia anual, seguimiento, rechazos y gestión posterior al premio](../classes/23/25/README.md)
+
 ## ✅ Señales de que estás listo/a
 
 - [ ] Redactaste un dossier de prensa completo para un título.

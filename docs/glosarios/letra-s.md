@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**282 términos** de las clases.
+**284 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -74,6 +74,7 @@
 | **Sentido de fibra** | grain direction | Orientación predominante de las fibras en la hoja. | [42.04](../../classes/42/04/README.md) |
 | **Sentimentalismo** | sentimentality | Exigencia de una emoción mayor de la que el texto sostiene. | [13.20](../../classes/13/20/README.md) |
 | **Señal** | cue | Situación reconocible que indica que es momento de actuar. | [01.11](../../classes/01/11/README.md) · [02.02](../../classes/02/02/README.md) · [10.02](../../classes/10/02/README.md) · [21.13](../../classes/21/13/README.md) · +5 |
+| **señal de alarma** | red flag | Indicio que aconseja investigar antes de participar | [23.19](../../classes/23/19/README.md) |
 | **Señal de alerta** | warning sign | Cambio observable que has acordado atender. | [22.19](../../classes/22/19/README.md) |
 | **Señal de aviso** | Early warning | Indicio de que un riesgo se acerca | [38.18](../../classes/38/18/README.md) |
 | **Señal de control** | Doneness or checkpoint cue | Indicio que permite decidir si seguir | [08.27](../../classes/08/27/README.md) |
@@ -136,6 +137,7 @@
 | **Silabograma** | syllabogram | Signo que representa una sílaba | [16.07](../../classes/16/07/README.md) |
 | **Silencio** | silence | Pertinentes que no aparecen. | [31.08](../../classes/31/08/README.md) · [31.14](../../classes/31/14/README.md) · [34.04](../../classes/34/04/README.md) |
 | **Silencio de archivo** | archival silence | Ausencia de registro sobre personas o hechos | [08.24](../../classes/08/24/README.md) |
+| **silencio de las bases** | gap | Asunto que el documento no trata | [23.20](../../classes/23/20/README.md) |
 | **Silva** | silva | Combinación libre de versos de siete y once sílabas | [09.05](../../classes/09/05/README.md) |
 | **Simbolismo** | Symbolism | Corriente que privilegia la sugerencia y la música | [13.06](../../classes/13/06/README.md) · [14.16](../../classes/14/16/README.md) |
 | **Símbolo** | symbol | Signo fijado por convención que representa una magnitud o elemento. | [03.05](../../classes/03/05/README.md) · [07.20](../../classes/07/20/README.md) · [09.06](../../classes/09/06/README.md) |

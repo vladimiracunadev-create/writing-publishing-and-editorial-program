@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+El periodismo, la crónica y el reportaje suelen premiarse por piezas ya publicadas, con medio, fecha y autoría comprobables, y a veces la postulación la hace el medio. La clase enseña a reunir pruebas de publicación, a revisar derechos cuando la pieza pertenece al empleador y a proteger a las fuentes. Un contraejemplo: enviar como propia una investigación colectiva sin declarar al equipo.
+
+**Evidencia sugerida:** Expediente de una pieza periodística con prueba de publicación y créditos del equipo.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios de periodismo, crónica y reportaje**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

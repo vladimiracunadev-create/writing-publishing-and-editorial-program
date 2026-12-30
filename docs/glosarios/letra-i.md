@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**191 términos** de las clases.
+**192 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -104,6 +104,7 @@
 | **Indirecto libre** | free indirect discourse | Voz del narrador que adopta palabras y tono del personaje sin introducirlos. | [44.04](../../classes/44/04/README.md) |
 | **Inducción** | induction | Apoyo probable a partir de casos. | [44.15](../../classes/44/15/README.md) |
 | **Inédito** | unpublished | Obra no publicada según las condiciones que se definan | [08.18](../../classes/08/18/README.md) · [08.34](../../classes/08/34/README.md) · [09.19](../../classes/09/19/README.md) · [17.14](../../classes/17/14/README.md) · +1 |
+| **ineditud** | unpublished status | Ausencia de circulación según la definición aplicable | [23.23](../../classes/23/23/README.md) |
 | **Inelástica** | inelastic | Valor absoluto menor que uno. | [43.12](../../classes/43/12/README.md) |
 | **Infantilización** | infantilization | Trato o diseño infantil dirigido a personas adultas. | [48.04](../../classes/48/04/README.md) |
 | **Inferencia** | inference | Información no escrita que se obtiene de lo escrito y de lo que se sabe. | [01.01](../../classes/01/01/README.md) · [05.01](../../classes/05/01/README.md) · [05.03](../../classes/05/03/README.md) · [06.05](../../classes/06/05/README.md) · +3 |

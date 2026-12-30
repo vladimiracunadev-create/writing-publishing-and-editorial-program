@@ -6,22 +6,22 @@
    [
     "escritor-ficcion",
     "Escritor/a de ficción",
-    "6,7,8,13,17"
+    "6,7,8,13,17,23"
    ],
    [
     "escritor-no-ficcion-ensayista",
     "Escritor/a de no ficción y ensayista",
-    "12,34,6,17"
+    "12,34,6,17,23"
    ],
    [
     "poeta",
     "Poeta",
-    "9,6,17"
+    "9,6,17,23"
    ],
    [
     "guionista-cine-tv",
     "Guionista de cine y televisión",
-    "46,7,45"
+    "46,7,45,23"
    ],
    [
     "dramaturgo",
@@ -36,7 +36,7 @@
    [
     "autor-independiente",
     "Autor/a independiente (autopublicado)",
-    "22,24,41,20"
+    "22,24,41,20,23"
    ],
    [
     "escritor-fantasma",
@@ -51,12 +51,12 @@
    [
     "periodista-cronista",
     "Periodista y cronista",
-    "11,18,34,49"
+    "11,18,34,49,23"
    ],
    [
     "divulgador-cientifico",
     "Divulgador/a científico",
-    "12,29,34"
+    "12,29,34,23"
    ],
    [
     "disenador-narrativo-videojuegos",
@@ -72,7 +72,7 @@
    [
     "editor-adquisiciones",
     "Editor/a de adquisiciones",
-    "21,19,38,37"
+    "21,19,38,37,23"
    ],
    [
     "editor-desarrollo",
@@ -92,7 +92,7 @@
    [
     "lector-editorial-dictaminador",
     "Lector/a editorial y dictaminador/a",
-    "5,19,21"
+    "5,19,21,23"
    ],
    [
     "traductor-literario",
@@ -128,7 +128,7 @@
    [
     "gerente-editorial",
     "Gerente / director/a editorial",
-    "39,38,21"
+    "39,38,21,23"
    ],
    [
     "gerente-produccion-editorial",
@@ -148,7 +148,7 @@
    [
     "gerente-marketing-editorial",
     "Gerente de marketing editorial",
-    "41,35,43"
+    "41,35,43,23"
    ],
    [
     "publisher-microeditor",
@@ -158,7 +158,7 @@
    [
     "agente-literario",
     "Agente literario",
-    "22,37,21"
+    "22,37,21,23"
    ],
    [
     "jefe-proyectos-editoriales",
@@ -297,7 +297,7 @@
    [
     "jefe-prensa-relaciones-publicas",
     "Jefe/a de prensa y relaciones públicas",
-    "41,18,11"
+    "41,18,11,23"
    ],
    [
     "mediador-lector-bibliotecario-escolar",
@@ -328,7 +328,7 @@
    [
     "asesor-propiedad-intelectual",
     "Asesor/a de propiedad intelectual",
-    "37,32"
+    "37,32,23"
    ]
   ]
  ]

@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**221 términos** de las clases.
+**222 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -39,7 +39,7 @@
 | **Lectura alternativa** | alternative reading | Interpretación rival considerada. | [44.18](../../classes/44/18/README.md) |
 | **Lectura analítica** | Script analysis | Examen del texto para separar datos, inferencias y preguntas | [47.01](../../classes/47/01/README.md) |
 | **Lectura beta** | beta reading | Lectura previa a la publicación que informa al autor de una experiencia | [19.09](../../classes/19/09/README.md) |
-| **Lectura ciega** | cold read | Prueba con alguien que no conoce tus intenciones | [07.13](../../classes/07/13/README.md) |
+| **Lectura ciega** | cold read | Prueba con alguien que no conoce tus intenciones | [07.13](../../classes/07/13/README.md) · [23.21](../../classes/23/21/README.md) |
 | **lectura comparada** | comparative reading | lectura de dos o más textos a la luz unos de otros | [05.14](../../classes/05/14/README.md) |
 | **Lectura compartida** | shared reading | Leer junto a un niño con posibilidad de conversar sobre el libro | [35.05](../../classes/35/05/README.md) |
 | **Lectura continua** | Continuous reading | Lectura sostenida de texto extenso | [26.03](../../classes/26/03/README.md) |
@@ -182,6 +182,7 @@
 | **Lista corta** | Shortlist | Conjunto reducido de finalistas | [14.30](../../classes/14/30/README.md) |
 | **Lista de adaptaciones** | Adaptation log | Qué cambia, se mantiene o se explica y por qué | [32.19](../../classes/32/19/README.md) |
 | **Lista de códigos** | code list | Valores permitidos y su significado. | [28.06](../../classes/28/06/README.md) · [28.22](../../classes/28/22/README.md) |
+| **lista de control** | checklist | Tareas verificables antes de enviar | [23.22](../../classes/23/22/README.md) |
 | **Lista de decisiones** | style list | Registro de las soluciones adoptadas. | [19.05](../../classes/19/05/README.md) |
 | **Lista de empaque** | packing list | Contenido, peso y medidas de cada bulto. | [40.09](../../classes/40/09/README.md) |
 | **Lista de exclusión** | suppression list | Direcciones a las que no debe escribirse | [41.12](../../classes/41/12/README.md) |

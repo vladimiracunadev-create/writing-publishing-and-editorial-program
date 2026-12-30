@@ -15,7 +15,7 @@
 | **Alucinación** | Hallucination | Información inventada con apariencia verosímil | [49.08](../../classes/49/08/README.md) |
 | **Análisis de causa** | root cause analysis | Búsqueda de condiciones que permitieron el fallo. | [49.13](../../classes/49/13/README.md) |
 | **Anticipo** | advance | Pago adelantado a cuenta de regalías | [49.07](../../classes/49/07/README.md) |
-| **Asistencia** | AI-assisted work | Intervención de una herramienta sobre contenido producido por una persona que decide cada cambio. | [49.08](../../classes/49/08/README.md) |
+| **asistencia** | assistance | Apoyo de una herramienta sobre un texto propio | [49.08](../../classes/49/08/README.md) |
 | **Auditoría de catálogo** | catalogue audit | Revisión sistemática de obras con criterios declarados. | [49.03](../../classes/49/03/README.md) |
 | **autocensura** | self-censorship | Exclusión preventiva sin petición | [49.05](../../classes/49/05/README.md) |
 | **Autonomía autoral** | authorial autonomy | Capacidad de quien escribe de decidir sobre su obra. | [49.04](../../classes/49/04/README.md) |
@@ -85,7 +85,7 @@
 | **Persona afectada** | stakeholder | Quien puede ganar o perder con una decisión, esté o no presente. | [49.01](../../classes/49/01/README.md) |
 | **Plagio** | plagiarism | Presentar como propias ideas o palabras ajenas | [49.02](../../classes/49/02/README.md) |
 | **Política institucional** | institutional policy | Reglas y procedimientos con responsables de una organización. | [49.14](../../classes/49/14/README.md) |
-| **Ponderación** | weighting | Ajuste del peso de cada respuesta para corregir desequilibrios. | [49.01](../../classes/49/01/README.md) |
+| **ponderación** | weighting | Peso relativo de un criterio | [49.01](../../classes/49/01/README.md) |
 | **Precio fijo del libro** | fixed book price | Régimen que limita los descuentos, donde existe. | [49.11](../../classes/49/11/README.md) |
 | **Principio** | principle | Cada una de las cuatro grandes cualidades que debe tener un contenido accesible. | [49.01](../../classes/49/01/README.md) |
 | **Procedimiento de queja** | complaints procedure | Pasos para presentar y resolver una reclamación. | [49.14](../../classes/49/14/README.md) |

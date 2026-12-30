@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+El ensayo, la filosofía, el pensamiento y la no ficción se evalúan por tesis, argumentos, fuentes y claridad. Muchas llamadas piden propuesta, índice y capítulos de muestra, y algunas excluyen las tesis de grado. La clase enseña a transformar un trabajo académico en una obra para lector general cuando las bases lo exigen y a declarar permisos de materiales ajenos sin ocultar colaboraciones.
+
+**Evidencia sugerida:** Propuesta de ensayo con tesis, índice, muestra y permisos necesarios.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios de ensayo, filosofía, pensamiento y no ficción**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

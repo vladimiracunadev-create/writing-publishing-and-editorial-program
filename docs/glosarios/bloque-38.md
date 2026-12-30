@@ -46,7 +46,7 @@
 | **Control de cambios** | track changes | función que marca y permite aceptar o rechazar cambios | [38.15](../../classes/38/15/README.md) |
 | **Cooperativa** | Cooperative | Organización propiedad de sus miembros con reglas propias | [38.20](../../classes/38/20/README.md) |
 | **Coproducción** | Co-production | Impresión o producción conjunta para compartir costos | [38.13](../../classes/38/13/README.md) |
-| **Costo de oportunidad** | Opportunity cost | Lo que se deja de ganar al elegir otra cosa | [38.20](../../classes/38/20/README.md) |
+| **costo de oportunidad** | opportunity cost | Lo que dejas de hacer mientras la obra está comprometida | [38.20](../../classes/38/20/README.md) |
 | **Costo de una vez** | Fixed cost | Gasto que no depende del número de ejemplares | [38.21](../../classes/38/21/README.md) |
 | **Costo directo** | direct cost | Gasto que existe por un proyecto concreto. | [38.09](../../classes/38/09/README.md) |
 | **Costo estructural** | overhead | Gasto que sostiene la empresa y no pertenece a un título. | [38.04](../../classes/38/04/README.md) |
@@ -86,7 +86,7 @@
 | **Ficha de viabilidad** | title assessment sheet | Documento con información, supuestos y decisión sobre un título. | [38.03](../../classes/38/03/README.md) · [38.24](../../classes/38/24/README.md) |
 | **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [38.07](../../classes/38/07/README.md) · [38.23](../../classes/38/23/README.md) |
 | **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [38.02](../../classes/38/02/README.md) |
-| **Fondo concursable** | competitive grant | Apoyo asignado por convocatoria y evaluación. | [38.12](../../classes/38/12/README.md) |
+| **Fondo concursable** | competitive grant fund | Dinero público repartido entre proyectos que compiten según bases | [38.12](../../classes/38/12/README.md) |
 | **Forma jurídica** | legal form | Figura bajo la cual opera la empresa. | [38.11](../../classes/38/11/README.md) |
 | **Freelancer** | Freelancer | Persona que presta servicios por encargo a varios clientes con autonomía | [38.14](../../classes/38/14/README.md) |
 | **Fuente de ingreso** | income stream | Origen de cobros con su propia lógica | [38.01](../../classes/38/01/README.md) |
@@ -155,7 +155,7 @@
 | **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [38.05](../../classes/38/05/README.md) · [38.08](../../classes/38/08/README.md) |
 | **Registro de decisiones** | decision log | Lista fechada de acuerdos y motivos | [38.17](../../classes/38/17/README.md) |
 | **Reimpresión** | reprint | Nueva producción del mismo producto sin cambios que lo distingan. | [38.06](../../classes/38/06/README.md) |
-| **Rendición de cuentas** | financial reporting | Demostración del uso de los recursos. | [38.12](../../classes/38/12/README.md) |
+| **Rendición de cuentas** | financial report | Documentos que justifican cómo se usaron los recursos | [38.12](../../classes/38/12/README.md) |
 | **Reputación** | Reputation | Expectativas de otros basadas en conducta | [38.18](../../classes/38/18/README.md) |
 | **Reserva de contingencia** | contingency reserve | Cantidad apartada para imprevistos. | [38.09](../../classes/38/09/README.md) |
 | **Reserva de devoluciones** | Reserve against returns | Parte del pago retenida para cubrir devoluciones futuras | [38.13](../../classes/38/13/README.md) |

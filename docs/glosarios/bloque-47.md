@@ -109,7 +109,7 @@
 | **Ficha técnica** | specification sheet | Descripción de las características del libro a fabricar | [47.20](../../classes/47/20/README.md) |
 | **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [47.14](../../classes/47/14/README.md) · [47.15](../../classes/47/15/README.md) |
 | **Foley** | foley | Sonidos producidos en sincronía con la acción. | [47.12](../../classes/47/12/README.md) |
-| **Fondo concursable** | competitive grant | Apoyo asignado por convocatoria y evaluación. | [47.16](../../classes/47/16/README.md) |
+| **Fondo concursable** | competitive grant fund | Dinero público repartido entre proyectos que compiten según bases | [47.16](../../classes/47/16/README.md) |
 | **Fonograma** | phonogram | Fijación de sonidos. | [47.18](../../classes/47/18/README.md) |
 | **Formato** | trim size | Tamaño de la página cortada | [47.24](../../classes/47/24/README.md) |
 | **Fuera de campo** | off-screen | Lo que pertenece a la historia y no aparece en el encuadre. | [47.05](../../classes/47/05/README.md) |

@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Argentina, Uruguay y Paraguay comparten lengua y mercado regional, pero cada convocatoria fija sus propias condiciones de residencia, edad, soporte y envío. La clase muestra cómo un certamen municipal puede admitir autores de cualquier país y aun así exigir copias impresas enviadas por correo, lo que cambia el costo real de participar. Se practica a detectar esas condiciones antes de preparar el texto y a no suponer que todo premio regional admite extranjeros.
+
+**Evidencia sugerida:** Comparación de tres bases rioplatenses con costo de envío y requisitos de residencia.
+
 ## Propósito
 Construir una competencia utilizable sobre **Premios literarios de Argentina, Uruguay y Paraguay**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

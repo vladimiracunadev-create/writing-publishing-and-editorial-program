@@ -107,7 +107,7 @@
 | **Plataforma** | platform | Servicio que publica, distribuye o vende la obra | [43.16](../../classes/43/16/README.md) |
 | **Plazo de reposición** | lead time | Tiempo entre pedir y disponer de los ejemplares. | [43.02](../../classes/43/02/README.md) |
 | **Población** | Population | Conjunto del que se quiere afirmar algo | [43.04](../../classes/43/04/README.md) |
-| **Ponderación** | weighting | Ajuste del peso de cada respuesta para corregir desequilibrios. | [43.04](../../classes/43/04/README.md) |
+| **ponderación** | weighting | Peso relativo de un criterio | [43.04](../../classes/43/04/README.md) |
 | **Porción obtenible** | serviceable obtainable market | Lo que puedes ganar con tus recursos y plazo. | [43.03](../../classes/43/03/README.md) |
 | **Portafolio** | portfolio | Selección comentada de trabajos que muestra capacidades y progreso | [43.13](../../classes/43/13/README.md) |
 | **Precio de referencia** | reference price | Precio que el comprador espera pagar. | [43.12](../../classes/43/12/README.md) |

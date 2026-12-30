@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**4772 equivalencias** para leer en inglés. La traducción depende del contexto.
+**4787 equivalencias** para leer en inglés. La traducción depende del contexto.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -66,6 +66,7 @@
 | accrue | **Devengar** | [38.07](../../classes/38/07/README.md) |
 | Accuracy | **Fidelidad** | [12.05](../../classes/12/05/README.md) · [32.17](../../classes/32/17/README.md) · +1 |
 | accuracy | **Exactitud** | [28.15](../../classes/28/15/README.md) |
+| acknowledgement | **acuse** | [23.22](../../classes/23/22/README.md) |
 | acknowledgment | **Acuse de recibo** | [29.07](../../classes/29/07/README.md) · [30.04](../../classes/30/04/README.md) |
 | acquiescence bias | **Sesgo de complacencia** | [34.13](../../classes/34/13/README.md) |
 | acquisition | **adquisición** | [31.21](../../classes/31/21/README.md) · [39.19](../../classes/39/19/README.md) |
@@ -124,16 +125,14 @@
 | agent | **Agente** | [03.18](../../classes/03/18/README.md) · [33.01](../../classes/33/01/README.md) · +1 |
 | agent of deterioration | **agente de deterioro** | [31.16](../../classes/31/16/README.md) |
 | aggregate data | **Datos agregados** | [35.12](../../classes/35/12/README.md) |
-| aggregator | **Agregador** | [21.01](../../classes/21/01/README.md) · [24.12](../../classes/24/12/README.md) · +8 |
+| aggregator | **Agregador** | [21.01](../../classes/21/01/README.md) · [23.19](../../classes/23/19/README.md) · +9 |
 | Aggregator | **Distribuidora intermediaria** | [42.18](../../classes/42/18/README.md) |
 | agreement | **Concordancia** | [03.10](../../classes/03/10/README.md) · [03.13](../../classes/03/13/README.md) · +5 |
 | agreement attraction | **Atracción** | [03.13](../../classes/03/13/README.md) |
-| AI text detector | **Detector** | [33.22](../../classes/33/22/README.md) |
 | AI use statement | **Declaración de IA** | [16.16](../../classes/16/16/README.md) |
 | AI use statement | **Declaración de uso de IA** | [17.18](../../classes/17/18/README.md) · [25.29](../../classes/25/29/README.md) · +7 |
 | AI-assisted content | **Contenido asistido por IA** | [24.02](../../classes/24/02/README.md) |
 | AI-assisted content | **Contenido asistido** | [33.17](../../classes/33/17/README.md) · [37.18](../../classes/37/18/README.md) |
-| AI-assisted work | **Asistencia** | [33.02](../../classes/33/02/README.md) · [49.08](../../classes/49/08/README.md) |
 | AI-generated content | **Contenido generado por IA** | [24.02](../../classes/24/02/README.md) |
 | AI-generated content | **Contenido generado** | [33.17](../../classes/33/17/README.md) · [37.18](../../classes/37/18/README.md) |
 | Aim | **Proyecto de la obra** | [12.08](../../classes/12/08/README.md) |
@@ -266,6 +265,7 @@
 | assignment | **Asignación** | [11.20](../../classes/11/20/README.md) |
 | assignment of rights | **Cesión de derechos** | [05.19](../../classes/05/19/README.md) · [08.36](../../classes/08/36/README.md) · +6 |
 | assignment or licence | **Cesión o licencia** | [49.10](../../classes/49/10/README.md) |
+| assistance | **asistencia** | [23.23](../../classes/23/23/README.md) · [33.02](../../classes/33/02/README.md) · +1 |
 | assistive technology | **Tecnología de apoyo** | [48.15](../../classes/48/15/README.md) |
 | Association | **Asociación** | [12.07](../../classes/12/07/README.md) · [33.09](../../classes/33/09/README.md) |
 | assonance | **Asonancia** | [14.10](../../classes/14/10/README.md) |
@@ -328,7 +328,7 @@
 | author-paid services | **Servicios editoriales pagados** | [49.07](../../classes/49/07/README.md) |
 | author's commentary | **Memoria** | [06.25](../../classes/06/25/README.md) · [08.20](../../classes/08/20/README.md) · +3 |
 | author's note | **Nota del autor** | [08.03](../../classes/08/03/README.md) · [34.11](../../classes/34/11/README.md) |
-| authorship | **Autoría** | [02.15](../../classes/02/15/README.md) · [49.02](../../classes/49/02/README.md) |
+| authorship | **Autoría** | [02.15](../../classes/02/15/README.md) · [23.23](../../classes/23/23/README.md) · +1 |
 | authorship attribution | **Atribución de autoría** | [44.05](../../classes/44/05/README.md) |
 | autism | **Autismo** | [35.08](../../classes/35/08/README.md) |
 | Autobiographical pact | **Pacto autobiográfico** | [08.20](../../classes/08/20/README.md) |
@@ -440,6 +440,7 @@
 | BleedBox | **Caja de sangrado** | [20.17](../../classes/20/17/README.md) |
 | blend | **Cruce de regímenes** | [03.13](../../classes/03/13/README.md) |
 | blind calibration | **Prueba ciega de criterios** | [30.02](../../classes/30/02/README.md) |
+| blind review | **Evaluación ciega** | [23.04](../../classes/23/04/README.md) |
 | blind review | **Evaluación anónima** | [30.05](../../classes/30/05/README.md) |
 | blind scoring | **Puntuación a ciegas** | [33.18](../../classes/33/18/README.md) |
 | blind spot | **Punto ciego** | [03.27](../../classes/03/27/README.md) · [10.06](../../classes/10/06/README.md) · +1 |
@@ -451,6 +452,7 @@
 | Board, tracker | **Tablero** | [47.25](../../classes/47/25/README.md) |
 | body of work project | **Proyecto de obra** | [17.04](../../classes/17/04/README.md) |
 | Body text | **Texto corrido** | [26.04](../../classes/26/04/README.md) |
+| bond | **Caución o garantía** | [23.04](../../classes/23/04/README.md) |
 | book club, reading group | **club de lectura** | [05.17](../../classes/05/17/README.md) · [35.10](../../classes/35/10/README.md) · +1 |
 | book club set | **Lote de lectura** | [41.16](../../classes/41/16/README.md) |
 | Book fair | **Feria del libro** | [22.12](../../classes/22/12/README.md) · [40.08](../../classes/40/08/README.md) · +1 |
@@ -501,6 +503,7 @@
 | buffer | **Margen** | [06.20](../../classes/06/20/README.md) · [21.24](../../classes/21/24/README.md) · +8 |
 | bulk | **Volumen específico** | [20.10](../../classes/20/10/README.md) · [26.11](../../classes/26/11/README.md) |
 | bulk | **Volumen del papel** | [26.24](../../classes/26/24/README.md) |
+| burden | **carga** | [23.20](../../classes/23/20/README.md) · [39.11](../../classes/39/11/README.md) |
 | burden of proof | **carga de la prueba** | [05.08](../../classes/05/08/README.md) |
 | burnout | **Desgaste profesional** | [22.19](../../classes/22/19/README.md) |
 | business model | **Modelo de negocio** | [38.01](../../classes/38/01/README.md) |
@@ -623,6 +626,7 @@
 | Check digit | **Cifra de control** | [12.05](../../classes/12/05/README.md) |
 | check digit | **Dígito de control** | [20.20](../../classes/20/20/README.md) · [28.02](../../classes/28/02/README.md) · +2 |
 | checklist | **Lista de verificación** | [03.27](../../classes/03/27/README.md) · [20.22](../../classes/20/22/README.md) · +4 |
+| checklist | **lista de control** | [23.22](../../classes/23/22/README.md) |
 | checkpoint | **Punto de control** | [07.28](../../classes/07/28/README.md) · [11.20](../../classes/11/20/README.md) · +3 |
 | Checksum | **Suma de verificación** | [14.28](../../classes/14/28/README.md) · [24.24](../../classes/24/24/README.md) · +1 |
 | checksum | **Huella digital** | [20.21](../../classes/20/21/README.md) |
@@ -712,7 +716,7 @@
 | cognitive load | **Carga cognitiva** | [08.30](../../classes/08/30/README.md) · [35.02](../../classes/35/02/README.md) |
 | coherence | **Coherencia** | [02.05](../../classes/02/05/README.md) · [03.29](../../classes/03/29/README.md) · +7 |
 | cold editing | **Edición en frío** | [06.18](../../classes/06/18/README.md) |
-| cold read | **Lectura ciega** | [07.13](../../classes/07/13/README.md) |
+| cold read | **Lectura ciega** | [07.13](../../classes/07/13/README.md) · [23.21](../../classes/23/21/README.md) |
 | cold reading | **Lectura en frío** | [06.25](../../classes/06/25/README.md) · [10.13](../../classes/10/13/README.md) |
 | collation | **Cotejo** | [01.03](../../classes/01/03/README.md) · [09.13](../../classes/09/13/README.md) · +11 |
 | Collation | **Cotejo u ordenación** | [32.12](../../classes/32/12/README.md) |
@@ -792,7 +796,7 @@
 | competency | **Competencia** | [50.01](../../classes/50/01/README.md) |
 | competency profile | **Perfil de competencias** | [50.01](../../classes/50/01/README.md) |
 | competing interest | **Conflicto de intereses** | [29.03](../../classes/29/03/README.md) |
-| competitive grant | **Fondo concursable** | [38.12](../../classes/38/12/README.md) · [47.16](../../classes/47/16/README.md) |
+| competitive grant fund | **Fondo concursable** | [23.04](../../classes/23/04/README.md) · [38.12](../../classes/38/12/README.md) · +1 |
 | compile | **Compilación** | [25.05](../../classes/25/05/README.md) |
 | complaints procedure | **Procedimiento de queja** | [49.14](../../classes/49/14/README.md) |
 | complementary antonym | **Antónimo complementario** | [04.02](../../classes/04/02/README.md) |
@@ -833,7 +837,7 @@
 | confidentiality | **Confidencialidad** | [02.13](../../classes/02/13/README.md) · [05.17](../../classes/05/17/README.md) · +9 |
 | confirmation bias | **sesgo de confirmación** | [05.07](../../classes/05/07/README.md) · [11.06](../../classes/11/06/README.md) · +6 |
 | conflict | **Conflicto** | [07.01](../../classes/07/01/README.md) · [25.10](../../classes/25/10/README.md) · +1 |
-| conflict of interest | **conflicto de interés** | [05.09](../../classes/05/09/README.md) · [08.26](../../classes/08/26/README.md) · +20 |
+| conflict of interest | **conflicto de interés** | [05.09](../../classes/05/09/README.md) · [08.26](../../classes/08/26/README.md) · +21 |
 | conformance | **Conformidad** | [27.15](../../classes/27/15/README.md) · [28.16](../../classes/28/16/README.md) · +1 |
 | conformance claim | **Declaración de conformidad** | [27.10](../../classes/27/10/README.md) |
 | conformance level | **Nivel de conformidad** | [27.10](../../classes/27/10/README.md) |
@@ -997,7 +1001,7 @@
 | Creep | **Desplazamiento** | [26.17](../../classes/26/17/README.md) · [26.21](../../classes/26/21/README.md) · +1 |
 | creole | **Lengua criolla** | [16.01](../../classes/16/01/README.md) |
 | Cristero War | **Guerra cristera** | [13.14](../../classes/13/14/README.md) |
-| criterion | **Criterio** | [01.04](../../classes/01/04/README.md) · [05.14](../../classes/05/14/README.md) · +7 |
+| criterion | **Criterio** | [01.04](../../classes/01/04/README.md) · [05.14](../../classes/05/14/README.md) · +8 |
 | Criterion | **Criterio de valoración** | [12.08](../../classes/12/08/README.md) |
 | critical apparatus | **Aparato crítico** | [08.24](../../classes/08/24/README.md) · [08.32](../../classes/08/32/README.md) · +7 |
 | critical comprehension | **Comprensión crítica** | [05.22](../../classes/05/22/README.md) |
@@ -1085,6 +1089,7 @@
 | data repository | **Repositorio de datos** | [29.16](../../classes/29/16/README.md) |
 | data schema | **Esquema de datos** | [40.14](../../classes/40/14/README.md) |
 | data validation | **Validación de datos** | [43.08](../../classes/43/08/README.md) |
+| dated copy | **copia fechada** | [23.19](../../classes/23/19/README.md) |
 | datum | **Dato** | [15.01](../../classes/15/01/README.md) · [35.18](../../classes/35/18/README.md) · +1 |
 | daughter version | **Versión secundaria** | [15.04](../../classes/15/04/README.md) |
 | days of inventory | **Días de stock** | [43.02](../../classes/43/02/README.md) |
@@ -1275,6 +1280,7 @@
 | display transformability | **Transformabilidad** | [27.15](../../classes/27/15/README.md) |
 | disproportionate burden | **Carga desproporcionada** | [27.16](../../classes/27/16/README.md) |
 | disputed | **En disputa** | [34.18](../../classes/34/18/README.md) |
+| disqualifying | **excluyente** | [23.20](../../classes/23/20/README.md) |
 | distant reading | **Lectura distante** | [44.12](../../classes/44/12/README.md) |
 | distinction | **Distinción** | [35.10](../../classes/35/10/README.md) |
 | distinctiveness | **Distintividad** | [37.15](../../classes/37/15/README.md) |
@@ -1372,7 +1378,7 @@
 | editable layer | **Capa editable** | [32.08](../../classes/32/08/README.md) |
 | edited volume | **Volumen colectivo** | [08.32](../../classes/08/32/README.md) · [29.25](../../classes/29/25/README.md) |
 | edited volume | **Libro colectivo** | [29.02](../../classes/29/02/README.md) |
-| edition | **Edición** | [01.12](../../classes/01/12/README.md) · [03.25](../../classes/03/25/README.md) · +6 |
+| edition | **Edición** | [01.12](../../classes/01/12/README.md) · [03.25](../../classes/03/25/README.md) · +7 |
 | edition record | **Ficha de edición** | [09.20](../../classes/09/20/README.md) |
 | editor | **Editor de mesa** | [21.04](../../classes/21/04/README.md) |
 | editor | **Editor académico** | [29.01](../../classes/29/01/README.md) |
@@ -1402,7 +1408,7 @@
 | elastic | **Elástica** | [43.12](../../classes/43/12/README.md) |
 | Electronic literature | **Literatura electrónica** | [14.28](../../classes/14/28/README.md) |
 | element | **Elemento** | [25.22](../../classes/25/22/README.md) · [28.09](../../classes/28/09/README.md) · +1 |
-| Eligibility | **Elegibilidad** | [14.30](../../classes/14/30/README.md) · [38.12](../../classes/38/12/README.md) |
+| Eligibility | **Elegibilidad** | [14.30](../../classes/14/30/README.md) · [23.20](../../classes/23/20/README.md) · +1 |
 | Eligibility | **Admisibilidad** | [47.16](../../classes/47/16/README.md) |
 | Eligible expenditure | **Gasto admisible** | [47.16](../../classes/47/16/README.md) |
 | ellipsis | **Puntos suspensivos** | [03.09](../../classes/03/09/README.md) |
@@ -1525,6 +1531,7 @@
 | excerpt | **Fragmento** | [06.26](../../classes/06/26/README.md) · [13.31](../../classes/13/31/README.md) · +2 |
 | Exchange rate | **Tipo de cambio** | [32.13](../../classes/32/13/README.md) |
 | exclusive | **Exclusiva** | [21.15](../../classes/21/15/README.md) |
+| exclusive assignment | **cesión exclusiva** | [23.20](../../classes/23/20/README.md) |
 | exclusive license | **Licencia exclusiva** | [29.21](../../classes/29/21/README.md) |
 | exclusive territory | **Territorio exclusivo** | [21.26](../../classes/21/26/README.md) |
 | exclusive window | **Ventana exclusiva** | [37.08](../../classes/37/08/README.md) |
@@ -1588,7 +1595,7 @@
 | fact sheet | **Ficha de hechos** | [33.13](../../classes/33/13/README.md) |
 | Fact-check log | **Registro de verificación** | [12.15](../../classes/12/15/README.md) |
 | fact-check sheet | **Ficha de verificación** | [11.22](../../classes/11/22/README.md) · [48.17](../../classes/48/17/README.md) |
-| fact-checking | **Verificación** | [01.08](../../classes/01/08/README.md) · [05.10](../../classes/05/10/README.md) · +15 |
+| fact-checking | **Verificación** | [01.08](../../classes/01/08/README.md) · [05.10](../../classes/05/10/README.md) · +16 |
 | Fact-checking | **Verificación de datos** | [12.15](../../classes/12/15/README.md) · [19.16](../../classes/19/16/README.md) · +1 |
 | fade | **Fundido** | [36.08](../../classes/36/08/README.md) · [46.04](../../classes/46/04/README.md) · +1 |
 | faded example | **Ejemplo desvanecido** | [48.02](../../classes/48/02/README.md) |
@@ -1656,7 +1663,7 @@
 | final test | **Prueba final** | [07.10](../../classes/07/10/README.md) |
 | final version | **Versión final** | [02.16](../../classes/02/16/README.md) · [33.26](../../classes/33/26/README.md) |
 | Finance plan | **Plan de financiamiento** | [47.14](../../classes/47/14/README.md) · [47.28](../../classes/47/28/README.md) |
-| financial reporting | **Rendición de cuentas** | [38.12](../../classes/38/12/README.md) · [39.01](../../classes/39/01/README.md) |
+| financial report | **Rendición de cuentas** | [23.04](../../classes/23/04/README.md) · [38.12](../../classes/38/12/README.md) · +1 |
 | Financing gap | **Hueco de financiamiento** | [47.28](../../classes/47/28/README.md) |
 | finding | **observación** | [04.16](../../classes/04/16/README.md) · [06.24](../../classes/06/24/README.md) · +2 |
 | Finding | **Hallazgo** | [14.32](../../classes/14/32/README.md) · [24.24](../../classes/24/24/README.md) · +8 |
@@ -1772,6 +1779,7 @@
 | Front cover | **Tapa** | [26.08](../../classes/26/08/README.md) |
 | front matter | **Preliminares** | [08.34](../../classes/08/34/README.md) · [20.06](../../classes/20/06/README.md) · +3 |
 | fronting | **Anteposición** | [03.16](../../classes/03/16/README.md) |
+| frozen copy | **copia congelada** | [23.22](../../classes/23/22/README.md) |
 | frozen draft | **Versión congelada** | [06.18](../../classes/06/18/README.md) · [36.06](../../classes/36/06/README.md) · +3 |
 | fulfillment | **Cumplimiento** | [22.17](../../classes/22/17/README.md) · [38.16](../../classes/38/16/README.md) · +2 |
 | Full bleed | **Imagen a sangre** | [12.10](../../classes/12/10/README.md) |
@@ -1799,6 +1807,7 @@
 | gap | **Hueco** | [01.02](../../classes/01/02/README.md) · [19.02](../../classes/19/02/README.md) |
 | gap | **Brecha** | [01.14](../../classes/01/14/README.md) |
 | gap | **Vacío** | [19.03](../../classes/19/03/README.md) · [34.15](../../classes/34/15/README.md) |
+| gap | **silencio de las bases** | [23.20](../../classes/23/20/README.md) |
 | gap, indeterminacy | **Hueco o indeterminación** | [44.06](../../classes/44/06/README.md) |
 | Garalde, old style | **Garalda** | [26.02](../../classes/26/02/README.md) |
 | gate criterion | **Criterio de paso** | [33.15](../../classes/33/15/README.md) |
@@ -1811,6 +1820,7 @@
 | gender splitting | **Desdoble** | [19.27](../../classes/19/27/README.md) |
 | gender studies | **Estudios de género** | [44.09](../../classes/44/09/README.md) |
 | generalization | **Generalización** | [48.12](../../classes/48/12/README.md) |
+| generated text | **texto generado** | [23.23](../../classes/23/23/README.md) |
 | Generation | **Generación** | [13.32](../../classes/13/32/README.md) · [33.02](../../classes/33/02/README.md) · +1 |
 | generative AI | **IA generativa** | [19.30](../../classes/19/30/README.md) · [37.18](../../classes/37/18/README.md) · +1 |
 | generic audience | **Público vago** | [02.01](../../classes/02/01/README.md) |
@@ -1857,6 +1867,7 @@
 | Grand gesture | **Gran gesto** | [08.11](../../classes/08/11/README.md) |
 | grand narrative | **Metarrelato** | [14.18](../../classes/14/18/README.md) |
 | grant | **Subvención** | [30.11](../../classes/30/11/README.md) |
+| grant agreement | **Convenio de ejecución** | [23.04](../../classes/23/04/README.md) |
 | Grant agreement | **Convenio** | [47.16](../../classes/47/16/README.md) |
 | granularity | **Granularidad** | [27.17](../../classes/27/17/README.md) |
 | graph view | **Gráfico** | [25.06](../../classes/25/06/README.md) |
@@ -2233,7 +2244,7 @@
 | journalistic style | **Estilo periodístico** | [11.14](../../classes/11/14/README.md) |
 | jump scare | **Sobresalto** | [08.07](../../classes/08/07/README.md) |
 | jury decision | **Fallo** | [41.18](../../classes/41/18/README.md) |
-| Jury, panel | **Jurado** | [14.30](../../classes/14/30/README.md) |
+| Jury, panel | **Jurado** | [14.30](../../classes/14/30/README.md) · [23.21](../../classes/23/21/README.md) |
 | Justification | **Justificación** | [26.05](../../classes/26/05/README.md) |
 | juxtaposition | **Yuxtaposición** | [03.15](../../classes/03/15/README.md) · [05.01](../../classes/05/01/README.md) · +3 |
 
@@ -2552,7 +2563,7 @@
 | meta description | **Metadescripción** | [11.16](../../classes/11/16/README.md) · [28.11](../../classes/28/11/README.md) · +1 |
 | meta-analysis | **Metaanálisis** | [34.12](../../classes/34/12/README.md) · [35.13](../../classes/35/13/README.md) |
 | metacognition | **Metacognición** | [03.30](../../classes/03/30/README.md) |
-| metadata | **Metadatos** | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · +27 |
+| metadata | **Metadatos** | [08.01](../../classes/08/01/README.md) · [08.39](../../classes/08/39/README.md) · +28 |
 | metadata | **Metadato** | [20.19](../../classes/20/19/README.md) · [25.05](../../classes/25/05/README.md) · +2 |
 | metadata audit | **Auditoría de metadatos** | [28.15](../../classes/28/15/README.md) |
 | metafiction | **Metaficción** | [13.04](../../classes/13/04/README.md) · [14.12](../../classes/14/12/README.md) · +1 |
@@ -2636,7 +2647,7 @@
 | mood | **Modo** | [03.11](../../classes/03/11/README.md) |
 | moral | **Moraleja** | [07.19](../../classes/07/19/README.md) |
 | moral ambiguity | **Ambigüedad moral** | [07.12](../../classes/07/12/README.md) |
-| moral rights | **Derechos morales** | [05.19](../../classes/05/19/README.md) · [08.38](../../classes/08/38/README.md) · +12 |
+| moral rights | **Derechos morales** | [05.19](../../classes/05/19/README.md) · [08.38](../../classes/08/38/README.md) · +13 |
 | Moralizing | **Moralina** | [08.14](../../classes/08/14/README.md) |
 | mosaic narrative | **Mosaico** | [07.04](../../classes/07/04/README.md) |
 | motif | **Motivo** | [07.20](../../classes/07/20/README.md) · [07.33](../../classes/07/33/README.md) · +6 |
@@ -2743,6 +2754,7 @@
 | Next style | **Estilo siguiente** | [26.07](../../classes/26/07/README.md) |
 | Nice Classification | **Clasificación de Niza** | [37.15](../../classes/37/15/README.md) |
 | Niche | **Nicho** | [38.20](../../classes/38/20/README.md) · [41.22](../../classes/41/22/README.md) |
+| no award | **desierto** | [23.21](../../classes/23/21/README.md) |
 | no derivatives | **Sin derivadas** | [37.10](../../classes/37/10/README.md) |
 | node / passage | **Nudo** | [07.30](../../classes/07/30/README.md) |
 | node, anchor point | **nodo** | [25.18](../../classes/25/18/README.md) |
@@ -2764,7 +2776,7 @@
 | non-restrictive clause | **Relativo explicativo** | [03.07](../../classes/03/07/README.md) |
 | non-restrictive relative clause | **Relativa explicativa** | [03.15](../../classes/03/15/README.md) |
 | non-standard gender marker | **Marca de género no normativa** | [03.23](../../classes/03/23/README.md) |
-| normalization | **Normalización** | [03.28](../../classes/03/28/README.md) · [04.15](../../classes/04/15/README.md) · +3 |
+| normalization | **Normalización** | [03.28](../../classes/03/28/README.md) · [04.15](../../classes/04/15/README.md) · +4 |
 | Normalize | **Normalizar** | [38.14](../../classes/38/14/README.md) |
 | normalized frequency | **Frecuencia normalizada** | [44.05](../../classes/44/05/README.md) |
 | notation | **Notación** | [31.03](../../classes/31/03/README.md) |
@@ -2839,11 +2851,11 @@
 | open source | **código abierto** | [25.16](../../classes/25/16/README.md) |
 | opening | **Apertura** | [06.11](../../classes/06/11/README.md) · [18.03](../../classes/18/03/README.md) |
 | opening mark | **Signo de apertura** | [03.09](../../classes/03/09/README.md) |
-| Opportunity cost | **Costo de oportunidad** | [38.20](../../classes/38/20/README.md) |
+| opportunity cost | **costo de oportunidad** | [23.20](../../classes/23/20/README.md) · [38.20](../../classes/38/20/README.md) |
 | opportunity cost | **Coste de oportunidad** | [51.06](../../classes/51/06/README.md) |
 | opposition | **Oposición** | [07.08](../../classes/07/08/README.md) |
 | optical character recognition | **OCR** | [27.09](../../classes/27/09/README.md) |
-| option | **Opción** | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · +13 |
+| option | **Opción** | [21.10](../../classes/21/10/README.md) · [21.12](../../classes/21/12/README.md) · +14 |
 | option clause | **Derecho preferente** | [22.18](../../classes/22/18/README.md) |
 | opt-out | **Reserva de derechos** | [33.21](../../classes/33/21/README.md) · [37.18](../../classes/37/18/README.md) · +1 |
 | oracle | **Oráculo** | [15.06](../../classes/15/06/README.md) |
@@ -2858,14 +2870,14 @@
 | ordeal | **Prueba mayor** | [07.03](../../classes/07/03/README.md) |
 | ordinal number | **Ordinal** | [03.06](../../classes/03/06/README.md) |
 | ordinary reading | **Lectura de crucero** | [01.03](../../classes/01/03/README.md) |
-| organiser | **Convocante** | [41.18](../../classes/41/18/README.md) |
 | organizational chart | **Organigrama** | [21.03](../../classes/21/03/README.md) · [45.13](../../classes/45/13/README.md) · +1 |
 | organizational pattern | **Patrón de organización** | [05.04](../../classes/05/04/README.md) |
+| organizer | **Convocante** | [23.04](../../classes/23/04/README.md) · [41.18](../../classes/41/18/README.md) |
 | Orientalism | **Orientalismo** | [13.29](../../classes/13/29/README.md) · [14.09](../../classes/14/09/README.md) · +2 |
 | original article | **Artículo original** | [29.02](../../classes/29/02/README.md) |
 | original order | **orden original** | [31.15](../../classes/31/15/README.md) |
 | original owner | **Titular originario** | [37.03](../../classes/37/03/README.md) |
-| originality | **Originalidad** | [37.01](../../classes/37/01/README.md) |
+| originality | **originalidad** | [23.23](../../classes/23/23/README.md) · [37.01](../../classes/37/01/README.md) |
 | orphan | **Huérfana** | [27.04](../../classes/27/04/README.md) · [34.16](../../classes/34/16/README.md) |
 | orphan content | **Contenido huérfano** | [48.01](../../classes/48/01/README.md) |
 | Orphan passage | **Huérfano** | [04.11](../../classes/04/11/README.md) |
@@ -3021,6 +3033,7 @@
 | Perlocutionary effect | **Efecto perlocutivo** | [04.08](../../classes/04/08/README.md) |
 | permanence | **Permanencia** | [29.17](../../classes/29/17/README.md) |
 | permanent paper | **papel permanente** | [31.16](../../classes/31/16/README.md) |
+| permanent residency | **Residencia definitiva** | [23.04](../../classes/23/04/README.md) |
 | permission to reproduce | **Permiso de reproducción** | [29.15](../../classes/29/15/README.md) |
 | permissions log | **Registro de permisos** | [37.13](../../classes/37/13/README.md) |
 | permutation | **Permutación** | [09.09](../../classes/09/09/README.md) |
@@ -3215,7 +3228,7 @@
 | primacy and recency | **Primacía y recencia** | [18.03](../../classes/18/03/README.md) |
 | Primary audience | **Público principal** | [12.14](../../classes/12/14/README.md) |
 | primary metric | **Medida principal** | [51.09](../../classes/51/09/README.md) |
-| primary source | **fuente primaria** | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · +14 |
+| primary source | **fuente primaria** | [05.09](../../classes/05/09/README.md) · [05.21](../../classes/05/21/README.md) · +15 |
 | primary source of a claim | **Origen del dato** | [33.09](../../classes/33/09/README.md) |
 | principle | **Principio** | [27.10](../../classes/27/10/README.md) · [49.01](../../classes/49/01/README.md) |
 | principle of charity | **Principio de caridad** | [05.02](../../classes/05/02/README.md) · [05.08](../../classes/05/08/README.md) |
@@ -3282,7 +3295,7 @@
 | progressive enhancement | **Mejora progresiva** | [27.18](../../classes/27/18/README.md) |
 | project | **Proyecto** | [25.05](../../classes/25/05/README.md) · [38.15](../../classes/38/15/README.md) |
 | Project buffer | **Reserva de proyecto** | [38.15](../../classes/38/15/README.md) |
-| project file | **Expediente** | [02.16](../../classes/02/16/README.md) · [21.18](../../classes/21/18/README.md) · +6 |
+| project file | **Expediente** | [02.16](../../classes/02/16/README.md) · [21.18](../../classes/21/18/README.md) · +7 |
 | project glossary | **Glosario de proyecto** | [29.28](../../classes/29/28/README.md) |
 | project statement | **Memoria de proyecto** | [17.04](../../classes/17/04/README.md) |
 | projection | **Proyección** | [09.18](../../classes/09/18/README.md) · [18.02](../../classes/18/02/README.md) · +2 |
@@ -3322,7 +3335,7 @@
 | proto-language | **Protolengua** | [16.02](../../classes/16/02/README.md) · [16.16](../../classes/16/16/README.md) |
 | prototype | **Prototipo** | [45.08](../../classes/45/08/README.md) · [51.09](../../classes/51/09/README.md) |
 | proto-writing | **Protoescritura** | [16.06](../../classes/16/06/README.md) |
-| provenance | **Procedencia** | [11.03](../../classes/11/03/README.md) · [14.31](../../classes/14/31/README.md) · +6 |
+| provenance | **Procedencia** | [11.03](../../classes/11/03/README.md) · [14.31](../../classes/14/31/README.md) · +7 |
 | Provenance note | **Nota de procedencia** | [18.18](../../classes/18/18/README.md) |
 | Provenance statement | **Declaración de procedencia** | [12.16](../../classes/12/16/README.md) |
 | proverb | **Proverbio** | [14.21](../../classes/14/21/README.md) |
@@ -3447,7 +3460,7 @@
 | reader's report | **Dictamen de lectura** | [19.09](../../classes/19/09/README.md) |
 | readership community | **Comunidad lectora** | [30.08](../../classes/30/08/README.md) · [35.10](../../classes/35/10/README.md) |
 | reading brief | **Encargo de lectura** | [05.18](../../classes/05/18/README.md) |
-| reading committee | **Comité de lectura** | [21.05](../../classes/21/05/README.md) · [21.21](../../classes/21/21/README.md) |
+| reading committee | **Comité de lectura** | [21.05](../../classes/21/05/README.md) · [21.21](../../classes/21/21/README.md) · +1 |
 | reading contract | **Contrato de lectura** | [01.08](../../classes/01/08/README.md) · [12.01](../../classes/12/01/README.md) |
 | reading contract | **Pacto de lectura** | [08.39](../../classes/08/39/README.md) · [12.09](../../classes/12/09/README.md) · +1 |
 | reading convention | **Regla de lectura** | [36.06](../../classes/36/06/README.md) |
@@ -3516,6 +3529,7 @@
 | recursiveness | **Recursividad** | [02.04](../../classes/02/04/README.md) |
 | recusal | **Recusación** | [29.09](../../classes/29/09/README.md) |
 | recusal | **Abstención** | [39.04](../../classes/39/04/README.md) · [39.21](../../classes/39/21/README.md) · +1 |
+| red flag | **señal de alarma** | [23.19](../../classes/23/19/README.md) |
 | red herring | **Pista falsa** | [07.07](../../classes/07/07/README.md) |
 | red herring | **Señuelo** | [07.24](../../classes/07/24/README.md) |
 | red herring | **Falsa pista** | [08.04](../../classes/08/04/README.md) · [08.06](../../classes/08/06/README.md) |
@@ -3875,7 +3889,7 @@
 | scriptio continua | **Escritura continua** | [42.01](../../classes/42/01/README.md) |
 | scroll | **Rollo** | [15.07](../../classes/15/07/README.md) · [16.11](../../classes/16/11/README.md) · +1 |
 | SDH, captions | **Subtítulos para sordos** | [32.14](../../classes/32/14/README.md) |
-| sealed envelope entry | **Plica** | [17.14](../../classes/17/14/README.md) · [41.18](../../classes/41/18/README.md) |
+| sealed envelope entry | **Plica** | [17.14](../../classes/17/14/README.md) · [23.21](../../classes/23/21/README.md) · +2 |
 | seam | **Costura** | [06.19](../../classes/06/19/README.md) |
 | search engine optimization | **SEO** | [11.16](../../classes/11/16/README.md) · [28.11](../../classes/28/11/README.md) · +1 |
 | search intent | **Intención de búsqueda** | [11.16](../../classes/11/16/README.md) · [28.10](../../classes/28/10/README.md) |
@@ -4197,7 +4211,7 @@
 | stanza | **Estrofa** | [09.02](../../classes/09/02/README.md) · [19.23](../../classes/19/23/README.md) · +1 |
 | starting belief | **Creencia inicial** | [07.10](../../classes/07/10/README.md) |
 | Start-up capital | **Capital inicial** | [38.23](../../classes/38/23/README.md) |
-| state | **Estado** | [07.30](../../classes/07/30/README.md) · [25.25](../../classes/25/25/README.md) · +3 |
+| state | **Estado** | [07.30](../../classes/07/30/README.md) · [23.19](../../classes/23/19/README.md) · +4 |
 | state of the art | **Estado del arte** | [34.17](../../classes/34/17/README.md) |
 | State publisher | **Editorial estatal** | [42.13](../../classes/42/13/README.md) |
 | stated limitation | **Limitación declarada** | [29.08](../../classes/29/08/README.md) |
@@ -4344,6 +4358,7 @@
 | sustained attention | **Atención sostenida** | [01.02](../../classes/01/02/README.md) · [35.02](../../classes/35/02/README.md) |
 | sweep | **Barrido** | [19.06](../../classes/19/06/README.md) |
 | Sword and sorcery | **Espada y brujería** | [08.08](../../classes/08/08/README.md) |
+| sworn statement | **declaración jurada** | [23.22](../../classes/23/22/README.md) |
 | sycophancy | **Complacencia** | [33.03](../../classes/33/03/README.md) |
 | syllabogram | **Silabograma** | [16.07](../../classes/16/07/README.md) |
 | symbol | **Símbolo** | [03.05](../../classes/03/05/README.md) · [07.20](../../classes/07/20/README.md) · +1 |
@@ -4563,7 +4578,7 @@
 | Touch tour | **Recorrido táctil** | [47.26](../../classes/47/26/README.md) |
 | Tour | **Gira** | [47.20](../../classes/47/20/README.md) |
 | trace back | **Remontar** | [34.02](../../classes/34/02/README.md) |
-| traceability | **Trazabilidad** | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · +17 |
+| traceability | **Trazabilidad** | [05.21](../../classes/05/21/README.md) · [11.12](../../classes/11/12/README.md) · +18 |
 | track changes | **Control de cambios** | [03.28](../../classes/03/28/README.md) · [12.15](../../classes/12/15/README.md) · +11 |
 | Tract | **Panfleto** | [08.13](../../classes/08/13/README.md) · [42.08](../../classes/42/08/README.md) |
 | Trade discount | **Descuento comercial** | [24.21](../../classes/24/21/README.md) · [43.14](../../classes/43/14/README.md) |
@@ -4699,6 +4714,7 @@
 | unmarked word order | **Orden no marcado** | [03.16](../../classes/03/16/README.md) |
 | unpublished | **Inédito** | [08.18](../../classes/08/18/README.md) · [08.34](../../classes/08/34/README.md) · +3 |
 | unpublished manuscript | **Manuscrito inédito** | [19.09](../../classes/19/09/README.md) |
+| unpublished status | **ineditud** | [23.23](../../classes/23/23/README.md) |
 | unpublished work | **Obra inédita** | [02.14](../../classes/02/14/README.md) · [41.18](../../classes/41/18/README.md) |
 | unreliable narrator | **Narrador no fiable** | [01.08](../../classes/01/08/README.md) · [07.21](../../classes/07/21/README.md) · +1 |
 | Unreliable narrator | **Narrador poco fiable** | [08.10](../../classes/08/10/README.md) · [10.05](../../classes/10/05/README.md) · +1 |
@@ -4830,7 +4846,7 @@
 | weeding | **Expurgo** | [31.01](../../classes/31/01/README.md) · [31.09](../../classes/31/09/README.md) · +3 |
 | Weight | **Peso** | [24.20](../../classes/24/20/README.md) · [26.01](../../classes/26/01/README.md) |
 | Weighted decision matrix | **Matriz ponderada** | [24.20](../../classes/24/20/README.md) · [25.01](../../classes/25/01/README.md) |
-| weighting | **Ponderación** | [43.04](../../classes/43/04/README.md) · [49.01](../../classes/49/01/README.md) |
+| weighting | **ponderación** | [23.21](../../classes/23/21/README.md) · [43.04](../../classes/43/04/README.md) · +1 |
 | well-formed | **Bien formado** | [29.11](../../classes/29/11/README.md) |
 | well-formed XML | **XML bien formado** | [27.02](../../classes/27/02/README.md) |
 | What is said | **Lo dicho** | [04.07](../../classes/04/07/README.md) |
@@ -4867,7 +4883,6 @@
 | working thesis | **Hipótesis de trabajo** | [06.01](../../classes/06/01/README.md) · [11.06](../../classes/11/06/README.md) · +1 |
 | Working timeline | **Cronología de trabajo** | [12.09](../../classes/12/09/README.md) |
 | Workload | **Carga de trabajo** | [38.15](../../classes/38/15/README.md) |
-| workload | **Carga** | [39.11](../../classes/39/11/README.md) |
 | world bible | **Ficha de mundo** | [07.34](../../classes/07/34/README.md) |
 | World literature | **Literatura mundial** | [14.29](../../classes/14/29/README.md) · [44.12](../../classes/44/12/README.md) |
 | worldbuilding | **Construcción de mundo** | [07.16](../../classes/07/16/README.md) · [14.27](../../classes/14/27/README.md) |
@@ -4879,12 +4894,12 @@
 | writer's block | **Bloqueo** | [06.20](../../classes/06/20/README.md) · [17.06](../../classes/17/06/README.md) · +5 |
 | writers' room | **Sala de guionistas** | [46.09](../../classes/46/09/README.md) |
 | writing brief | **Ficha de intención** | [02.01](../../classes/02/01/README.md) |
-| writing grant | **Beca de creación** | [22.08](../../classes/22/08/README.md) |
+| writing grant | **Beca de creación** | [22.08](../../classes/22/08/README.md) · [23.04](../../classes/23/04/README.md) |
 | writing log | **Registro de escritura** | [17.06](../../classes/17/06/README.md) |
 | writing portfolio | **Portafolio de escritura** | [50.04](../../classes/50/04/README.md) |
 | writing residency | **Residencia** | [17.13](../../classes/17/13/README.md) |
 | writing routine | **Rutina de escritura** | [02.02](../../classes/02/02/README.md) · [17.06](../../classes/17/06/README.md) |
-| writing sample | **Muestra** | [02.14](../../classes/02/14/README.md) · [05.11](../../classes/05/11/README.md) · +18 |
+| writing sample | **Muestra** | [02.14](../../classes/02/14/README.md) · [05.11](../../classes/05/11/README.md) · +19 |
 | writing session | **Sesión** | [06.20](../../classes/06/20/README.md) |
 | writing situation | **Situación de escritura** | [02.01](../../classes/02/01/README.md) |
 | Writing system proposal | **Grafemario** | [13.26](../../classes/13/26/README.md) · [14.23](../../classes/14/23/README.md) · +1 |

@@ -61,7 +61,7 @@
 | **Verbo principal** | main verb | Verbo del que depende la estructura central de la oración. | [02.05](../../classes/02/05/README.md) |
 | **Veredicto** | verdict | Conclusión razonada sobre una afirmación | [34.10](../../classes/34/10/README.md) |
 | **Verificabilidad** | verifiability | Posibilidad de contrastar una afirmación con pruebas o testimonios independientes. | [49.01](../../classes/49/01/README.md) |
-| **Verificación** | fact-checking | Comprobación de una afirmación contra una fuente | [01.08](../../classes/01/08/README.md) · [05.10](../../classes/05/10/README.md) · [06.23](../../classes/06/23/README.md) · [08.21](../../classes/08/21/README.md) · +13 |
+| **Verificación** | fact-checking | Comprobación de una afirmación contra una fuente | [01.08](../../classes/01/08/README.md) · [05.10](../../classes/05/10/README.md) · [06.23](../../classes/06/23/README.md) · [08.21](../../classes/08/21/README.md) · +14 |
 | **Verificación de datos** | Fact-checking | Comprobación de afirmaciones contra fuentes | [12.15](../../classes/12/15/README.md) · [19.16](../../classes/19/16/README.md) · [33.09](../../classes/33/09/README.md) |
 | **Verificación en dos pasos** | two-factor authentication | Segunda prueba de identidad al entrar | [22.03](../../classes/22/03/README.md) |
 | **Verificación previa** | Preflight | Revisión técnica del archivo antes de producir | [26.17](../../classes/26/17/README.md) |

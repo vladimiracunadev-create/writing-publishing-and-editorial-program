@@ -2,7 +2,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**313 términos** de las clases.
+**315 términos** de las clases.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
@@ -43,6 +43,7 @@
 | **Declaración de uso** | use disclosure | Registro de qué herramientas intervinieron y cómo | [19.30](../../classes/19/30/README.md) · [32.16](../../classes/32/16/README.md) · [33.25](../../classes/33/25/README.md) · [33.26](../../classes/33/26/README.md) · +1 |
 | **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [17.18](../../classes/17/18/README.md) · [25.29](../../classes/25/29/README.md) · [33.02](../../classes/33/02/README.md) · [34.18](../../classes/34/18/README.md) · +5 |
 | **Declaración de vínculo** | Disclosure | Aviso de relación, regalo o pago que afecta al juicio | [22.14](../../classes/22/14/README.md) · [35.11](../../classes/35/11/README.md) |
+| **declaración jurada** | sworn statement | Afirmación firmada con responsabilidad por su veracidad | [23.22](../../classes/23/22/README.md) |
 | **Declarativo** | Declaration | Acto que cambia un estado de cosas por decirlo quien puede hacerlo. | [04.08](../../classes/04/08/README.md) |
 | **Declinar** | Decline to answer | Decir abiertamente que no se contestará | [18.14](../../classes/18/14/README.md) |
 | **Decodificación** | decoding | Paso de los signos escritos a las palabras de la lengua | [35.01](../../classes/35/01/README.md) |
@@ -95,7 +96,7 @@
 | **Derechos de traducción** | translation rights | Autorización contractual para publicar en otra lengua | [13.08](../../classes/13/08/README.md) · [13.23](../../classes/13/23/README.md) · [24.19](../../classes/24/19/README.md) |
 | **Derechos de uso** | usage rights | Permisos sobre dónde y cómo puede emplearse el texto | [06.22](../../classes/06/22/README.md) |
 | **Derechos de venta** | sales rights | Territorios y modalidad en que puede venderse un producto. | [28.16](../../classes/28/16/README.md) · [32.13](../../classes/32/13/README.md) |
-| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [05.19](../../classes/05/19/README.md) · [08.38](../../classes/08/38/README.md) · [19.34](../../classes/19/34/README.md) · [21.12](../../classes/21/12/README.md) · +10 |
+| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [05.19](../../classes/05/19/README.md) · [08.38](../../classes/08/38/README.md) · [19.34](../../classes/19/34/README.md) · [21.12](../../classes/21/12/README.md) · +11 |
 | **Derechos patrimoniales** | economic rights | Explotación de la obra | [34.14](../../classes/34/14/README.md) · [37.02](../../classes/37/02/README.md) · [42.21](../../classes/42/21/README.md) · [45.17](../../classes/45/17/README.md) |
 | **Derechos subsidiarios** | subsidiary rights | Explotaciones distintas de la edición principal que se pueden gestionar según contrato | [21.12](../../classes/21/12/README.md) · [21.22](../../classes/21/22/README.md) · [22.07](../../classes/22/07/README.md) · [37.08](../../classes/37/08/README.md) · +1 |
 | **deriva de contenido** | content drift | Cambio del contenido bajo la misma dirección | [31.18](../../classes/31/18/README.md) |
@@ -138,6 +139,7 @@
 | **Desgaste profesional** | burnout | Fenómeno ligado al trabajo, con agotamiento, distancia y menor eficacia. | [22.19](../../classes/22/19/README.md) |
 | **Desglose** | breakdown | Listado por escena de elementos necesarios para producir. | [46.02](../../classes/46/02/README.md) · [46.07](../../classes/46/07/README.md) · [46.24](../../classes/46/24/README.md) · [47.13](../../classes/47/13/README.md) |
 | **Desglose de comentarios** | comment breakdown | Separación de un informe en peticiones numeradas. | [29.08](../../classes/29/08/README.md) |
+| **desierto** | no award | Premio que no se concede | [23.21](../../classes/23/21/README.md) |
 | **designación** | designation | Forma, sea palabra, sigla o símbolo, que representa un concepto. | [04.15](../../classes/04/15/README.md) |
 | **Desinencia** | inflectional ending | Terminación que añade información gramatical | [03.11](../../classes/03/11/README.md) |
 | **desinformación** | disinformation | Información falsa o engañosa creada o difundida para engañar. | [05.10](../../classes/05/10/README.md) |
@@ -160,7 +162,7 @@
 | **Detalle significativo** | telling detail | Rasgo concreto y particular que permite inferir más de lo que dice | [06.05](../../classes/06/05/README.md) · [07.13](../../classes/07/13/README.md) · [07.16](../../classes/07/16/README.md) · [07.18](../../classes/07/18/README.md) · +5 |
 | **Detección** | detection rate | Proporción de errores de la clave que se marcaron | [19.35](../../classes/19/35/README.md) |
 | **Detección de similitud** | similarity check | Comparación automática de texto con otras fuentes. | [29.07](../../classes/29/07/README.md) |
-| **Detector** | AI text detector | Sistema que estima si un texto fue generado | [33.22](../../classes/33/22/README.md) |
+| **detector** | detector | Programa que estima si un texto fue generado | [23.23](../../classes/23/23/README.md) · [33.22](../../classes/33/22/README.md) |
 | **deterioro de enlaces** | link rot | Enlaces que dejan de funcionar | [31.18](../../classes/31/18/README.md) |
 | **Determinativo** | determinative | Signo no pronunciado que indica la categoría | [16.07](../../classes/16/07/README.md) |
 | **Determinismo** | determinism | Idea de que las causas previas condicionan la conducta | [14.15](../../classes/14/15/README.md) |

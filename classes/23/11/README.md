@@ -6,6 +6,14 @@
 
 [⏮ Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [Bloque 24 ⏭](../../../partes/24-autopublicacion-y-plataformas-online.md)
 
+**Roles que más usan esta parte:** [Escritor/a de ficción](../../../roles/escritor-ficcion.md) · [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Poeta](../../../roles/poeta.md) · [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Periodista y cronista](../../../roles/periodista-cronista.md)
+
+## Qué se estudia en esta clase
+
+Cuento, relato breve y microrrelato se presentan a menudo sueltos o reunidos en libro, y cada formato trae límites de palabras o páginas y reglas de unidad. La clase advierte que un relato incluido en un libro postulado puede chocar con su envío individual, y que las antologías derivadas de un concurso piden autorizaciones propias. Se practica a repartir un conjunto de textos sin comprometer el mismo dos veces.
+
+**Evidencia sugerida:** Matriz de relatos con dónde está cada uno, hasta cuándo y qué permiten las bases.
+
 ## Propósito
 Construir una competencia utilizable sobre **Concursos de cuento, relato breve y microrrelato**, dentro del bloque «Premios literarios, certámenes internacionales y oportunidades profesionales del escritor», conectándola con lectura, escritura, edición, producción o negocio del libro según corresponda.
 

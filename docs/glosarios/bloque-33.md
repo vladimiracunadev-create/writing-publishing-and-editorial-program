@@ -21,7 +21,7 @@
 | **Ángulo** | angle | Pregunta que organiza qué entra en un texto. | [33.03](../../classes/33/03/README.md) |
 | **Apelación** | appeal | Solicitud para revisar una decisión editorial. | [33.17](../../classes/33/17/README.md) |
 | **Artefacto de audio** | audio artifact | Ruido, salto o distorsión no deseados. | [33.12](../../classes/33/12/README.md) |
-| **Asistencia** | AI-assisted work | Intervención de una herramienta sobre contenido producido por una persona que decide cada cambio. | [33.02](../../classes/33/02/README.md) |
+| **asistencia** | assistance | Apoyo de una herramienta sobre un texto propio | [33.02](../../classes/33/02/README.md) |
 | **Asociación** | Association | Relación observada entre variables, que no implica causa | [33.09](../../classes/33/09/README.md) |
 | **Atribución** | attribution | indicación de la fuente de la que procede algo | [33.04](../../classes/33/04/README.md) |
 | **Atribución falsa** | misattribution | Frase o hecho asignado a quien no corresponde. | [33.09](../../classes/33/09/README.md) |
@@ -81,7 +81,7 @@
 | **Derecho de autor** | copyright / author's rights | Protección legal de obras, con alcance según cada país | [33.16](../../classes/33/16/README.md) |
 | **Derechos de audio** | audio rights | Permiso para producir y explotar la versión sonora. | [33.12](../../classes/33/12/README.md) |
 | **Descriptor** | descriptor | Descripción observable de un nivel | [33.23](../../classes/33/23/README.md) |
-| **Detector** | AI text detector | Sistema que estima si un texto fue generado | [33.22](../../classes/33/22/README.md) |
+| **detector** | detector | Programa que estima si un texto fue generado | [33.22](../../classes/33/22/README.md) |
 | **Diagnóstico** | diagnosis | Identificación de la causa de un problema antes de cambiar el texto. | [33.08](../../classes/33/08/README.md) |
 | **Diario de búsqueda** | search log | Registro de qué se buscó, dónde, cuándo y con qué resultado. | [33.04](../../classes/33/04/README.md) |
 | **Dilución de la responsabilidad** | diffusion of responsibility | Nadie se siente dueño del resultado repartido | [33.15](../../classes/33/15/README.md) |

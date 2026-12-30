@@ -242,7 +242,7 @@
 | **Plazo de respuesta** | response time | Tiempo que una entidad declara o que fijas para esperar | [17.16](../../classes/17/16/README.md) · [30.04](../../classes/30/04/README.md) |
 | **Plazo narrativo** | ticking clock | Límite temporal que concentra la acción | [07.07](../../classes/07/07/README.md) |
 | **Pleonasmo** | pleonasm | uso de palabras cuyo significado ya está contenido en otras de la frase | [02.06](../../classes/02/06/README.md) |
-| **Plica** | sealed envelope entry | Sistema que separa identidad y obra hasta el fallo | [17.14](../../classes/17/14/README.md) · [41.18](../../classes/41/18/README.md) |
+| **Plica** | sealed envelope entry | Sistema que separa identidad y obra hasta el fallo | [17.14](../../classes/17/14/README.md) · [23.21](../../classes/23/21/README.md) · [23.22](../../classes/23/22/README.md) · [41.18](../../classes/41/18/README.md) |
 | **Pliego** | signature | Hoja impresa que, doblada, forma un grupo de páginas | [08.29](../../classes/08/29/README.md) · [19.28](../../classes/19/28/README.md) · [20.10](../../classes/20/10/README.md) · [20.23](../../classes/20/23/README.md) · +2 |
 | **Pliego suelto** | broadside, chapbook | Impreso breve y barato de circulación popular. | [42.10](../../classes/42/10/README.md) |
 | **Pliegues vocales** | vocal folds | Estructuras de la laringe que vibran para producir sonido | [18.02](../../classes/18/02/README.md) · [47.04](../../classes/47/04/README.md) |
@@ -275,7 +275,7 @@
 | **Política de privacidad** | privacy policy | Explicación del uso de datos personales. | [30.09](../../classes/30/09/README.md) |
 | **Política institucional** | institutional policy | Reglas y procedimientos con responsables de una organización. | [49.14](../../classes/49/14/README.md) |
 | **Póliza** | Insurance policy | Documento del contrato de seguro | [47.19](../../classes/47/19/README.md) |
-| **Ponderación** | weighting | Ajuste del peso de cada respuesta para corregir desequilibrios. | [43.04](../../classes/43/04/README.md) · [49.01](../../classes/49/01/README.md) |
+| **ponderación** | weighting | Peso relativo de un criterio | [23.21](../../classes/23/21/README.md) · [43.04](../../classes/43/04/README.md) · [49.01](../../classes/49/01/README.md) |
 | **Ponencia** | sponsor | Persona que presenta y defiende una propuesta | [39.04](../../classes/39/04/README.md) |
 | **Porción obtenible** | serviceable obtainable market | Lo que puedes ganar con tus recursos y plazo. | [43.03](../../classes/43/03/README.md) |
 | **Portabilidad** | portability | Posibilidad de llevar archivos y datos a otro proveedor. | [24.12](../../classes/24/12/README.md) |
@@ -415,7 +415,7 @@
 | **Problema de fondo** | underlying issue | Necesidad del texto que la observación deja ver | [17.15](../../classes/17/15/README.md) · [19.11](../../classes/19/11/README.md) |
 | **Problema de lectura** | readability issue | Efecto probablemente no buscado en quien lee | [19.31](../../classes/19/31/README.md) |
 | **Problema raíz** | root issue | Problema cuya corrección resuelve o atenúa varios otros | [05.18](../../classes/05/18/README.md) · [19.02](../../classes/19/02/README.md) |
-| **Procedencia** | provenance | Recorrido de un documento desde su origen hasta quien lo examina. | [11.03](../../classes/11/03/README.md) · [14.31](../../classes/14/31/README.md) · [25.06](../../classes/25/06/README.md) · [28.01](../../classes/28/01/README.md) · +4 |
+| **Procedencia** | provenance | Recorrido de un documento desde su origen hasta quien lo examina. | [11.03](../../classes/11/03/README.md) · [14.31](../../classes/14/31/README.md) · [23.23](../../classes/23/23/README.md) · [25.06](../../classes/25/06/README.md) · +5 |
 | **Procedimental** | police procedural | Relato que atiende al trabajo y los métodos de un equipo policial. | [08.04](../../classes/08/04/README.md) |
 | **Procedimiento** | procedure | Secuencia de acciones de un estado a otro | [08.31](../../classes/08/31/README.md) · [19.25](../../classes/19/25/README.md) · [44.03](../../classes/44/03/README.md) · [45.01](../../classes/45/01/README.md) · +1 |
 | **Procedimiento de queja** | complaints procedure | Pasos para presentar y resolver una reclamación. | [49.14](../../classes/49/14/README.md) |
