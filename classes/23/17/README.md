@@ -84,7 +84,7 @@ Ejemplo ficticio. Concurso A: lectura dramatizada de tres finalistas; la autorí
 
 ### Las convocatorias del catálogo
 
-El Premio Lope de Vega, del Ayuntamiento de Madrid, registra para 2025 un cierre el 2025-05-26, mayores de 18, obra inédita en castellano y 12.000 euros, con fuente secundaria; la convocatoria 2026 se publicó en el boletín de la comunidad el 18 de mayo de 2026 y no se pudo abrir. El premio SGAE Jardiel Poncela figura como no verificado.
+El Premio Lope de Vega, del Ayuntamiento de Madrid, registra para 2025 un cierre el 2025-05-26, mayores de 18, obra inédita en castellano y 12.000 euros, con fuente secundaria; la convocatoria 2026 se publicó en el boletín de la comunidad el 18 de mayo de 2026: su extracto oficial indica 12.000 euros y obra original e inédita, y el cierre queda sin registrar por fechas contradictorias. El premio SGAE Jardiel Poncela tiene bases 2025 oficiales, solo para socios, pero su estado figura como no verificado.
 
 Los Juegos Literarios Gabriela Mistral 2025 incluían dramaturgia y guion, para autores de 14 a 29 años sin obra publicada en el género, chilenos o extranjeros con permanencia definitiva, con formato Courier 12 para dramaturgia según las bases. El catálogo anota que una nota de prensa posterior anuncia que Dramaturgia volverá, lo que no encaja con ese reglamento: verifica antes de contar con ello.
 
@@ -248,7 +248,7 @@ Omar y sus obras son ficticios. Las condiciones de convocatorias vienen del cat�
 
 **Paso 3: ficha nueva.** Después: «Texto teatral, un acto, 58 minutos en lectura cronometrada, tres personajes. Lectura pública: una, con fecha y lugar. No estrenada. Autor: O. Ledesma; colaboración en escenas: dos personas, acuerdo pendiente de firma. Materiales ajenos: ninguno en el texto; música en montaje por decidir».
 
-**Paso 4: elegir.** Lope de Vega, sin convocatoria 2026 abierta verificada: anotar y revisar. Gabriela Mistral: no cumple si Omar tiene más de 29 años o no es chileno ni residente definitivo. Decisión: no enviar ahora; redactar la pregunta sobre lectura pública para la próxima convocatoria que mire.
+**Paso 4: elegir.** Lope de Vega, convocatoria 2026 cerrada: anotar y revisar. Gabriela Mistral: no cumple si Omar tiene más de 29 años o no es chileno ni residente definitivo. Decisión: no enviar ahora; redactar la pregunta sobre lectura pública para la próxima convocatoria que mire.
 
 **Paso 5: el corto.** El guion basado en el cuento. Omar escribe a la autora con el mensaje de la sección anterior. Mientras no haya permiso, el guion queda fuera de toda convocatoria, y lo anota. Empieza, además, un guion original.
 
@@ -347,7 +347,7 @@ Limita que otros estrenen antes; hay que saber por cuánto tiempo y qué pasa si
 **6. ¿Qué dato de la convocatoria 2026 del Lope de Vega falta?**
 <details><summary>Respuesta</summary>
 
-No se pudo abrir el anuncio; no se conocen sus condiciones desde el catálogo.
+La fecha de cierre y las bases íntegras; solo se abrió el extracto oficial.
 
 </details>
 
@@ -415,6 +415,7 @@ Tampoco cubre convenios colectivos ni tarifas de gestión de derechos de represe
 
 - Escritores.org, ficha del XIV Premio de Textos de Teatro Carro de Baco, 2027 (fuente secundaria, según el catálogo del programa, consultada el 2026-12-30): https://www.escritores.org/recursos-para-escritores/42373-premio-de-textos-de-teatro-carro-de-baco-2027
 - Escritores.org, ficha del Premio de Teatro Lope de Vega 2025 (fuente secundaria, según el catálogo, consultada el 2026-12-30): https://www.escritores.org/recursos-para-escritores/40504-premio-de-teatro-lope-de-vega-2025
+- Boletín Oficial de la Comunidad de Madrid, extracto de la convocatoria 2026 del Premio de Teatro Lope de Vega (oficial, según el catálogo, consultada el 2026-12-30): https://bocm.es/boletin/CM_Orden_BOCM/2026/05/18/BOCM-20260518-87.PDF
 - Municipalidad de Santiago, reglamento de los Juegos Literarios Gabriela Mistral 2025 (según el catálogo, consultada el 2026-12-30): https://www.santiagocultura.cl/wp-content/uploads/2025/09/REGLAMENTO-N%C2%B0967-25-Juegos-Literarios-Gabriela-Mistral-20251.pdf
 - Convenio de Berna para la Protección de las Obras Literarias y Artísticas, administrado por la OMPI (sugerida, no consultada en esta versión). Qué respalda: adaptación como derecho del autor y protección de traducciones.
 - Real Decreto Legislativo 1/1996, texto refundido de la Ley de Propiedad Intelectual (España). Qué respalda: transformación y representación como derechos de explotación (oficial, citada en el programa del bloque): https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930

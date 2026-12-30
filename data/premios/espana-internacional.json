@@ -632,8 +632,8 @@
   "reconocimiento": "anticipo de derechos, publicación",
   "periodicidad": "anual",
   "fecha_creacion": null,
-  "estado": "convocatoria cerrada",
-  "web_oficial": "https://www.anagrama-ed.es/premios",
+  "estado": "convocatoria futura confirmada",
+  "web_oficial": "https://www.anagrama-ed.es/premios/herralde-de-novela",
   "ganadores": [
    {
     "anio": 2026,
@@ -643,7 +643,7 @@
    {
     "anio": 2025,
     "nombre": "Pablo Maurette",
-    "obra": null
+    "obra": "El contrabando ejemplar"
    }
   ],
   "ediciones": [
@@ -684,12 +684,50 @@
     "bases_url": null,
     "fuente_url": "https://www.escritores.org/recursos-para-escritores/41575-premio-anagrama-de-novela-2026",
     "consultado": "2026-12-30"
+   },
+   {
+    "edicion": "2027",
+    "apertura": null,
+    "cierre": null,
+    "fallo": null,
+    "nacionalidades": "cualquiera",
+    "residencia": null,
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "inédita en castellano",
+    "traducciones": null,
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": null,
+    "presentacion": "online (solo formulario web)",
+    "seudonimo": null,
+    "publicacion_previa": null,
+    "simultaneidad": "no puede haberse presentado a otro premio",
+    "politica_ia": null,
+    "inscripcion_coste": null,
+    "dotacion": 25000,
+    "moneda": "EUR",
+    "naturaleza_importe": "anticipo de derechos; regalías 10 % (6 % bolsillo, 25 % de ingresos netos en digital)",
+    "condiciones_pago": "a la firma del contrato",
+    "compromisos_editoriales": null,
+    "derechos_cedidos": "explotación exclusiva; traducciones reservadas a la editorial (80 % al autor)",
+    "duracion_cesion": "10 años",
+    "exclusividad": "exclusiva",
+    "territorio": "todo el mundo",
+    "adaptaciones": null,
+    "obligaciones": "opción preferente de 30 días hábiles sobre obras no premiadas",
+    "bases_url": "https://www.anagrama-ed.es/premios/herralde-de-novela/bases",
+    "fuente_url": "https://www.anagrama-ed.es/premios/herralde-de-novela/bases",
+    "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.escritores.org/recursos-para-escritores/41575-premio-anagrama-de-novela-2026",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://www.anagrama-ed.es/premios/herralde-de-novela/bases",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "La ficha secundaria la titula «Premio Anagrama de Novela 2026» y la prensa «Premio Herralde» (44.º): posible cambio de nombre sin confirmar. La página oficial de Anagrama no muestra bases y avisa que la recepción de manuscritos está pausada. Una fuente antigua daba 18.000 EUR."
+  "observaciones": "Se abrieron las bases publicadas por Anagrama (consulta 2026-12-30): anuncian que la convocatoria de 2027 se publicará más adelante; no dan plazos, extensión, fecha de fallo ni política sobre IA. La página oficial del premio usa el nombre «Premio Herralde de Novela». La edición 2026 conserva sus datos de fuente secundaria (sus plazos no se han confirmado en fuente oficial)."
  },
  {
   "id": "es-premio-tusquets-novela",
@@ -1353,7 +1391,7 @@
    "manuscrito inédito"
   ],
   "quien_postula": "autor",
-  "reconocimiento": "dinero, publicación",
+  "reconocimiento": "anticipo de derechos, publicación",
   "periodicidad": "anual",
   "fecha_creacion": null,
   "estado": "activo sin convocatoria publicada",
@@ -1363,6 +1401,31 @@
     "anio": 2026,
     "nombre": "Xavier Nueno",
     "obra": "La revuelta de los copistas"
+   },
+   {
+    "anio": 2025,
+    "nombre": "Natalia Castro Picón",
+    "obra": "La fiesta del fin del mundo"
+   },
+   {
+    "anio": 2024,
+    "nombre": "Lola López Mondéjar",
+    "obra": "Sin relato"
+   },
+   {
+    "anio": 2023,
+    "nombre": "Nadal Suau",
+    "obra": "Curar la piel"
+   },
+   {
+    "anio": 2022,
+    "nombre": "Josep M. Fradera",
+    "obra": "Antes del antiimperialismo"
+   },
+   {
+    "anio": 2021,
+    "nombre": "Enrique Díaz Álvarez",
+    "obra": "La palabra que aparece"
    }
   ],
   "ediciones": [
@@ -1384,31 +1447,31 @@
     "unidad_extension": null,
     "formatos": null,
     "presentacion": "online",
-    "seudonimo": null,
+    "seudonimo": "opcional",
     "publicacion_previa": null,
     "simultaneidad": null,
-    "politica_ia": null,
+    "politica_ia": "las bases consultadas no la mencionan",
     "inscripcion_coste": null,
     "dotacion": 10000,
     "moneda": "EUR",
-    "naturaleza_importe": null,
-    "condiciones_pago": null,
-    "compromisos_editoriales": null,
-    "derechos_cedidos": "explotación exclusiva de la obra ganadora",
-    "duracion_cesion": null,
+    "naturaleza_importe": "anticipo sobre derechos de autor",
+    "condiciones_pago": "10.000 EUR a la firma del contrato; regalías 10% hasta 10.000 ejemplares y 12% en adelante; bolsillo 6%; digital 25% de ingresos netos del editor",
+    "compromisos_editoriales": "publicación por Anagrama con contrato de 10 años",
+    "derechos_cedidos": "explotación exclusiva en cualquier forma y modalidad; traducción en todos los idiomas (80% de lo percibido para el autor); bolsillo y digital",
+    "duracion_cesion": "10 años (duración del contrato)",
     "exclusividad": "exclusiva",
-    "territorio": null,
+    "territorio": "mundial",
     "adaptaciones": null,
-    "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://www.recursosculturales.com/premio-anagrama-de-ensayo/",
+    "obligaciones": "preferencia de la editorial sobre obras no premiadas durante 30 días hábiles tras el fallo",
+    "bases_url": "https://www.anagrama-ed.es/premios/anagrama-de-ensayo/bases",
+    "fuente_url": "https://www.anagrama-ed.es/premios/anagrama-de-ensayo/bases",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.excelsior.com.mx/cultura/xavier-nueno-premio-anagrama-ensayo-revuelta-copistas",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://www.anagrama-ed.es/premios/anagrama-de-ensayo/bases",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Datos vistos en resultados de búsqueda; las bases oficiales no se pudieron abrir. No se encontraron bases 2027."
+  "observaciones": "Bases abiertas en anagrama-ed.es: indican plazo cerrado y convocatoria 2027 por anunciar; las condiciones se asignan a la edición 2026. Apertura y cierre 2026 (19-1 y 30-3) proceden de fuente secundaria: las bases no muestran fechas. La cláusula 7 (envío por correo) contradice la 1 (solo formulario web). Las bases no usan la palabra \"inédita\"."
  },
  {
   "id": "es-premio-espasa",
@@ -1457,44 +1520,44 @@
     "apertura": null,
     "cierre": "2026-06-26",
     "fallo": null,
-    "nacionalidades": null,
+    "nacionalidades": "cualquiera",
     "residencia": null,
-    "edad_min": null,
+    "edad_min": 18,
     "edad_max": null,
     "trayectoria": null,
     "principiantes": null,
-    "inedita_o_publicada": null,
+    "inedita_o_publicada": "inédita, no accesible al público en ningún medio",
     "traducciones": null,
-    "extension_min": null,
+    "extension_min": 150,
     "extension_max": null,
-    "unidad_extension": null,
-    "formatos": null,
-    "presentacion": null,
-    "seudonimo": null,
-    "publicacion_previa": null,
-    "simultaneidad": null,
-    "politica_ia": null,
+    "unidad_extension": "páginas",
+    "formatos": "Word o PDF; Times New Roman o Arial 12, doble interlineado",
+    "presentacion": "online",
+    "seudonimo": "opcional; con seudónimo, los datos personales van además por correo postal en sobre cerrado",
+    "publicacion_previa": "no se admite",
+    "simultaneidad": "no se admite obra presentada a otro premio pendiente de resolución",
+    "politica_ia": "exige declaración firmada de que la creación de la obra no es resultado de sistemas, herramientas o técnicas de inteligencia artificial",
     "inscripcion_coste": null,
     "dotacion": 30000,
     "moneda": "EUR",
-    "naturaleza_importe": null,
+    "naturaleza_importe": "premio indivisible; no puede declararse desierto",
     "condiciones_pago": null,
-    "compromisos_editoriales": null,
-    "derechos_cedidos": null,
-    "duracion_cesion": null,
-    "exclusividad": null,
-    "territorio": null,
-    "adaptaciones": null,
-    "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://www.escritores.org/recursos-para-escritores/41634-xliii-premio-espasa-2026",
+    "compromisos_editoriales": "primera edición en rústica o tapa dura de 1.000 a 100.000 ejemplares (Espasa «podrá» efectuarla); contrato de edición obligatorio",
+    "derechos_cedidos": "reproducción, distribución, comunicación pública y transformación (traducción y adaptación audiovisual) a Editorial Planeta",
+    "duracion_cesion": "15 años desde la firma del contrato",
+    "exclusividad": "exclusiva",
+    "territorio": "todo el mundo, todas las lenguas",
+    "adaptaciones": "incluye adaptación audiovisual",
+    "obligaciones": "participar en la promoción; opción preferente de la editorial sobre obras no premiadas (90 días hábiles)",
+    "bases_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/18_1_2026BASESPREMIOESPASA.pdf",
+    "fuente_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/18_1_2026BASESPREMIOESPASA.pdf",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.escritores.org/recursos-para-escritores/41634-xliii-premio-espasa-2026",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/18_1_2026BASESPREMIOESPASA.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Vigente con el nombre «Premio Espasa». No se encontraron bases 2027."
+  "observaciones": "Bases XLIII (2026) abiertas en el PDF enlazado desde planetadelibros.com; envío por correo o formulario en premioespasa.com. No se encontraron bases 2027."
  },
  {
   "id": "es-premio-ensayo-caballero-bonald",
@@ -1517,14 +1580,20 @@
   "reconocimiento": null,
   "periodicidad": "anual",
   "fecha_creacion": null,
-  "estado": "no verificado",
-  "web_oficial": "http://www.fcbonald.com",
-  "ganadores": [],
+  "estado": "suspendido",
+  "web_oficial": "https://www.fcbonald.com",
+  "ganadores": [
+   {
+    "anio": 2017,
+    "nombre": "Mercedes Monmany",
+    "obra": "Ya sabes que volveré"
+   }
+  ],
   "ediciones": [],
-  "fuente_verificacion": "https://www.escritores.org/component/content/article/50-recursos-para-escritores/concursos-literarios/23272-premio-internacional-de-ensayo-qcaballero-bonaldq-2017-espana",
-  "nivel": "no verificado",
+  "fuente_verificacion": "https://www.fcbonald.com/fileadmin/documentos/Transparencia/Planes_de_Actuacion/PLAN_ACTUACION_2025_revisado_ii.pdf",
+  "nivel": "página oficial",
   "actualizado": "2026-12-30",
-  "observaciones": "Solo aparecieron ediciones antiguas (2014-2018: 20.000 EUR a ensayo publicado el año anterior). No se pudo confirmar que siga convocándose."
+  "observaciones": "El Plan de Actuación 2025 de la Fundación declara la actividad en suspenso porque Banco Santander no renovó el convenio de patrocinio, y que se buscaban otros. La Memoria de Actividades 2018 de la Fundación recoge la entrega del premio 2017 a Mercedes Monmany (año del premio, no de entrega). No se abrieron bases. Las cifras de 2014-2018 (20.000 EUR) proceden de fuentes secundarias."
  },
  {
   "id": "es-premio-sm-barco-de-vapor",
@@ -1675,7 +1744,8 @@
   "region": "España",
   "generos": [
    "infantil y juvenil",
-   "novela"
+   "novela",
+   "cuento"
   ],
   "alcance": "internacional",
   "idiomas": [
@@ -1688,7 +1758,7 @@
   "reconocimiento": "anticipo de derechos, publicación",
   "periodicidad": "anual",
   "fecha_creacion": null,
-  "estado": "activo sin convocatoria publicada",
+  "estado": "convocatoria cerrada",
   "web_oficial": "https://sierraifabra.com/?page_id=596&lang=es",
   "ganadores": [],
   "ediciones": [
@@ -1729,12 +1799,50 @@
     "bases_url": null,
     "fuente_url": "https://www.escritores.org/recursos-para-escritores/39245-xx-premio-jordi-sierra-i-fabra-de-literatura-para-jovenes-2025-espana",
     "consultado": "2026-12-30"
+   },
+   {
+    "edicion": "XXII (2027)",
+    "apertura": null,
+    "cierre": "2026-09-05",
+    "fallo": null,
+    "nacionalidades": "cualquiera",
+    "residencia": null,
+    "edad_min": null,
+    "edad_max": 19,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "inédita y no premiada antes",
+    "traducciones": null,
+    "extension_min": 50,
+    "extension_max": 180,
+    "unidad_extension": "páginas",
+    "formatos": "DIN A4, cuerpo 12 o superior, una cara, 30 a 35 líneas por página",
+    "presentacion": "online",
+    "seudonimo": "obligatorio",
+    "publicacion_previa": "no admitida (retirar de internet)",
+    "simultaneidad": "no puede estar presentada a un premio que falle en las mismas fechas",
+    "politica_ia": "las bases consultadas no la mencionan",
+    "inscripcion_coste": null,
+    "dotacion": 1500,
+    "moneda": "EUR",
+    "naturaleza_importe": "anticipo a cuenta de derechos de autor",
+    "condiciones_pago": "regalías: 10% en papel; 25% de ingresos netos en digital y 50% de cesiones a terceros, a repartir entre titulares",
+    "compromisos_editoriales": "edición por SM y comercialización en España",
+    "derechos_cedidos": "explotación exclusiva en todas las modalidades a SM, incluidas adaptación y traducción",
+    "duracion_cesion": "plazo máximo legal",
+    "exclusividad": "exclusiva",
+    "territorio": "mundial",
+    "adaptaciones": "incluidas en la cesión (teatro, audiovisual) y adaptación lingüística por país",
+    "obligaciones": "no retirar la obra; opción preferente de SM durante 3 meses sobre obras no ganadoras; menores de 14 requieren autorización paterna",
+    "bases_url": "https://sierraifabra.com/?page_id=596&lang=es",
+    "fuente_url": "https://sierraifabra.com/?page_id=596&lang=es",
+    "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.escritores.org/recursos-para-escritores/39245-xx-premio-jordi-sierra-i-fabra-de-literatura-para-jovenes-2025-espana",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://sierraifabra.com/?page_id=596&lang=es",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Para menores de 18 años. La búsqueda indica que la XXI edición (cierre 5-9-2025) mantiene las condiciones y 1.500 EUR; su PDF en injuve.es no se pudo abrir (error de certificado). No se vio la edición 2027."
+  "observaciones": "Bases de la XXII edición (marzo de 2026) abiertas en sierraifabra.com: menores de 20 años; admite novela o conjunto de relatos. Fallo previsto en febrero de 2027 (sin día). La ficha XX (2025) se conserva tal como estaba, con datos de fuente secundaria no revisados."
  },
  {
   "id": "es-concurso-relatos-personas-mayores-rne-la-caixa",
@@ -1874,7 +1982,7 @@
   "fuente_verificacion": "https://www.escritores.org/recursos-para-escritores/42373-premio-de-textos-de-teatro-carro-de-baco-2027",
   "nivel": "fuente secundaria",
   "actualizado": "2026-12-30",
-  "observaciones": "Certamen modesto de teatro breve. La ficha no menciona IA."
+  "observaciones": "Certamen modesto de teatro breve. La ficha no menciona IA. No se localizó web oficial de la entidad en búsqueda; carrodebaco.com (dirección supuesta) respondió 403 a la lectura automática. Sin confirmar en bases oficiales."
  },
  {
   "id": "es-premio-minotauro",
@@ -1916,45 +2024,45 @@
     "edicion": "2026 (20.ª)",
     "apertura": "2025-02-27",
     "cierre": "2025-05-16",
-    "fallo": null,
-    "nacionalidades": null,
+    "fallo": "primer trimestre de 2026",
+    "nacionalidades": "cualquiera",
     "residencia": null,
-    "edad_min": null,
+    "edad_min": 18,
     "edad_max": null,
     "trayectoria": null,
     "principiantes": null,
-    "inedita_o_publicada": "inédita",
+    "inedita_o_publicada": "inédita; autoconclusiva; escrita en español",
     "traducciones": null,
-    "extension_min": null,
-    "extension_max": null,
-    "unidad_extension": null,
-    "formatos": null,
-    "presentacion": null,
+    "extension_min": 250,
+    "extension_max": 450,
+    "unidad_extension": "páginas A4 (90.000 a 140.000 palabras)",
+    "formatos": "Word o PDF; Times New Roman o Arial 12; interlineado doble",
+    "presentacion": "online (correo electrónico); plica postal si se usa seudónimo",
     "seudonimo": null,
     "publicacion_previa": null,
-    "simultaneidad": null,
-    "politica_ia": null,
+    "simultaneidad": "no permitida",
+    "politica_ia": "no se admiten obras creadas con herramientas de inteligencia artificial",
     "inscripcion_coste": null,
-    "dotacion": null,
-    "moneda": null,
-    "naturaleza_importe": null,
+    "dotacion": 6000,
+    "moneda": "EUR",
+    "naturaleza_importe": "premio en metálico; además regalías según contrato",
     "condiciones_pago": null,
-    "compromisos_editoriales": null,
-    "derechos_cedidos": null,
-    "duracion_cesion": null,
-    "exclusividad": null,
-    "territorio": null,
-    "adaptaciones": null,
-    "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://www.recursosculturales.com/premio-minotauro-ciencia-ficcion/",
+    "compromisos_editoriales": "publicación en el sello Minotauro en el plazo de un año desde el fallo; tirada mínima de 1.000 ejemplares",
+    "derechos_cedidos": "edición en todos los formatos y lenguas, con traducción y adaptación audiovisual",
+    "duracion_cesion": "15 años",
+    "exclusividad": "exclusiva",
+    "territorio": "todo el mundo",
+    "adaptaciones": "incluidas las audiovisuales",
+    "obligaciones": "colaborar en la promoción; opción preferente de Minotauro sobre obras no premiadas (90 días tras el fallo)",
+    "bases_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/6_1_BasesPremioMinotauro2026.pdf",
+    "fuente_url": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/6_1_BasesPremioMinotauro2026.pdf",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.planetadelibros.com/blog/noticias/articulo-africa-vazquez-ganadora-premio-minotauro-2026",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://proassetspdlcom.cdnstatics2.com/usuaris/premios/arxius/1/6_1_BasesPremioMinotauro2026.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Ciencia ficción, fantasía y terror. No se encontraron bases ni convocatoria 2027."
+  "observaciones": "Ciencia ficción, fantasía y terror. Bases de la 20.ª edición (2026) enlazadas desde la página de Planeta y abiertas el 2026-12-30. No se encontró convocatoria 2027."
  },
  {
   "id": "es-premio-upc-ciencia-ficcion",
@@ -2037,7 +2145,7 @@
   "otros_nombres": [
    "Premio Ignotus"
   ],
-  "entidad": "AEFCFT (asociación española de fantasía, ciencia ficción y terror)",
+  "entidad": "Pórtico: Asociación Española de Fantasía, Ciencia Ficción y Terror",
   "pais": "España",
   "region": "España",
   "generos": [
@@ -2058,19 +2166,78 @@
   "periodicidad": "anual",
   "fecha_creacion": 1991,
   "estado": "activo sin convocatoria publicada",
-  "web_oficial": null,
+  "web_oficial": "https://www.asociacionportico.com/premios-ignotus/",
   "ganadores": [
    {
     "anio": 2015,
     "nombre": "Félix J. Palma",
     "obra": "El mapa del caos"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Laura S. Maquilón",
+    "obra": "Fuga en luz mayor"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Ana Saiz",
+    "obra": "Fantasmagoria para principiantes"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Amparo Montejano",
+    "obra": "El monstruo de las galletas"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Mariano Villarreal",
+    "obra": "Historia de la ciencia ficción española I"
    }
   ],
-  "ediciones": [],
-  "fuente_verificacion": "https://sf-encyclopedia.com/entry/ignotus_awards",
-  "nivel": "fuente secundaria",
+  "ediciones": [
+   {
+    "edicion": "2026",
+    "apertura": null,
+    "cierre": null,
+    "fallo": "2026-10-18",
+    "nacionalidades": null,
+    "residencia": null,
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "publicada por primera vez en España en 2025 (las extranjeras, según primera edición o traducción en España)",
+    "traducciones": null,
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": null,
+    "presentacion": null,
+    "seudonimo": null,
+    "publicacion_previa": null,
+    "simultaneidad": null,
+    "politica_ia": "el reglamento consultado no la menciona",
+    "inscripcion_coste": null,
+    "dotacion": null,
+    "moneda": null,
+    "naturaleza_importe": "trofeo o diploma, sin dotación indicada",
+    "condiciones_pago": null,
+    "compromisos_editoriales": null,
+    "derechos_cedidos": null,
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": null,
+    "bases_url": "https://www.asociacionportico.com/wp-content/uploads/2025/04/Reglamento_Ignotus_vigente_a_partir_de_2025.pdf",
+    "fuente_url": "https://www.asociacionportico.com/ganadores-de-los-premios-ignotus-y-matilde-horne-2026/",
+    "consultado": "2026-12-30"
+   }
+  ],
+  "fuente_verificacion": "https://www.asociacionportico.com/wp-content/uploads/2025/04/Reglamento_Ignotus_vigente_a_partir_de_2025.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Premio por votación de aficionados. No se pudieron ver ganadores ni reglamento 2026."
+  "observaciones": "Reglamento vigente desde 2025 y ganadores 2026 abiertos en asociacionportico.com. Premio por votación en dos fases; no hay postulación de autor o editorial. Se listan cuatro categorías de ganadores 2026 (hay más). El ganador 2015 procede de fuente secundaria y no se revisó."
  },
  {
   "id": "es-premio-novela-corta-pedro-carbonell",
@@ -2308,7 +2475,7 @@
   "fuente_verificacion": "https://en.wikipedia.org/wiki/RBA_Prize_for_Crime_Writing",
   "nivel": "no verificado",
   "actualizado": "2026-12-30",
-  "observaciones": "No se encontró convocatoria 2027; la única referencia habla del premio en pasado, sin confirmar que esté discontinuado."
+  "observaciones": "No se encontró convocatoria 2027; la única referencia habla del premio en pasado, sin confirmar que esté discontinuado. La portada de rbalibros.com, abierta el 2026-12-30, no menciona ningún premio."
  },
  {
   "id": "es-premio-cervantes",
@@ -2544,7 +2711,7 @@
   "fuente_verificacion": "https://thebookerprizes.com/enter-the-international-booker-prize",
   "nivel": "fuente secundaria",
   "actualizado": "2026-12-30",
-  "observaciones": "El sitio oficial rechaza la lectura automática (403): datos de resultados de búsqueda. Lista larga 16-3-2027, corta 15-4-2027, fallo en mayo de 2027. No se verificó la dotación 2027."
+  "observaciones": "El sitio oficial rechaza la lectura automática (403): datos de resultados de búsqueda. Lista larga 16-3-2027, corta 15-4-2027, fallo en mayo de 2027. No se verificó la dotación 2027. En la segunda revisión (2026-12-30) no se volvió a intentar el sitio, que rechaza la lectura automática, ni se halló otra fuente oficial: queda como fuente secundaria."
  },
  {
   "id": "int-booker-prize",
@@ -2619,7 +2786,7 @@
   "fuente_verificacion": "https://www.thebookseller.com/news/m-john-harrison-takes-home-the-booker-prize-2026-in-historic-win",
   "nivel": "fuente secundaria",
   "actualizado": "2026-12-30",
-  "observaciones": "Sitio oficial con 403 a lectura automática. Las fuentes discrepan sobre el fin de la ventana 2027 (31-7-2027 según el resumen de las reglas; 30-9 sería el patrón anterior)."
+  "observaciones": "Sin confirmar: thebookerprizes.com devolvió 403 a la lectura automática y no se insistió. Un resumen de buscador sobre las reglas 2027 en ese sitio (no abiertas) coincide con la ventana hasta el 31-7-2027."
  },
  {
   "id": "int-pulitzer",
@@ -2659,7 +2826,7 @@
   "fuente_verificacion": "https://publishingperspectives.com/2026/05/winners-of-the-2026-pulitzer-prizes-announced/",
   "nivel": "fuente secundaria",
   "actualizado": "2026-12-30",
-  "observaciones": "pulitzer.org rechazó la lectura automática (403): no se verificaron plazo, tasa ni dotación 2027. Una fuente daba como ganadora de ficción a Talene Monahon (Meet the Cartozians), contradiciendo al resto."
+  "observaciones": "pulitzer.org rechazó la lectura automática (403) en una consulta previa y news.columbia.edu/pulitzer-prize también (403): no se verificaron plazo, tasa ni dotación 2027 (solo vistos en resultados de búsqueda, no se registran). Una fuente daba como ganadora de ficción a Talene Monahon (Meet the Cartozians), contradiciendo al resto."
  },
  {
   "id": "int-prix-goncourt",
@@ -2678,7 +2845,7 @@
   "modalidad": [
    "obra publicada"
   ],
-  "quien_postula": "institución o jurado",
+  "quien_postula": "editorial",
   "reconocimiento": "dinero simbólico, honorífico",
   "periodicidad": "anual",
   "fecha_creacion": null,
@@ -2696,11 +2863,50 @@
     "obra": "La Maison vide"
    }
   ],
-  "ediciones": [],
-  "fuente_verificacion": "https://fr.euronews.com/2026/11/03/prix-goncourt-2026-philippe-jaenada-recompense-pour-son-roman-linconnue-du-quai-de-javel",
-  "nivel": "fuente secundaria",
+  "ediciones": [
+   {
+    "edicion": "2026 (124.ª)",
+    "apertura": null,
+    "cierre": "2026-09-02",
+    "fallo": "2026-11-03",
+    "nacionalidades": null,
+    "residencia": null,
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "publicada por editorial francófona con distribución en librerías; en librerías la primera semana de septiembre; en francés",
+    "traducciones": "no admitidas",
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": null,
+    "presentacion": "el editor envía el libro a cada miembro del jurado antes del 2 de septiembre",
+    "seudonimo": null,
+    "publicacion_previa": "no se admite la autoedición",
+    "simultaneidad": null,
+    "politica_ia": null,
+    "inscripcion_coste": null,
+    "dotacion": 10,
+    "moneda": "EUR",
+    "naturaleza_importe": "cheque simbólico",
+    "condiciones_pago": null,
+    "compromisos_editoriales": null,
+    "derechos_cedidos": null,
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": null,
+    "bases_url": null,
+    "fuente_url": "https://www.academiegoncourt.com/presentation-prix-goncourt",
+    "consultado": "2026-12-30"
+   }
+  ],
+  "fuente_verificacion": "https://www.academiegoncourt.com/presentation-prix-goncourt",
+  "nivel": "página oficial",
   "actualizado": "2026-12-30",
-  "observaciones": "La web oficial abierta confirma que premia obras en francés y su origen testamentario, sin reglamento. La cifra simbólica de 10 EUR aparece en una sola fuente."
+  "observaciones": "Condiciones de la edición 2026 y cifra de 10 EUR confirmadas en la presentación del premio en la web de la Académie (no es un reglamento formal; los estatutos abiertos no tratan el premio). Ganador 2026 y fecha del fallo en https://www.academiegoncourt.com/prix-goncourt-2026. El ganador de 2025 no se revisó en fuente oficial."
  },
  {
   "id": "us-national-book-award-traduccion",
@@ -2786,7 +2992,8 @@
   ],
   "alcance": "nacional",
   "idiomas": [
-   "español"
+   "lenguas oficiales de España",
+   "lenguas reconocidas en estatutos de autonomía"
   ],
   "modalidad": [
    "obra publicada",
@@ -2805,11 +3012,50 @@
     "obra": "Lugares (Georges Perec)"
    }
   ],
-  "ediciones": [],
-  "fuente_verificacion": "https://www.diaridetarragona.com/cultura/273191/escritor-reus-pablo-martin-sanchez-gana-premio-nacional-mejor-traduccion-2026.html",
-  "nivel": "fuente secundaria",
+  "ediciones": [
+   {
+    "edicion": "2026",
+    "apertura": null,
+    "cierre": "2026-04-27",
+    "fallo": "2026-10-15",
+    "nacionalidades": "traductores españoles",
+    "residencia": null,
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "primera edición publicada en España entre 2025-01-01 y 2025-12-31",
+    "traducciones": "es el objeto del premio, desde cualquier lengua",
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": null,
+    "presentacion": null,
+    "seudonimo": null,
+    "publicacion_previa": null,
+    "simultaneidad": null,
+    "politica_ia": "no pueden premiarse obras creadas por inteligencia artificial generativa",
+    "inscripcion_coste": null,
+    "dotacion": 30000,
+    "moneda": "EUR",
+    "naturaleza_importe": "importe indivisible",
+    "condiciones_pago": null,
+    "compromisos_editoriales": null,
+    "derechos_cedidos": "ninguno: la concesión no implica cesión ni limitación de derechos",
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": null,
+    "bases_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5391",
+    "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5391",
+    "consultado": "2026-12-30"
+   }
+  ],
+  "fuente_verificacion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5391",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Galardón español a traducciones publicadas; la convocatoria BOE no se abrió."
+  "observaciones": "Abiertos en boe.es la convocatoria (Orden CLT/184/2026), la designación del jurado (CLT/245/2026, plazo de candidaturas) y la concesión (CLT/1335/2026, 23-11-2026, publicada el 5-12-2026). Las candidaturas las presenta el jurado. El 15-10-2026 es la fecha del anuncio en cultura.gob.es."
  },
  {
   "id": "es-premio-nacional-obra-traductor",
@@ -2835,7 +3081,7 @@
   "periodicidad": "anual",
   "fecha_creacion": null,
   "estado": "convocatoria cerrada",
-  "web_oficial": null,
+  "web_oficial": "https://www.cultura.gob.es/actualidad/2026/10/261015-pn-traduccion.html",
   "ganadores": [
    {
     "anio": 2026,
@@ -2848,8 +3094,8 @@
     "edicion": "2026",
     "apertura": null,
     "cierre": "2026-09-01",
-    "fallo": null,
-    "nacionalidades": null,
+    "fallo": "2026-10-15",
+    "nacionalidades": "traductor o traductora literario español",
     "residencia": null,
     "edad_min": null,
     "edad_max": null,
@@ -2861,7 +3107,7 @@
     "extension_max": null,
     "unidad_extension": null,
     "formatos": null,
-    "presentacion": null,
+    "presentacion": "mixta",
     "seudonimo": null,
     "publicacion_previa": null,
     "simultaneidad": null,
@@ -2869,24 +3115,24 @@
     "inscripcion_coste": null,
     "dotacion": 30000,
     "moneda": "EUR",
-    "naturaleza_importe": null,
+    "naturaleza_importe": "premio indivisible; no puede declararse desierto",
     "condiciones_pago": null,
     "compromisos_editoriales": null,
-    "derechos_cedidos": null,
+    "derechos_cedidos": "ninguno: la concesión no implica cesión de derechos",
     "duracion_cesion": null,
     "exclusividad": null,
     "territorio": null,
     "adaptaciones": null,
     "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://vivirediciones.es/premios-nacionales-traduccion-2026-olivia-miguel-pablo-martin/",
+    "bases_url": "https://www.boe.es/boe/dias/2026/03/07/pdfs/BOE-A-2026-5392.pdf",
+    "fuente_url": "https://www.boe.es/boe/dias/2026/03/07/pdfs/BOE-A-2026-5392.pdf",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://vivirediciones.es/premios-nacionales-traduccion-2026-olivia-miguel-pablo-martin/",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://www.boe.es/boe/dias/2026/03/07/pdfs/BOE-A-2026-5392.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Convocado por Orden CLT/185/2026 (visto en búsqueda). Candidaturas propuestas al jurado."
+  "observaciones": "Convocatoria: Orden CLT/185/2026. Candidaturas propuestas por miembros del jurado o entidades vinculadas a la traducción; el plazo (1-9-2026) lo fija la Orden CLT/246/2026 (BOE-A-2026-6757). Fallo anunciado por cultura.gob.es el 15-10-2026; concesión por Orden CLT/1251/2026, de 10 de noviembre (BOE-A-2026-24421)."
  },
  {
   "id": "int-hans-christian-andersen",
@@ -3099,7 +3345,7 @@
    "obra publicada"
   ],
   "quien_postula": "autor",
-  "reconocimiento": null,
+  "reconocimiento": "dinero, honorífico",
   "periodicidad": "anual",
   "fecha_creacion": null,
   "estado": "activo sin convocatoria publicada",
@@ -3108,7 +3354,7 @@
   "ediciones": [
    {
     "edicion": "2026 (14.ª)",
-    "apertura": null,
+    "apertura": "2026-01-21",
     "cierre": "2026-02-20",
     "fallo": null,
     "nacionalidades": null,
@@ -3117,38 +3363,38 @@
     "edad_max": null,
     "trayectoria": null,
     "principiantes": null,
-    "inedita_o_publicada": null,
-    "traducciones": null,
+    "inedita_o_publicada": "publicada por primera vez en español o portugués entre 2025-02-18 y 2026-02-19",
+    "traducciones": "no válidas",
     "extension_min": null,
-    "extension_max": null,
-    "unidad_extension": null,
+    "extension_max": 15000,
+    "unidad_extension": "palabras (textos y series de texto)",
     "formatos": null,
-    "presentacion": null,
+    "presentacion": "online",
     "seudonimo": null,
     "publicacion_previa": null,
     "simultaneidad": null,
-    "politica_ia": null,
+    "politica_ia": "Texto: no se admiten textos creados total o parcialmente con IA; Fotografía: no se admiten imágenes generadas con IA (sí edición asistida); Audio, Cobertura e Imagen: declarar el uso",
     "inscripcion_coste": null,
-    "dotacion": null,
-    "moneda": null,
-    "naturaleza_importe": null,
-    "condiciones_pago": null,
+    "dotacion": 35000000,
+    "moneda": "COP",
+    "naturaleza_importe": "por categoría, suma bruta",
+    "condiciones_pago": "descontados impuestos, por transferencia dentro de los 60 días siguientes a la premiación",
     "compromisos_editoriales": null,
-    "derechos_cedidos": null,
+    "derechos_cedidos": "autorización para publicar y divulgar los trabajos; no implica cesión de derechos patrimoniales",
     "duracion_cesion": null,
     "exclusividad": null,
     "territorio": null,
     "adaptaciones": null,
-    "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://diariolibre.com/revista/cultura/2026/01/21/premio-gabo-2026-postula-tus-trabajos-en-periodismo/3411289",
+    "obligaciones": "el ganador participa en la ceremonia y en el Festival Gabo; máximo dos postulaciones por usuario",
+    "bases_url": "https://premioggm.org/wp-content/uploads/2026/01/Bases-del-Premio-Gabo-2026-2.pdf",
+    "fuente_url": "https://premioggm.org/wp-content/uploads/2026/01/Bases-del-Premio-Gabo-2026-2.pdf",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://diariolibre.com/revista/cultura/2026/01/21/premio-gabo-2026-postula-tus-trabajos-en-periodismo/3411289",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://premioggm.org/wp-content/uploads/2026/01/Bases-del-Premio-Gabo-2026-2.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Categorías Texto, Imagen, Audio, Fotografía y Cobertura; además un reconocimiento sin convocatoria. No se abrieron las bases ni se vio la convocatoria 2027."
+  "observaciones": "Cinco categorías en concurso: Texto, Fotografía, Audio, Imagen y Cobertura; además un Reconocimiento a la Excelencia sin convocatoria. Bases 2026 abiertas el 2026-12-30. No se vio convocatoria 2027."
  },
  {
   "id": "int-premios-rey-de-espana-periodismo",
@@ -3317,7 +3563,7 @@
   "fuente_verificacion": "https://ijnet.org/es/opportunity/nueva-edicion-de-los-premios-ortega-y-gasset-mundial",
   "nivel": "fuente secundaria",
   "actualizado": "2026-12-30",
-  "observaciones": "Trabajos publicados el año anterior, sin coste según la fuente. No se encontraron bases 2027."
+  "observaciones": "Sin confirmar: elpais.com y prisa.com no son accesibles para la herramienta de búsqueda y no se intentó por otra vía; no se halló otra fuente oficial. No se vieron bases 2026 ni 2027."
  },
  {
   "id": "es-premio-lope-de-vega-teatro",
@@ -3341,7 +3587,7 @@
   "periodicidad": "anual",
   "fecha_creacion": null,
   "estado": "convocatoria cerrada",
-  "web_oficial": "https://diario.madrid.es",
+  "web_oficial": "https://sede.madrid.es",
   "ganadores": [
    {
     "anio": 2026,
@@ -3387,12 +3633,50 @@
     "bases_url": null,
     "fuente_url": "https://www.escritores.org/recursos-para-escritores/40504-premio-de-teatro-lope-de-vega-2025",
     "consultado": "2026-12-30"
+   },
+   {
+    "edicion": "2026",
+    "apertura": null,
+    "cierre": null,
+    "fallo": null,
+    "nacionalidades": null,
+    "residencia": null,
+    "edad_min": 18,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "original e inédita",
+    "traducciones": null,
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": null,
+    "presentacion": null,
+    "seudonimo": null,
+    "publicacion_previa": null,
+    "simultaneidad": null,
+    "politica_ia": null,
+    "inscripcion_coste": null,
+    "dotacion": 12000,
+    "moneda": "EUR",
+    "naturaleza_importe": "importe total de la convocatoria, sujeto a retención de IRPF",
+    "condiciones_pago": null,
+    "compromisos_editoriales": null,
+    "derechos_cedidos": null,
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": null,
+    "bases_url": null,
+    "fuente_url": "https://bocm.es/boletin/CM_Orden_BOCM/2026/05/18/BOCM-20260518-87.PDF",
+    "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://vivirediciones.es/?p=1147714",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://bocm.es/boletin/CM_Orden_BOCM/2026/05/18/BOCM-20260518-87.PDF",
+  "nivel": "página oficial",
   "actualizado": "2026-12-30",
-  "observaciones": "Obra en castellano. La convocatoria 2026 (BOCM 18-5-2026) no se pudo abrir."
+  "observaciones": "Abierto el extracto oficial de la convocatoria 2026 (BOCM 18-5-2026, BDNS 903799), no las bases íntegras: sede.madrid.es y diario.madrid.es respondieron 403. El extracto da un plazo de 10 días hábiles desde el 19-5-2026; en resultados de búsqueda aparecen fechas de cierre contradictorias (26-5, 1-6 y 23-6), por eso el cierre queda sin registrar. Obra en castellano, de tema libre. Ganador 2026 según fuente secundaria."
  },
  {
   "id": "es-premio-sgae-jardiel-poncela",
@@ -3416,52 +3700,58 @@
   "periodicidad": "anual",
   "fecha_creacion": null,
   "estado": "no verificado",
-  "web_oficial": "https://www.fundacionsgae.org",
-  "ganadores": [],
+  "web_oficial": "https://fundacionsgae.org",
+  "ganadores": [
+   {
+    "anio": 2025,
+    "nombre": "Ruth Rubio Fernández",
+    "obra": "Años sombra de verbena (Coplas solarpunk para alumbrar el mundo)"
+   }
+  ],
   "ediciones": [
    {
-    "edicion": "2025",
+    "edicion": "2025 (34.ª)",
     "apertura": "2025-02-10",
     "cierre": "2025-04-04",
-    "fallo": null,
-    "nacionalidades": null,
+    "fallo": "2025-10 (bases: antes del 31-12-2025)",
+    "nacionalidades": "cualquiera (solo socios de la SGAE)",
     "residencia": null,
     "edad_min": null,
     "edad_max": null,
     "trayectoria": null,
     "principiantes": null,
-    "inedita_o_publicada": null,
-    "traducciones": null,
+    "inedita_o_publicada": "inédita y no representada; idiomas oficiales de España o portugués",
+    "traducciones": "no se admiten como obra",
     "extension_min": null,
     "extension_max": null,
     "unidad_extension": null,
     "formatos": null,
-    "presentacion": null,
-    "seudonimo": null,
+    "presentacion": "online",
+    "seudonimo": true,
     "publicacion_previa": null,
-    "simultaneidad": null,
+    "simultaneidad": "no puede haber sido premiada en otro concurso antes ni durante la selección",
     "politica_ia": null,
     "inscripcion_coste": null,
     "dotacion": 8000,
     "moneda": "EUR",
-    "naturaleza_importe": null,
+    "naturaleza_importe": "impuestos incluidos; además lectura dramatizada",
     "condiciones_pago": null,
-    "compromisos_editoriales": null,
+    "compromisos_editoriales": "primera edición publicada por la Fundación SGAE y lectura dramatizada",
     "derechos_cedidos": null,
     "duracion_cesion": null,
     "exclusividad": null,
     "territorio": null,
     "adaptaciones": null,
-    "obligaciones": null,
-    "bases_url": null,
-    "fuente_url": "https://www.becas.com/fundacion-sgae/premio-sgae-de-teatro-jardiel-poncela",
+    "obligaciones": "firmar contrato de edición; mencionar el premio en representaciones y publicidad",
+    "bases_url": "https://fundacion-sgae.s3.us-east-1.amazonaws.com/2025/Artes+Esc%C3%A9nicas/Premio+SGAE+de+Autor%C3%ADa+Dram%C3%A1tica/Jardiel+Poncela/Bases+Premio+Jardiel+Poncela__cas__2025.pdf",
+    "fuente_url": "https://fundacion-sgae.s3.us-east-1.amazonaws.com/2025/Artes+Esc%C3%A9nicas/Premio+SGAE+de+Autor%C3%ADa+Dram%C3%A1tica/Jardiel+Poncela/Bases+Premio+Jardiel+Poncela__cas__2025.pdf",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.becas.com/fundacion-sgae/premio-sgae-de-teatro-jardiel-poncela",
-  "nivel": "no verificado",
+  "fuente_verificacion": "https://fundacion-sgae.s3.us-east-1.amazonaws.com/2025/Artes+Esc%C3%A9nicas/Premio+SGAE+de+Autor%C3%ADa+Dram%C3%A1tica/Jardiel+Poncela/Bases+Premio+Jardiel+Poncela__cas__2025.pdf",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Solo resumen de búsqueda sobre 2025; no se vio convocatoria 2026 ni 2027."
+  "observaciones": "Bases 2025 (34.ª) abiertas el 2026-12-30, enlazadas desde https://fundacionsgae.org/actividad/34o-premio-sgae-de-teatro-jardiel-poncela-2025/. Excluidos la Junta Directiva de SGAE, el Patronato y los premiados en las tres ediciones anteriores; admite coautoría. Se buscó la convocatoria 2026 en fundacionsgae.org y sgae.es sin encontrarla. «seudonimo» refleja que las bases piden un lema en lugar del título y texto sin nombre del autor."
  },
  {
   "id": "gq-guinea-escribe",
@@ -3516,9 +3806,30 @@
   "reconocimiento": "dinero, publicación",
   "periodicidad": "anual",
   "fecha_creacion": 1985,
-  "estado": "activo sin convocatoria publicada",
+  "estado": "convocatoria cerrada",
   "web_oficial": "https://ccebata.aecid.es",
-  "ganadores": [],
+  "ganadores": [
+   {
+    "anio": 2026,
+    "nombre": "Felipe Ndong Owono Bilogo",
+    "obra": "La casa que nunca existió"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Felipe Ndong Owono Bilogo",
+    "obra": "Voces en el silencio"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Alfonso Ndong Otunga Ñengono",
+    "obra": "Día 13"
+   },
+   {
+    "anio": 2026,
+    "nombre": "Nila Cristina Ondo Matogo",
+    "obra": "Akúm Nvong (riqueza familiar)"
+   }
+  ],
   "ediciones": [
    {
     "edicion": "2021",
@@ -3557,12 +3868,50 @@
     "bases_url": null,
     "fuente_url": "https://www.escritores.org/recursos-para-escritores/33605-certamen-literario-12-de-octubre-dia-de-la-hispanidad-2021-guinea-ecuatorial",
     "consultado": "2026-12-30"
+   },
+   {
+    "edicion": "2026",
+    "apertura": "2026-06-16",
+    "cierre": "2026-09-06",
+    "fallo": "2026-11-23",
+    "nacionalidades": "españoles y extranjeros",
+    "residencia": "Guinea Ecuatorial, Nigeria, Camerún, Santo Tomé y Príncipe o Gabón",
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "inédita",
+    "traducciones": null,
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": "narrativa 20 a 50 páginas; teatro 20 a 75 páginas; poesía 100 a 200 versos",
+    "formatos": "Times New Roman 12, interlineado 1,5 (narrativa y teatro)",
+    "presentacion": "online",
+    "seudonimo": "obligatorio",
+    "publicacion_previa": null,
+    "simultaneidad": null,
+    "politica_ia": "el uso de inteligencia artificial conlleva la descalificación",
+    "inscripcion_coste": null,
+    "dotacion": 300000,
+    "moneda": "XAF",
+    "naturaleza_importe": "derechos de autor por la publicación impresa y digital",
+    "condiciones_pago": null,
+    "compromisos_editoriales": "publicación en la serie Certamen Literario 12 de octubre (tirada limitada gratuita y edición digital)",
+    "derechos_cedidos": "los autores conservan sus derechos de autor",
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": "posible invitación a la presentación en 2027",
+    "bases_url": "https://ccebata.aecid.es/w/convo12octubre26",
+    "fuente_url": "https://ccebata.aecid.es/w/convo12octubre26",
+    "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.escritores.org/recursos-para-escritores/33605-certamen-literario-12-de-octubre-dia-de-la-hispanidad-2021-guinea-ecuatorial",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://ccebata.aecid.es/w/convo12octubre26",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "El programa de Bata de 2026 (visto en búsqueda) señalaba cierre el 6 de septiembre; las bases 2026 no se pudieron leer."
+  "observaciones": "Bases 2026 en la web del CCE Bata y acta firmada de ganadores (23-11-2026). Incluye sección especial Raquel Ilombe para autoras. La ficha 2021 se conserva."
  },
  {
   "id": "us-ambroggio-prize",
@@ -3657,13 +4006,19 @@
   "periodicidad": "bienal",
   "fecha_creacion": null,
   "estado": "activo sin convocatoria publicada",
-  "web_oficial": "https://nationalpoetryseries.org",
-  "ganadores": [],
+  "web_oficial": "https://miamibookfair.com/program/premio-paz-de-poesia/",
+  "ganadores": [
+   {
+    "anio": 2026,
+    "nombre": "Karen Elizabeth Bishop",
+    "obra": "Si|If"
+   }
+  ],
   "ediciones": [
    {
     "edicion": "2026",
     "apertura": "2026-05-01",
-    "cierre": "2026-07-01",
+    "cierre": "2026-06-15",
     "fallo": null,
     "nacionalidades": null,
     "residencia": "ciudadanos o residentes de EE. UU. (10 años)",
@@ -3672,12 +4027,12 @@
     "trayectoria": null,
     "principiantes": null,
     "inedita_o_publicada": "inédita",
-    "traducciones": null,
+    "traducciones": "el manuscrito ganador, escrito en español, se presentó con traducción al inglés del propio autor",
     "extension_min": null,
     "extension_max": null,
     "unidad_extension": null,
     "formatos": null,
-    "presentacion": null,
+    "presentacion": "online",
     "seudonimo": null,
     "publicacion_previa": null,
     "simultaneidad": null,
@@ -3685,9 +4040,9 @@
     "inscripcion_coste": null,
     "dotacion": 2000,
     "moneda": "USD",
-    "naturaleza_importe": null,
+    "naturaleza_importe": "importe según fuente secundaria (pw.org); la página oficial 2026 no lo indica",
     "condiciones_pago": null,
-    "compromisos_editoriales": null,
+    "compromisos_editoriales": "publicación por Alliteration Publishing en 2027",
     "derechos_cedidos": null,
     "duracion_cesion": null,
     "exclusividad": null,
@@ -3695,14 +4050,14 @@
     "adaptaciones": null,
     "obligaciones": null,
     "bases_url": null,
-    "fuente_url": "https://www.pw.org/content/national_poetry_series_launches_spanishlanguage_book_prize",
+    "fuente_url": "https://miamibookfair.com/program/premio-paz-de-poesia/",
     "consultado": "2026-12-30"
    }
   ],
-  "fuente_verificacion": "https://www.pw.org/content/national_poetry_series_launches_spanishlanguage_book_prize",
-  "nivel": "fuente secundaria",
+  "fuente_verificacion": "https://miamibookfair.com/program/premio-paz-de-poesia/",
+  "nivel": "página oficial",
   "actualizado": "2026-12-30",
-  "observaciones": "Sitio oficial con 403 a lectura automática."
+  "observaciones": "Abierta la página de Miami Book Fair (coconvocante), que no publica las bases: requisitos de residencia, dotación y periodicidad bienal proceden de fuentes secundarias. La página oficial da recepción del 1-5 al 15-6 (antes figuraba cierre 1-7, de pw.org). nationalpoetryseries.org respondió 403."
  },
  {
   "id": "us-tomas-rivera-book-award",
@@ -3791,20 +4146,59 @@
   "reconocimiento": "honorífico",
   "periodicidad": "anual",
   "fecha_creacion": null,
-  "estado": "activo sin convocatoria publicada",
+  "estado": "convocatoria abierta",
   "web_oficial": "https://www.ala.org/alsc/awardsgrants/bookmedia/belpre",
   "ganadores": [],
-  "ediciones": [],
+  "ediciones": [
+   {
+    "edicion": "obras publicadas en 2026",
+    "apertura": null,
+    "cierre": "2026-12-31",
+    "fallo": null,
+    "nacionalidades": "ciudadanos o residentes de Estados Unidos o Puerto Rico, de herencia latina",
+    "residencia": "EE. UU. o Puerto Rico (o ciudadanía)",
+    "edad_min": null,
+    "edad_max": null,
+    "trayectoria": null,
+    "principiantes": null,
+    "inedita_o_publicada": "publicada en EE. UU. o Puerto Rico en el año anterior a la concesión",
+    "traducciones": null,
+    "extension_min": null,
+    "extension_max": null,
+    "unidad_extension": null,
+    "formatos": "ficción, no ficción o poesía; en español, inglés o bilingüe",
+    "presentacion": "formulario en línea y ejemplares por correo al presidente del comité y al consultor",
+    "seudonimo": null,
+    "publicacion_previa": "no se admiten reimpresiones, compilaciones ni libros publicados originalmente fuera de EE. UU. o Puerto Rico",
+    "simultaneidad": null,
+    "politica_ia": null,
+    "inscripcion_coste": "sin coste",
+    "dotacion": null,
+    "moneda": null,
+    "naturaleza_importe": "medalla (sin dotación indicada)",
+    "condiciones_pago": null,
+    "compromisos_editoriales": null,
+    "derechos_cedidos": null,
+    "duracion_cesion": null,
+    "exclusividad": null,
+    "territorio": null,
+    "adaptaciones": null,
+    "obligaciones": null,
+    "bases_url": "https://www.ala.org/sites/default/files/alsc/content/awardsgrants/bookmedia/belpremedal/Pura%20Belpre%20Manual2020.pdf",
+    "fuente_url": "https://www.ala.org/alsc/awardsgrants/bookmedia/belpre",
+    "consultado": "2026-12-30"
+   }
+  ],
   "fuente_verificacion": "https://www.ala.org/alsc/awardsgrants/bookmedia/belpre",
-  "nivel": "fuente secundaria",
+  "nivel": "bases oficiales",
   "actualizado": "2026-12-30",
-  "observaciones": "Obras publicadas en EE. UU. o Puerto Rico, de autores ciudadanos o residentes (según búsqueda). No se abrió la página oficial."
+  "observaciones": "Página oficial de ALSC con términos, criterios y envío, y manual del premio (2020), abiertos el 2026-12-30. Tres medallas: autor infantil, autor juvenil e ilustrador. El envío de obras publicadas en 2026 cierra el 31 de diciembre de 2026."
  },
  {
   "id": "us-international-latino-book-awards",
   "nombre": "International Latino Book Awards",
   "otros_nombres": [],
-  "entidad": "no verificada",
+  "entidad": "Empowering Latino Futures",
   "pais": "Estados Unidos",
   "region": "Estados Unidos",
   "generos": [
@@ -3823,13 +4217,13 @@
   "reconocimiento": "honorífico",
   "periodicidad": "anual",
   "fecha_creacion": null,
-  "estado": "no verificado",
-  "web_oficial": null,
+  "estado": "activo sin convocatoria publicada",
+  "web_oficial": "https://books.latinobookawards.org/",
   "ganadores": [],
   "ediciones": [],
-  "fuente_verificacion": "https://elcentralmedia.com/latino-book-awards/",
-  "nivel": "no verificado",
+  "fuente_verificacion": "https://books.latinobookawards.org/about/",
+  "nivel": "página oficial",
   "actualizado": "2026-12-30",
-  "observaciones": "No se encontró plazo ni tasa 2027; en 2024 hubo cuota de 90 USD según una fuente secundaria. La entidad organizadora no se verificó en esta sesión. Revisar tasas antes de inscribirse."
+  "observaciones": "Web de la entidad abierta: organizador e idiomas (inglés, español, portugués). No publica bases, plazo ni tasa 2027; latinobookawards.org falló en la conexión segura. La cuota de 90 USD (2024) es de fuente secundaria. Revisar tasas antes de inscribirse."
  }
 ]

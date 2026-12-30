@@ -74,7 +74,7 @@ La figura ordena los niveles como capas: cada una mira a un territorio más ampl
 
 En el **nivel local**, los Juegos Literarios Gabriela Mistral de la Municipalidad de Santiago premian manuscritos inéditos de autores jóvenes. En la edición 67, de 2025, según su reglamento consultado el 30 de diciembre de 2026, podían participar chilenos o extranjeros con permanencia definitiva, de 14 a 29 años, sin obra publicada en el género al que postulaban, con seudónimo y envío en línea. El premio era de un millón de pesos chilenos por género, con la obligación de dos actividades de difusión en los doce meses siguientes y un certificado de inscripción en Derechos Intelectuales. La misma municipalidad entrega el Premio Municipal de Literatura de Santiago a obras ya publicadas, con cinco ejemplares impresos. Sus bases de 2025 listan cinco géneros, mientras la prensa sobre la ceremonia de 2026 habla de categorías recuperadas; hasta que aparezca la convocatoria siguiente, ambos figuran como activos sin convocatoria publicada.
 
-En el **nivel regional**, Santiago en 100 Palabras pide domicilio estable en Chile para quienes viven en el país y admite a chilenos residentes en el extranjero. En Valdivia, el Concurso Literario Fernando Santiván, de poesía, aparece en una nota de prensa sobre su edición 33, de 2026, con cierre el 15 de junio, abierto a chilenos o extranjeros residentes mayores de 18 años. Esa información es de **fuente secundaria**: no se abrieron bases, ni se confirmó la entidad organizadora, así que la ficha debe decirlo.
+En el **nivel regional**, Santiago en 100 Palabras pide domicilio estable en Chile para quienes viven en el país y admite a chilenos residentes en el extranjero. En Valdivia, el Concurso Literario Fernando Santiván, de poesía, lo convoca la Corporación Cultural de la Ilustre Municipalidad de Valdivia. Las **bases oficiales** de su edición 33, de 2026, fijan el cierre el 4 de junio y admiten a chilenos o extranjeros residentes mayores de 18 años. Una nota de prensa publicó el 15 de junio, posible ampliación no confirmada: la ficha debe anotar la discrepancia.
 
 En el **nivel nacional** están los premios ministeriales, los de la Universidad de Chile como el Manuel Montt, el premio José Nuez Martín de la Facultad de Letras de la Universidad Católica y la fundación que lleva su nombre, o concursos universitarios como el de cuentos para jóvenes de la Universidad Andrés Bello.
 
@@ -146,7 +146,7 @@ El flujo ordena las preguntas de lo que descarta antes a lo que se decide despu�
 
 ### Lo que todavía no está verificado
 
-El concurso Historias de Nuestra Tierra, de la entidad FUCOA, con temática rural, aparece en búsquedas como convocatoria de 2026 para cuento, poesía y dibujo, pero su ficha oficial no se pudo abrir. En el catálogo del programa figura como **no verificado**. Si te interesa, es un buen ejercicio de verificación: busca las bases, anota fecha y sigue el método de la clase sobre investigación de convocatorias. No lo presentes a un tercero como oportunidad abierta.
+El concurso Historias de Nuestra Tierra, de la entidad FUCOA, con temática rural, convocó en 2026 cuento, poesía y dibujo para personas que vivan en Chile continental, según sus bases oficiales: cerró el 10 de julio y prohíbe generar la obra total o sustantivamente con inteligencia artificial. En el catálogo del programa figura como **activo sin convocatoria publicada**. Si te interesa, anota fecha de revisión y sigue el método de la clase sobre investigación de convocatorias. No lo presentes a un tercero como oportunidad abierta.
 
 ### Cómo estimar el esfuerzo antes de decidir
 
@@ -214,7 +214,7 @@ La tercera fila es la que la hace dudar. Si envía el microrrelato, cede en excl
 
 **1. Clasifica el alcance.** Toma Juegos Gabriela Mistral, Santiago en 100 Palabras, Premio a las Mejores Obras Literarias, Skármeta y Santiván, y sitúa cada uno en local, regional, nacional o internacional.
 *Criterio de aceptación:* cada clasificación viene con la cláusula de participantes que la justifica o con la nota «no abierta».
-*Pista:* la sede no decide; decide quién puede entrar. Santiván se apoya en prensa y lo debes rotular como fuente secundaria.
+*Pista:* la sede no decide; decide quién puede entrar. Santiván tiene bases oficiales, pero la prensa dio otra fecha de cierre: rotula la discrepancia.
 
 **2. La residencia.** Para una persona colombiana con visa temporal y cédula chilena, indica a cuáles de cuatro convocatorias de la clase podría intentar presentarse.
 *Criterio de aceptación:* distingue entre cédula, domicilio estable y permanencia definitiva.
@@ -231,7 +231,7 @@ La tercera fila es la que la hace dudar. Si envía el microrrelato, cede en excl
 **5. Cesión.** Explica en cinco líneas qué autorización pide Santiago en 100 Palabras y a quién afecta.
 *Criterio de aceptación:* menciona exclusividad, gratuidad, ausencia de límite temporal y que alcanza a todos los participantes.
 
-**6. Verificación.** Elige el concurso marcado como no verificado y escribe un protocolo de tres pasos para comprobarlo.
+**6. Verificación.** Elige el José Nuez Martín, del que no se hallaron bases ni monto, y escribe un protocolo de tres pasos para comprobarlo.
 *Criterio de aceptación:* indica qué fuente buscarías primero, qué harías si no aparece y qué escribirías en la ficha.
 
 ## Errores comunes
@@ -366,7 +366,8 @@ Sobre inteligencia artificial: algunas bases chilenas consultadas no la menciona
 - Santiago en 100 Palabras, bases de la edición 2027 (BHP y Fundación Plagio): https://santiagoen100palabras.cl/wp-content/uploads/2026/12/Bases-S100P-2027.pdf. Respalda cesión, inteligencia artificial y plazos (oficial, según el catálogo del programa, consulta del 2026-12-30).
 - Universidad de Chile, bases del Premio Iberoamericano Antonio Skármeta 2026. Respalda requisitos y plazo abierto (oficial, según el catálogo del programa, consulta del 2026-12-30).
 - Ley 17.336 sobre Propiedad Intelectual (Chile). Marco de derechos de autor que citan las bases del Fondo (sugerida, no consultada en esta versión).
-- El Mostrador, agenda sobre el Concurso Literario Fernando Santiván 2026. Respalda la existencia y condiciones resumidas (fuente secundaria, según el catálogo, consulta del 2026-12-30).
+- Corporación Cultural de la Ilustre Municipalidad de Valdivia, bases del 33.º Concurso Literario Fernando Santiván: https://www.ccm-valdivia.cl/webccm/media/attachments/2026/05/14/bases-33-fernando-santivan.pdf. Respalda convocante, requisitos y cierre (oficial, según el catálogo, consulta del 2026-12-30).
+- FUCOA y Ministerio de Agricultura, bases de Historias de Nuestra Tierra 2026: https://historiasdenuestratierra.cl/wp-content/uploads/2026/02/BASES-HNT-2026.pdf. Respalda categorías, residencia, plazo y herramientas (oficial, según el catálogo, consulta del 2026-12-30).
 
 ## Conexiones y siguiente paso
 

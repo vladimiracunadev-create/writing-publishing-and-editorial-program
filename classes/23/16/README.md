@@ -144,7 +144,7 @@ Para los coautores, una cesión conjunta suele requerir que ambos la firmen. Una
 
 ### Participar siendo menor
 
-El Premio Jordi Sierra i Fabra de literatura para jóvenes, de la Fundació Jordi Sierra i Fabra y SM, se dirige a menores de 18 años, según fuente secundaria: edición registrada con cierre el 2024-09-05, 50 a 180 páginas, inédita, 1.500 euros como anticipo, edición por SM, cesión exclusiva mundial, derecho preferente de tres meses y autorización para menores de 14. La búsqueda indica que la edición siguiente mantenía condiciones, pero el documento no se pudo abrir. No hay edición 2027 vista.
+El Premio Jordi Sierra i Fabra de literatura para jóvenes, de la Fundació Jordi Sierra i Fabra y SM, se dirige a menores de 20 años, según las bases de su XXII edición (2027): cierre el 2026-09-05, fallo previsto en febrero de 2027, novela o conjunto de relatos, 50 a 180 páginas, inédita, 1.500 euros como anticipo, edición por SM, cesión exclusiva mundial, derecho preferente de tres meses y autorización para menores de 14. Figura como convocatoria cerrada. La ficha de la edición anterior se apoyaba en fuente secundaria y pedía menor edad: otra prueba de que las condiciones cambian entre ediciones.
 
 Antes de que un menor envíe algo, una persona adulta responsable debe leer las bases y el contrato, y el menor debe entender qué ocurrirá con su texto. Firmar una cesión exclusiva a los dieciséis merece una conversación tranquila. Retirar de internet lo publicado, como pide esa ficha, puede ser razonable; no lo hagan sin guardar copia.
 
@@ -256,7 +256,7 @@ Nadia, Tomás y el hermano son ficticios. Las condiciones de convocatorias proce
 
 **Paso 5: la frase problemática.** «Cada uno conserva lo suyo» merece revisarse: el texto se escribió para esas láminas. Acuerdan que Nadia puede usar el texto con otro ilustrador si Tomás no contesta en treinta días, y que Tomás no usa los personajes en otro libro sin permiso de ella.
 
-**Paso 6: el hermano.** Su novela tiene 70 páginas. El Jordi Sierra i Fabra, para menores de 18, pide de 50 a 180 páginas; encaja en extensión y edad. No hay convocatoria 2027 vista. La familia guarda la novela, no la publica en internet y anota revisar cuando salgan bases. Él entiende que, si ganara, habría una cesión exclusiva.
+**Paso 6: el hermano.** Su novela tiene 70 páginas. El Jordi Sierra i Fabra, para menores de 20, pide de 50 a 180 páginas; encaja en extensión y edad. La convocatoria XXII ya cerró. La familia guarda la novela, no la publica en internet y anota revisar cuando salgan bases. Él entiende que, si ganara, habría una cesión exclusiva.
 
 ### Un segundo caso: el cómic a cuatro manos
 
@@ -342,7 +342,7 @@ La autorización para transformar la obra a otros medios, en las condiciones y p
 **5. ¿Qué requisito de edad tiene el Jordi Sierra i Fabra registrado?**
 <details><summary>Respuesta</summary>
 
-Menores de 18, con autorización para menores de 14, según fuente secundaria.
+Menores de 20, con autorización para menores de 14, según las bases de la XXII edición.
 
 </details>
 

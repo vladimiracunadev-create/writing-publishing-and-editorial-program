@@ -86,7 +86,7 @@ Recortar para un certamen tiene un coste que conviene nombrar. Si el recorte mej
 
 ### La ineditud en novela
 
-Novela inédita suele querer decir no publicada, pero cada convocatoria fija el alcance. El Nadal, el Fernando Lara y el Planeta, según el catálogo, no admiten publicación previa. El Premio Jordi Sierra i Fabra, dirigido a menores, llegaba a pedir que se retirara de internet lo publicado, según fuente secundaria. Otras bases no dicen nada sobre fragmentos en blogs.
+Novela inédita suele querer decir no publicada, pero cada convocatoria fija el alcance. El Nadal, el Fernando Lara y el Planeta, según el catálogo, no admiten publicación previa. El Premio Jordi Sierra i Fabra, dirigido a menores de 20 años, pide retirar de internet lo publicado, según las bases de su vigesimosegunda edición. Otras bases no dicen nada sobre fragmentos en blogs.
 
 Irene tiene dos capítulos antiguos en un blog. No puede suponer que «eso no cuenta». Debe anotar la fecha, la dirección y cuánto difiere el texto actual, y preguntar al convocante. Retirar la entrada puede ser razonable, pero retirarla no borra que estuvo publicada, así que no convierte una pregunta en un sí. Quien declara ineditud sin haber preguntado asume el riesgo entero.
 
@@ -162,7 +162,7 @@ La pregunta que ordena la elección es qué quieres que le pase a este libro. Si
 
 ### Principiantes, jóvenes y otras puertas
 
-Ninguna de las grandes llamadas citadas pide publicaciones previas en los datos registrados, pero eso no las hace fáciles. Para quien empieza hay puertas con menos competencia esperable por sus requisitos: los Juegos Literarios Gabriela Mistral de Santiago, en su edición 2025, admitían novela de autores de 14 a 29 años sin obra publicada en ese género, chilenos o extranjeros con permanencia definitiva. El Premio Jordi Sierra i Fabra se dirige a menores de 18 años. El Premio Anual Joven de República Dominicana admite novela de dominicanos de 18 a 35 años. Ninguna estaba abierta según el catálogo en la fecha de consulta; sirven para saber qué buscar.
+Ninguna de las grandes llamadas citadas pide publicaciones previas en los datos registrados, pero eso no las hace fáciles. Para quien empieza hay puertas con menos competencia esperable por sus requisitos: los Juegos Literarios Gabriela Mistral de Santiago, en su edición 2025, admitían novela de autores de 14 a 29 años sin obra publicada en ese género, chilenos o extranjeros con permanencia definitiva. El Premio Jordi Sierra i Fabra se dirige a menores de 20 años. El Premio Anual Joven de República Dominicana admite novela de dominicanos de 18 a 35 años. Ninguna estaba abierta según el catálogo en la fecha de consulta; sirven para saber qué buscar.
 
 Para personas mayores, las llamadas de novela con límite de edad inferior no son habituales en el catálogo; la puerta verificada para mayores de 60 es de relato y microrrelato, y la verás en la clase siguiente. Los premios sin edad máxima, como los editoriales, no excluyen por edad.
 

@@ -127,11 +127,11 @@ Límite: el mecenazgo no es un premio. Si una empresa paga tu libro a cambio de 
 
 ### Premios y concursos escolares y universitarios
 
-Se dirigen a estudiantes. Sirven como primer contacto con las reglas: extensión, fecha, seudónimo. El Concurso de Cuentos para Jóvenes de la Universidad Andrés Bello, en su quinta edición 2026, admitía participantes de 15 a 25 años en dos categorías, según las bases consultadas. El Premio Jordi Sierra i Fabra, según una fuente secundaria, se dirige a menores de 18 años. Con menores hay condiciones adicionales: el Jordi Sierra i Fabra pide autorización para menores de 14, según el catálogo. Si participas como docente o familiar, revisa consentimiento, datos personales y derechos.
+Se dirigen a estudiantes. Sirven como primer contacto con las reglas: extensión, fecha, seudónimo. El Concurso de Cuentos para Jóvenes de la Universidad Andrés Bello, en su quinta edición 2026, admitía participantes de 15 a 25 años en dos categorías, según las bases consultadas. El Premio Jordi Sierra i Fabra, según las bases de su vigesimosegunda edición, se dirige a menores de 20 años. Con menores hay condiciones adicionales: el Jordi Sierra i Fabra pide autorización para menores de 14, según el catálogo. Si participas como docente o familiar, revisa consentimiento, datos personales y derechos.
 
 ### Para principiantes y para consagrados
 
-Algunas convocatorias restringen a quien no ha publicado. Los Juegos Literarios Gabriela Mistral de la Municipalidad de Santiago, en su edición 2025, pedían no tener obra publicada en el género al que se postula y tener entre 14 y 29 años. El Concurso de Autores Inéditos de Monte Ávila, según fuente secundaria, exige no tener libros publicados.
+Algunas convocatorias restringen a quien no ha publicado. Los Juegos Literarios Gabriela Mistral de la Municipalidad de Santiago, en su edición 2025, pedían no tener obra publicada en el género al que se postula y tener entre 14 y 29 años. El Concurso de Autores Inéditos de Monte Ávila, según las bases de su vigésima edición, exige no tener libros publicados.
 
 Otras miran en dirección opuesta: el Cervantes o el Nobel reconocen trayectorias largas. Y muchas no dicen nada, lo que permite participar a cualquiera y hace que compitas con autores con años de oficio. «No lo dice» es distinto de «es para principiantes».
 
@@ -139,7 +139,7 @@ Otras miran en dirección opuesta: el Cervantes o el Nobel reconocen trayectoria
 
 La edad puede tener mínimo (18 es frecuente), máximo (39 en el Skármeta, 29 en los Juegos Gabriela Mistral) o ambos. El concurso de RNE y Fundación «la Caixa», según sus bases 2026, es para mayores de 60.
 
-La nacionalidad y la residencia no son lo mismo. Nacionalidad es el vínculo con un Estado; residencia es dónde vives, a veces con exigencia de años o de estatus legal. El Premio de Novela Philip Marlowe 2027 admite cualquier nacionalidad, pero exige residencia legal en España. El premio Onetti de Montevideo pedía, según fuente secundaria, ser uruguayo o tener cinco años de residencia.
+La nacionalidad y la residencia no son lo mismo. Nacionalidad es el vínculo con un Estado; residencia es dónde vives, a veces con exigencia de años o de estatus legal. El Premio de Novela Philip Marlowe 2027 admite cualquier nacionalidad, pero exige residencia legal en España. El premio Onetti de Montevideo pedía, según sus bases 2026, ser uruguayo o tener al menos cinco años de residencia.
 
 Contraejemplo: un premio «internacional» que solo admite nacidos en determinados países. El Premio Centroamericano de Literatura Infantil exige, según sus bases 2026, haber nacido en países de Centroamérica y residir en la región.
 
@@ -187,7 +187,7 @@ La **campaña de apoyo de lectores** permite que personas particulares financien
 
 El **apoyo a la traducción** financia que una obra pase a otra lengua. Suele solicitarlo una editorial, con contrato de derechos ya acordado. Como autor, tu papel es indirecto. Ejemplo ficticio: una fundación cubre parte del costo de traducir una novela si la editorial extranjera ya tiene la licencia; tú no postulas, pero tu contrato de derechos debe permitir esa operación.
 
-El **premio de traducción** reconoce a quien traduce, o reparte entre autor y traductor. El National Book Award de obra traducida reparte el importe por igual entre ambos, según su página. Los premios nacionales de traducción de España reconocen, según fuentes secundarias del catálogo, una traducción concreta o la obra de una persona. Si eres autor, son relevantes solo a través de tu traductor.
+El **premio de traducción** reconoce a quien traduce, o reparte entre autor y traductor. El National Book Award de obra traducida reparte el importe por igual entre ambos, según su página. Los premios nacionales de traducción de España reconocen, según las órdenes del BOE recogidas en el catálogo, una traducción concreta o la obra de una persona. Si eres autor, son relevantes solo a través de tu traductor.
 
 El **concurso de redes** premia una pieza publicada en una plataforma, a veces por votos. La votación pública mide la capacidad de movilizar seguidores además de la calidad. Antes de participar, comprueba si la publicación del texto en la plataforma lo deja fuera de otras convocatorias como inédito.
 

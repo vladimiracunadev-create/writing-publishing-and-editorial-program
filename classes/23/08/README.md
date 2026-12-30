@@ -94,7 +94,7 @@ Darío, con 34 años, habría podido presentarse en 2026 si tenía una novela de
 
 ### Puerto Rico: premios del Instituto y becas de fundaciones
 
-Los **Premios Nacionales de Literatura** del Instituto de Cultura Puertorriqueña figuran en el catálogo como activos sin convocatoria publicada, con fuente secundaria. Según una nota de prensa consultada, la edición 2025 recibió obras inéditas entre septiembre de 2025 y enero de 2026, con publicación por la editorial del instituto para los ganadores. No consta en el catálogo quién podía participar, la extensión ni los montos. Cualquier afirmación sobre esos puntos sería inventada.
+Los **Premios Nacionales de Literatura** del Instituto de Cultura Puertorriqueña figuran en el catálogo como activos sin convocatoria publicada, con página oficial: la de la editorial del instituto los describe y enlaza bases de 2023, pero no publica convocatoria de 2025 ni 2026. Según una nota de prensa consultada, la edición 2025 recibió obras inéditas entre septiembre de 2025 y enero de 2026, con publicación por la editorial del instituto para los ganadores. No consta en el catálogo quién podía participar, la extensión ni los montos. Cualquier afirmación sobre esos puntos sería inventada.
 
 La **Beca Letras Boricuas**, del Fondo de las Artes de la Fundación Flamboyán y la Fundación Mellon, es distinta: no premia una obra sino que apoya a personas. Según su guía oficial, leída en copia de un portal, la edición 2026 abrió el 13 de abril y cerró el 22 de mayo, con fallo en diciembre, para escritores con vínculos significativos con Puerto Rico y su diáspora, residentes en Puerto Rico o en Estados Unidos, mayores de 21 años, con evidencia de publicación o performance. Eran 24 becas de 25.000 dólares, sin restricciones de uso. Cerrada al 30 de diciembre de 2026.
 
@@ -374,6 +374,7 @@ Esta clase recoge pocos casos y con fuentes desiguales: copias de bases, un borr
 
 - Casa de las Américas, bases del Premio Literario 2027, copia alojada en escritores.org. Respalda categorías, requisitos, plazo y dotación (oficial en copia de terceros, según el catálogo del programa, consulta del 2026-12-30).
 - Ministerio de Cultura de República Dominicana, borrador de resolución y bases del Premio Anual Joven de Literatura 2026: https://cultura.gob.do/wp-content/uploads/2026/06/9.6.2026-Borrador-Res-y-Bases-Premio-Anual-Joven-Literatura-2026-1.pdf. Respalda requisitos, extensiones, montos y herramientas (oficial, según el catálogo, consulta del 2026-12-30).
+- Instituto de Cultura Puertorriqueña, página de la Editorial: https://www.icp.pr.gov/editorial/. Respalda la descripción de los premios (oficial, según el catálogo, consulta del 2026-12-30).
 - Metro Puerto Rico, nota sobre los Premios Nacionales de Literatura 2025 del Instituto de Cultura Puertorriqueña. Respalda plazo y publicación (fuente secundaria, según el catálogo, consulta del 2026-12-30).
 - Fundación Flamboyán y Fundación Mellon, guía de la Beca Letras Boricuas 2026, copia en escritores.org. Respalda requisitos, montos y plazo (oficial en copia de terceros, según el catálogo, consulta del 2026-12-30).
 - SFWA, Writer Beware, sobre concursos. Respalda señales de alarma generales (sugerida, no consultada en esta versión).

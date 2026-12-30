@@ -83,7 +83,7 @@ Las **empresas** ajenas al libro convocan para asociar su nombre a la cultura. E
 
 Las **universidades** premian para fomentar la creación entre estudiantes o para reconocer obra en su ámbito. La Universidad de Chile convoca el Premio Iberoamericano Antonio Skármeta a una ópera prima publicada; la Texas State University concede el Tomás Rivera a libros infantiles que retratan la experiencia mexicoamericana.
 
-Las **revistas y asociaciones** convocan para alimentar sus páginas o sostener la conversación de un género. La asociación española de fantasía, ciencia ficción y terror concede los Premios Ignotus, según una fuente secundaria recogida en el atlas, mediante nominación.
+Las **revistas y asociaciones** convocan para alimentar sus páginas o sostener la conversación de un género. La asociación española de fantasía, ciencia ficción y terror concede los Premios Ignotus, según su reglamento recogido en el atlas, por votación en dos fases, sin postulación de autor o editorial.
 
 Los **consorcios** mezclan figuras. El Premio Internacional Ribera del Duero de Narrativa Breve lo organizan el consejo regulador de una denominación de origen de vino y la editorial Páginas de Espuma: uno aporta una marca territorial, la otra la edición.
 
@@ -151,7 +151,7 @@ La comparación muestra el mismo manuscrito frente a tres llamadas y las diferen
 
 Cuando armas un mapa, mezclar lo que sabes con lo que imaginas es el error más fácil. Usa tres etiquetas. **Dicho en las bases**: aparece en el documento de la edición y puedes señalar dónde. **Inferido**: se deduce razonablemente, por ejemplo que una editorial que convoca quiere vender el libro, pero nadie lo escribió. **No consta**: no lo sabes, y lo apuntas como pregunta.
 
-El atlas de premios literarios y certámenes del programa aplica una disciplina parecida al marcar el nivel de cada ficha: bases oficiales, página oficial, fuente secundaria o no verificado. Un ejemplo: el Premio Herralde de Novela figura con nivel de fuente secundaria, y la observación avisa que la página oficial de Anagrama no mostraba bases y que la recepción de manuscritos estaba pausada. Eso no permite afirmar que el premio haya desaparecido ni que siga abierto. Solo permite decir lo que se vio y cuándo.
+El atlas de premios literarios y certámenes del programa aplica una disciplina parecida al marcar el nivel de cada ficha: bases oficiales, página oficial, fuente secundaria o no verificado. Un ejemplo: el Premio Herralde de Novela figura con nivel de bases oficiales y estado de convocatoria futura confirmada: las bases de Anagrama anuncian que la de 2027 se publicará más adelante, sin dar plazos, y la observación avisa que los plazos de 2026 siguen siendo de fuente secundaria. Eso no permite afirmar que el premio haya desaparecido ni que siga abierto. Solo permite decir lo que se vio y cuándo.
 
 ### Límites del mapa
 
